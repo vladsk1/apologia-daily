@@ -36,6 +36,11 @@
 import { execSync } from 'node:child_process';
 import { readFileSync, existsSync } from 'node:fs';
 import { globSync } from 'node:fs';
+import { jesusTabSet, pastorProblem } from './pastor-gate.mjs';
+
+// Jesus tab (ev-s3 + its mastery pages + their essays): a re-review from 2026-11-29 must carry a pastor date.
+// Resolved from the repo root (not the CWD); throws rather than silently running with an empty scope.
+const JESUS_TAB = jesusTabSet();
 
 // A file is "content" (subject to the BLOCKING gate) if it matches one of these.
 // answers/*.html is intentionally excluded — it has its own gate in gen-answers.mjs.
@@ -187,7 +192,9 @@ function stampFor(path) {
   if (!obj || typeof obj !== 'object') return { ok: false, reason: 'no content-review stamp' };
   const missing = ['argument', 'orthodoxy'].filter((k) => !obj[k]);
   if (missing.length) return { ok: false, reason: `stamp missing: ${missing.join(' + ')}` };
-  return { ok: true, reason: `argument ${obj.argument} · orthodoxy ${obj.orthodoxy}${obj.by ? ' · ' + obj.by : ''}` };
+  const pastor = pastorProblem(path, obj, JESUS_TAB);
+  if (pastor) return { ok: false, reason: pastor };
+  return { ok: true, reason: `argument ${obj.argument} · orthodoxy ${obj.orthodoxy}${obj.pastor ? ' · pastor ' + obj.pastor : ''}${obj.by ? ' · ' + String(obj.by).slice(0, 80) : ''}` };
 }
 
 function changedFiles(base) {
@@ -275,6 +282,8 @@ if (fails.length) {
   console.error(`\n⛔ ${fails.length} content file(s) lack a valid content-review stamp.`);
   console.error('   Run the argument (apologia-argument) + orthodoxy (apologia-orthodoxy) gates,');
   console.error('   fix to CLEAN, then add the stamp (see the format at the top of this file).');
+  console.error('   Jesus-tab pages (ev-s3, its ev-m-* pages, their essays) re-reviewed from 2026-11-29 also need');
+  console.error('   a "pastor" date: run apologia-pastor (pipeline step 4b). See tools/pastor-gate.mjs.');
   console.error('   Never stamp a check you did not run.\n');
   process.exit(1);
 }

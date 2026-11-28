@@ -277,16 +277,42 @@ batch ran on one model family (A3 not met).
 
 **What the rounds caught that a re-read would not have.**
 - **An edit-script artefact.** Eight cuts on `ev-m-daniel70.html` removed `<p …>…</p` but left the closing `>` — eight
-  visible ">" characters on the page. 174/174 tests passed over it. Three lenses caught it independently. A test is owed (PEW-17).
+  visible ">" characters on the page. 174/174 tests passed over it. Three lenses caught it independently. A test is owed (PEW-18).
 - **The famous day counts are off.** Three lenses computed from Julian Day Numbers that Anderson's span is 173,882 days and
   Hoehner's 173,884, not 173,880. The essay now reports the figure as theirs only, and its weekday-slip flag stands whole.
 - **Two lenses disagreed on where one sentence belongs** (the Ehrman "he takes that horn" guard on john11). Argument and pastor
   wanted it after the dilemma, neutrality wanted it guarding FAQ 3. Both were satisfied by the same placement on all three surfaces.
 - **A footnote moved onto our own sentence.** Cutting a hedge left Hengel's note 24 on our reply to Dunn; citations caught it.
 - **A twin the card never got.** "Sacked and burned parts of the city" was corrected on the essay in October but survives on the
-  `ev-s3` card (PEW-17 item 1).
+  `ev-s3` card (PEW-18 item 1).
 
-Leftovers: `docs/content-backlog.md` PEW-17.
+Leftovers: `docs/content-backlog.md` PEW-18.
+
+## What was fixed 2026-11-29 (PEW-6 batch 3: `respred`, `multiatt`, `phil2` — essay and mastery page each)
+
+Owner go-ahead 2026-11-29 ("Start batch 3 now"). Planner brief now saved in the repo: `docs/pew6-planner-brief.md`.
+
+| | Before | After (final round) |
+|---|---|---|
+| `library/respred.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `ev-m-respred.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `library/multiatt.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE (cleaner) |
+| `ev-m-multiatt.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `library/phil2.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE, near HAND IT OVER |
+| `ev-m-phil2.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+
+**Gate.** Round 1: 13 read-only lenses. Round 2: all five lenses across the six files. Round 3: four lenses on the last three
+spans. 0 HERESY / 0 DRIFT throughout. Neutrality and pastor on Sonnet, the rest on Opus: cross-model dual consensus met.
+
+**What the rounds caught.**
+- **"In veiled terms" was wrong.** Mark 8:32 says Jesus spoke "plainly". The card had dropped the phrase; the essay and mastery page
+  still carried it about fifteen times, including the graded rubric and a TRUE quiz chip. Propagated as a correction of error.
+- **Rule 5 in our own voice.** Two respred drill answers conceded that the prediction "may well have been sharpened in the telling".
+- **The owner's 2026-11-28 "if" ruling reached the phil2 conclusion.** The deity confession no longer sits inside "if Paul is quoting".
+- **A tool defect of the session's own.** The plan reader dropped the closing ">" of 23 tags — a heading vanished, divs un-nested, a
+  drill answer showed before Reveal. Four lenses caught it independently; a new test now fails on it.
+
+Leftovers: `docs/content-backlog.md` PEW-19.
 
 ## What should stay
 

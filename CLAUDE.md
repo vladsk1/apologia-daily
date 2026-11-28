@@ -136,11 +136,19 @@
 > **⭐ 2026-11-28 — PEW-6 BATCH 2 DONE (6 of 26 essays, 6 of 27 mastery pages now through).** `titles`, `daniel70`, `john11`
 > — essay and `ev-m-*` page each. Three gate rounds (13 lenses, 13 again, then 5); 0 HERESY / 0 DRIFT throughout. Pastor lens:
 > john11 essay HAND IT OVER, the other five HAND IT OVER WITH A WORD OF GUIDANCE (four were NOT YET). Leftovers:
-> `docs/content-backlog.md` PEW-17 (numbered 17 because the scorer-fix session logged PEW-16 on its unmerged branch). Table: the
+> `docs/content-backlog.md` PEW-18 (the scorer-fix session’s rows PEW-16 and PEW-17 came first). Table: the
 > audit file → "What was fixed 2026-11-28 (PEW-6 batch 2)". **20 essays and 21 mastery pages remain** (batches of about three
 > pairs; ask before each publish).
 > ⚠ **CHECK FOR STRAY MARKUP AFTER EVERY SCRIPTED CUT.** A cut whose OLD text ends at `</p` leaves the `>` behind as visible
-> text, and the test suite does not see it. Until the test in PEW-17 exists, grep each changed file for a line holding only ">".
+> text, and the test suite does not see it. Until the test in PEW-18 exists, grep each changed file for a line holding only ">".
+>
+> **⭐ 2026-11-29 — PEW-6 BATCH 3 DONE (9 of 26 essays, 9 of 27 mastery pages now through).** `respred`, `multiatt`, `phil2`
+> — essay and `ev-m-*` page each. 0 HERESY / 0 DRIFT; all six HAND IT OVER WITH A WORD OF GUIDANCE (four were NOT YET). Leftovers:
+> `docs/content-backlog.md` PEW-19. **17 essays and 18 mastery pages remain.** ⭐ **Standing from this batch:** the planner brief is
+> saved at `docs/pew6-planner-brief.md`; GitHub now refuses a Jesus-tab page (ev-s3, its `ev-m-*` pages, their essays) re-reviewed
+> from 2026-11-29 without a `pastor` date (`tools/pastor-gate.mjs`); `tests/stray-markup.test.mjs` catches a stray ">" AND a closing
+> tag that lost its ">". ⚠ **When a planner's OLD/NEW block ends in a tag, the delimiter `>>>` is the LAST three ">" of the run** —
+> batch 3's reader took the first three and cut 23 tags short.
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
@@ -1799,7 +1807,12 @@ a time, so each hedge they add is defensible; nobody was reading the page whole.
    drums on it.
 
 **Enforcement.** (i) `apologia-pastor` (pipeline step 4b) rates each piece HAND IT OVER / WITH A WORD OF
-GUIDANCE / **NOT YET** (blocks deploy); record its date in the stamp `by` note. (ii) Any lens that recommends
+GUIDANCE / **NOT YET** (blocks deploy); record its date in the stamp `by` note **and as a `"pastor"` key**. ⭐ **CI-ENFORCED
+on the Jesus tab from 2026-11-29 (owner ruling):** `tools/check-content-review.mjs` fails any `ev-s3.html`, `ev-m-*` Jesus-card
+page or its canonical essay whose stamp `argument` date is on or after 2026-11-29 and carries no `pastor` date
+(`tools/pastor-gate.mjs`; `tests/pastor-stamp.test.mjs` checks the whole set each run). Pages reviewed before that date come
+under it when next re-reviewed; an edit that does not re-date the stamp is not caught. Never stamp a pastor pass that did not
+run. The PEW-6 planner brief (essay + mastery page passes) is saved at `docs/pew6-planner-brief.md`. (ii) Any lens that recommends
 a hedge must give its tier, its reason and its defender, and must `Grep` the page for one already there
 (written into `apologia-neutrality`, `apologia-argument`, `apologia-author`, `apologia-evidence`).
 (iii) `node tools/check-scholar-balance.mjs <file>` (`--changed`, `--audit`) counts named defenders vs
