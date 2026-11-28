@@ -24,6 +24,12 @@ CI runs this on every push (`.github/workflows/content-gate.yml` → `tests` job
   guardrails (so an edit can't silently gut the live-AI prompt).
 - **`security.test.mjs`** — the Supabase service-role key never appears in a client-shipped file, and
   cron endpoints read `CRON_SECRET` from env with no hardcoded fallback (fail closed).
+- **`mock-scorer-defined.test.mjs`** — every mastery page's offline fallback scorer
+  (`renderMockScore`, used when `/api/tutor` is unreachable) reads no name the page never defines
+  (static scan via `lib/js-free-names.mjs`), and runs without throwing on the page's own prose.
+  Guards PEW-15: the 2026-10 mastery rebuilds dropped the guard definitions (`FENCE`, `badSent`,
+  `badHit`, `t0`, `G`, `PUN`), so the scorer crashed. It does NOT check that score caps survive
+  (PEW-16).
 
 ## Scope
 
