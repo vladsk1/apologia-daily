@@ -132,6 +132,15 @@
 > answers the reader is told are certified, the graded rubric, labels like "A fairness most defenders skip". **Plan a
 > mastery page from its memorised layer outward, and check every essay cut for its twin on the page (and the reverse)
 > before the gate.**
+>
+> **⭐ 2026-11-28 — PEW-6 BATCH 2 DONE (6 of 26 essays, 6 of 27 mastery pages now through).** `titles`, `daniel70`, `john11`
+> — essay and `ev-m-*` page each. Three gate rounds (13 lenses, 13 again, then 5); 0 HERESY / 0 DRIFT throughout. Pastor lens:
+> john11 essay HAND IT OVER, the other five HAND IT OVER WITH A WORD OF GUIDANCE (four were NOT YET). Leftovers:
+> `docs/content-backlog.md` PEW-17 (numbered 17 because the scorer-fix session logged PEW-16 on its unmerged branch). Table: the
+> audit file → "What was fixed 2026-11-28 (PEW-6 batch 2)". **20 essays and 21 mastery pages remain** (batches of about three
+> pairs; ask before each publish).
+> ⚠ **CHECK FOR STRAY MARKUP AFTER EVERY SCRIPTED CUT.** A cut whose OLD text ends at `</p` leaves the `>` behind as visible
+> text, and the test suite does not see it. Until the test in PEW-17 exists, grep each changed file for a line holding only ">".
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

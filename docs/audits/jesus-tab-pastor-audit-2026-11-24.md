@@ -255,6 +255,39 @@ What this batch taught. (1) **A mastery page needs its own pass, not the essay's
 
 Found in passing and logged separately (PEW-15): on ten mastery pages the offline fallback scorer refers to variables that the 2026-10-12 mastery rebuild (commit `6fcce766`) dropped, so it throws instead of scoring when the AI grader cannot be reached.
 
+## What was fixed 2026-11-28 (PEW-6 batch 2: `titles`, `daniel70`, `john11` — essay and mastery page each)
+
+Owner go-ahead 2026-11-27 ("Yes, start"). Same method as batch 1, with the batch-1 lesson built into the planner brief: plan each
+mastery page from its memorised layer outward, and check every essay cut for its twin on the page. 146 round-1 edits; then two
+fix passes. All edits are cuts, moves of existing sentences, or verbatim ports from the certified card, the essay or the same page.
+
+| | Before | After (final round) |
+|---|---|---|
+| `library/titles.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `ev-m-titles.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `library/daniel70.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `ev-m-daniel70.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `library/john11.html` | NOT YET | **HAND IT OVER** |
+| `ev-m-john11.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+
+**Gate.** Round 1: argument, orthodoxy, neutrality and pastor per pair, citations across all three (13 read-only lenses). Round 2:
+all 13 again on the fixed text. Round 3: five lenses on the last fix pass only. 0 HERESY and 0 DRIFT in every round; round 3
+every lens STAMPABLE / CERTIFIED CLEAN on every touched file. The Fable lenses hit a usage limit and were re-run on Opus, so the
+batch ran on one model family (A3 not met).
+
+**What the rounds caught that a re-read would not have.**
+- **An edit-script artefact.** Eight cuts on `ev-m-daniel70.html` removed `<p …>…</p` but left the closing `>` — eight
+  visible ">" characters on the page. 174/174 tests passed over it. Three lenses caught it independently. A test is owed (PEW-17).
+- **The famous day counts are off.** Three lenses computed from Julian Day Numbers that Anderson's span is 173,882 days and
+  Hoehner's 173,884, not 173,880. The essay now reports the figure as theirs only, and its weekday-slip flag stands whole.
+- **Two lenses disagreed on where one sentence belongs** (the Ehrman "he takes that horn" guard on john11). Argument and pastor
+  wanted it after the dilemma, neutrality wanted it guarding FAQ 3. Both were satisfied by the same placement on all three surfaces.
+- **A footnote moved onto our own sentence.** Cutting a hedge left Hengel's note 24 on our reply to Dunn; citations caught it.
+- **A twin the card never got.** "Sacked and burned parts of the city" was corrected on the essay in October but survives on the
+  `ev-s3` card (PEW-17 item 1).
+
+Leftovers: `docs/content-backlog.md` PEW-17.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"
