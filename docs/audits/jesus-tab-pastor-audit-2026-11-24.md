@@ -428,6 +428,35 @@ Owner go-ahead 2026-11-29 ("Start batch 7"). All three are deity tier with no MK
 
 Leftovers: `docs/content-backlog.md` PEW-23.
 
+## What was fixed 2026-11-29 (PEW-6 batch 8: `hands` essay + mastery page with MK mirrors, and `ev-m-isaiah53`)
+
+Owner go-ahead 2026-11-29 ("Start batch 8").
+
+| | Before (planner) | Final |
+|---|---|---|
+| `library/hands.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE |
+| `ev-m-hands.html` | NOT YET | WITH A WORD OF GUIDANCE |
+| `ev-m-isaiah53.html` | NOT YET | HAND IT OVER |
+
+**Gate.** Round 1: 9 read-only lenses. Round 2: all five across the three files. Round 3: all five on the isaiah53 propagation. Round 4:
+argument, orthodoxy and neutrality on two wording fixes. 0 HERESY / 0 DRIFT / 0 BREAK throughout; orthodoxy CLEAN on all three in every round.
+Neutrality and pastor on Sonnet, the rest on Opus. The Macedonian mirrors of `hands` were synced in the same commit and checked read-only by
+orthodoxy and neutrality; they stay marked "AI-translated, pending native-Macedonian doctrinal gate".
+
+**What the rounds caught.**
+- **A ported reply with a missing premise.** The card's answer to McGrath ("…in an anti-idolatry argument, yields … a second divine power")
+  landed on both hands pages without the card's sentence that 1 Cor 8:6 sits "in the middle of an argument against idolatry". All four lenses
+  found it independently; the sentence was ported.
+- **A free-summary caveat.** The hands study page opened its free summary with "Honest scope: any single line can be debated…" (pastor NOT
+  YET); cut, as on six earlier pages.
+- **A claim narrowed in one place and left broad in six.** "The earliest Jewish interpretation read the Servant as an individual" (open to
+  Daniel 12:3's plural *maskilim*) became the card's "…to name the Servant…" in three copies; the meta description, three flashcards, the
+  reorder exercise and the verdict box kept the broad form until rounds 2 and 3.
+- **A charity line that named only one cause.** "Sincere and was sharpened under Christian persecution" now carries the page's fuller
+  "rooted in Isaiah's own servant-Israel language" on every copy.
+
+Leftovers: `docs/content-backlog.md` PEW-24.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"

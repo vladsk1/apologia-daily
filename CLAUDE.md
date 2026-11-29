@@ -185,6 +185,15 @@
 > where "the argument above" was a different argument, and the argument lens rated it a BREAK. Check what a ported sentence's
 > pointers point at in its NEW home, not only that the words match the source.
 >
+> **⭐ 2026-11-29 — PEW-6 BATCH 8 DONE (23 of 26 essays, 24 of 27 mastery pages now through).** `hands` (essay + mastery, with its
+> Macedonian mirrors synced in the same commit) and `ev-m-isaiah53`. 0 HERESY / 0 DRIFT / 0 BREAK in all four rounds. Leftovers:
+> `docs/content-backlog.md` PEW-24. **What remains: 3 essays and 3 mastery pages** — `hist_jesus`, `jesus_claims` (each with its MK/ES
+> mirrors), `jesus-is-yahweh` (Dunn-pronoun ruling) — and `api/ask.js`. ⚠ **A NARROWING MUST BE PROPAGATED BY MEANING, NOT BY STRING:**
+> round 1 narrowed "the earliest Jewish interpretation read the Servant as an individual" to the card's "…to name the Servant…", and the
+> script replaced only its exact string. Six more copies in other word orders survived (the meta description, three flashcards, the
+> reorder exercise, the verdict box) and took two more rounds to find. After a narrowing, grep the claim's key words, not the sentence.
+> And my own three-word shorthand for it ("to name him") was the next defect: the nearest "him" was Jesus.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
