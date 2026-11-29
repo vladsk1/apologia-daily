@@ -166,6 +166,16 @@
 > applied to the essay's legend reply was missed on the mastery copy, and two lenses caught it a round later. Grep the mastery page
 > for every essay sentence you cut.
 >
+> **⭐ 2026-11-29 — PEW-6 BATCH 6 DONE (18 of 26 essays, 18 of 27 mastery pages now through).** `messianic-prophecy`,
+> `typology`, `nt-use-of-ot` — essay and `ev-m-*` page each — plus the owner-approved `ev-m-earlycreed.html` rubric fix (the graded
+> quiz now carries the card's scoped date). 0 HERESY / 0 DRIFT in four rounds; five pages HAND IT OVER, two WITH A WORD OF GUIDANCE.
+> Leftovers: `docs/content-backlog.md` PEW-22. **8 essays and 9 mastery pages remain** (three need their MK/ES mirrors; one waits on the
+> Dunn-pronoun ruling; `ev-m-isaiah53` shares the messianic essay). ⚠ **A CORRECTION ON ONE PAGE IS A CHECK ON ITS SIBLINGS:** the typology
+> card corrected Sandmel (his warning was aimed at literary dependence, not typology); this batch ported that into the typology essay, then
+> the citations lens found the sibling nt-use-of-ot essay still applying him to typology directly, and the neutrality lens found its mastery
+> page never stating his scope at all. A scholar-label correction gets a `docs/scholar-labels.md` row (Sandmel's was added) and a Grep of
+> every page that names him.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

@@ -1,13 +1,13 @@
 {
   "generated": "tools/build-objections.mjs",
   "note": "Harvested VERBATIM (reply side) from certified ev-m-*.html mastery pages. Do not hand-edit; re-run the build.",
-  "count": 328,
+  "count": 327,
   "categories": {
     "Biblical Reliability": 38,
     "General": 68,
     "God's Existence": 48,
     "Jesus": 66,
-    "Old Testament & Jesus": 3,
+    "Old Testament & Jesus": 2,
     "Science & Faith": 26,
     "The Resurrection": 27,
     "The Trinity": 52
@@ -694,7 +694,7 @@
       "argName": "nt-use-of-ot",
       "category": "General",
       "front": "Parallelomania — the objection, and the reply.",
-      "back": "The objection (named by Samuel Sandmel, 1961): you can find patterns anywhere, and a method that can prove anything proves nothing. The reply: grant the observation, deny the inference — a method that finds Jesus everywhere has found him nowhere in particular, which is why responsible reading uses controls (the types the New Testament itself draws; correspondence plus escalation; organic fit in one story). We flag which readings are apostolic and which are later devotion, and lean on the former.",
+      "back": "The objection (parallelomania): you can find patterns anywhere, and a method that can prove anything proves nothing. The reply: grant the observation, deny the inference — a method that finds Jesus everywhere has found him nowhere in particular, which is why responsible reading uses controls (the types the New Testament itself draws; correspondence plus escalation; organic fit in one story). We flag which readings are apostolic and which are later devotion, and lean on the former.",
       "source": "ev-m-nt-use-of-ot.html"
     },
     {
@@ -1675,7 +1675,7 @@
       "argName": "Messianic Prophecy \\u2014 the Statistical Case",
       "category": "Jesus",
       "front": "The evangelists wrote the details in to match the texts.",
-      "back": "Concede it for the stageable prophecies. But the central fact — the crucifixion of Jesus under Pilate — is reported by a Roman and a Jewish historian, not derived from any psalm; and a crucified messiah was not a story first-century Jews were predisposed to invent — crucifixion signified a curse, and Paul calls the message a “stumbling block.” One does not fabricate the most embarrassing possible claim to win converts.",
+      "back": "The central fact — the crucifixion of Jesus under Pilate — is reported by a Roman and a Jewish historian, not derived from any psalm; and a crucified messiah was not a story first-century Jews were predisposed to invent — crucifixion signified a curse, and Paul calls the message a “stumbling block.” One does not fabricate the most embarrassing possible claim to win converts.",
       "source": "ev-m-messianic_prophecy.html"
     },
     {
@@ -1693,7 +1693,7 @@
       "argName": "Messianic Prophecy \\u2014 the Statistical Case",
       "category": "Jesus",
       "front": "The Servant of Isaiah 53 is the nation Israel.",
-      "back": "Within the song the Servant is “stricken for the transgression of my people” — distinguished from the people — and “had done no violence,” while servant-Israel elsewhere in Isaiah is “blind” and “deaf”; the song’s speakers confess, “All we like sheep have gone astray” — and though some read that “we” as the kings of 52:15, elsewhere in Isaiah the “we” who confess their sins are Israel (59:12; 64:6). Defenders of the collective reading appeal to a righteous remnant, and the referent is genuinely contested — but the individual reading is the better one, and an individual-messianic reading was live in ancient Judaism, not a Christian imposition.",
+      "back": "Within the song the Servant is “stricken for the transgression of my people” — distinguished from the people — and “had done no violence,” while servant-Israel elsewhere in Isaiah is “blind” and “deaf”; the song’s speakers confess, “All we like sheep have gone astray” — and though some read that “we” as the kings of 52:15, elsewhere in Isaiah the “we” who confess their sins are Israel (59:12; 64:6). Defenders of the collective reading appeal to a righteous remnant — but the individual reading is the better one, and an individual-messianic reading was live in ancient Judaism, not a Christian imposition.",
       "source": "ev-m-messianic_prophecy.html"
     },
     {
@@ -1702,7 +1702,7 @@
       "argName": "Messianic Prophecy \\u2014 the Statistical Case",
       "category": "Jesus",
       "front": "Why can’t the Isaiah texts have been shaped after the fact?",
-      "back": "Because the texts are demonstrably pre-Christian: the Great Isaiah Scroll from Qumran — containing Isaiah 7, 9, 35, 40, and all of chapter 53 — is dated by paleography and radiocarbon well over a century before Jesus. No one shaped Isaiah after the fact.",
+      "back": "Because the texts are demonstrably pre-Christian: the Great Isaiah Scroll from Qumran — containing Isaiah 7, 9, 35, 40, and all of chapter 53 — is dated by paleography to roughly 125 BC, a date radiocarbon analysis agrees with, well over a century before Jesus. No one shaped Isaiah after the fact.",
       "source": "ev-m-messianic_prophecy.html"
     },
     {
@@ -1729,7 +1729,7 @@
       "argName": "Messianic Prophecy \\u2014 the Statistical Case",
       "category": "Jesus",
       "front": "Why should the point about Jesus’ death and burial rest on Isaiah 53:9 rather than Psalm 22:16?",
-      "back": "Psalm 22:16 is genuinely contested: the Masoretic Text reads “like a lion,” while the Septuagint reads “they dug/pierced” and a disputed 1st-century AD fragment reads ka’aru — together suggesting a “pierced/dug” reading is at least old and not a Christian invention, but not secure. Isaiah 53:9 is textually secure — a criminal’s death paired with a rich man’s burial — and the manuscripts place it well before the crucifixion; some commentators read the verse’s two lines as Hebrew parallelism, in which “a rich man” restates “the wicked,” so the case weighs Isaiah 53:9 as one strand of the convergence rather than on its own. The broader Psalm does not depend on verse 16.",
+      "back": "Psalm 22:16 is genuinely contested: the Masoretic Text reads “like a lion,” while the Septuagint reads “they dug/pierced” and a disputed 1st-century AD fragment reads ka’aru — together suggesting a “pierced/dug” reading is at least old and not a Christian invention, but not secure. Isaiah 53:9 is textually secure — a criminal’s death paired with a rich man’s burial — and the manuscripts place it well before the crucifixion. The broader Psalm does not depend on verse 16.",
       "source": "ev-m-messianic_prophecy.html"
     },
     {
@@ -2000,15 +2000,6 @@
       "category": "Old Testament & Jesus",
       "front": "How is the binding of Isaac a type — and why is it ranked just below the types the apostles name?",
       "back": "The “only” and beloved son carries the wood; a substitute ram is caught in the thicket; the place is named “The LORD will provide” (Genesis 22). Hebrews reads it as a resurrection story in miniature (Hebrews 11:19). Escalation and mercy: the knife was stayed over Isaac, not over Christ. It ranks just below because the New Testament echoes it (Hebrews 11:17–19; cf. Romans 8:32) rather than names it outright.",
-      "source": "ev-m-typology.html"
-    },
-    {
-      "id": "typology-which-control-carries-least-weight-with-a-skepti",
-      "arg": "typology",
-      "argName": "Typology: Christ in the Old Testament",
-      "category": "Old Testament & Jesus",
-      "front": "Which control carries least weight with a skeptic — and what does the independent work?",
-      "back": "Control 1: pointing to the apostles’ own example carries weight chiefly for someone who already grants their authority, so it mostly disciplines our selection rather than refuting the skeptic outright. The independent work — telling a disciplined correspondence from an arbitrary resemblance — is done by escalation and organic fit within a single unfolding story, which can be weighed on their own terms.",
       "source": "ev-m-typology.html"
     },
     {

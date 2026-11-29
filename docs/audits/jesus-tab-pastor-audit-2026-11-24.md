@@ -370,6 +370,36 @@ Owner go-ahead 2026-11-29 ("Start batch 5"). `hist_jesus` was held back because 
 
 Leftovers: `docs/content-backlog.md` PEW-21.
 
+## What was fixed 2026-11-29 (PEW-6 batch 6: `messianic-prophecy`, `typology`, `nt-use-of-ot` — essay and mastery page each, plus the earlycreed rubric)
+
+Owner go-ahead 2026-11-29 ("Start batch 6"); the same day the owner said yes to both PEW-21 decisions (the earlycreed quiz should match
+the card; the Acts 10 cut stands).
+
+| | Before (planner) | Final |
+|---|---|---|
+| `library/messianic-prophecy.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-messianic_prophecy.html` | NOT YET | WITH A WORD OF GUIDANCE |
+| `library/typology.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-typology.html` | NOT YET | WITH A WORD OF GUIDANCE |
+| `library/nt-use-of-ot.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-nt-use-of-ot.html` | NOT YET | HAND IT OVER |
+| `ev-m-earlycreed.html` (rubric fix) | WITH A WORD OF GUIDANCE | HAND IT OVER |
+
+**Gate.** Four rounds: 13 lenses; all five across seven files; four on five polish spans; four on the Sandmel-scope fix. 0 HERESY / 0 DRIFT
+throughout. Neutrality and pastor on Sonnet, the rest on Opus: cross-model dual consensus met.
+
+**What the rounds caught.**
+- **A scholar mislabelled on a sibling page.** The typology card corrected Sandmel (literary dependence, not typology). The citations lens found
+  the nt-use-of-ot essay still applying him to typology directly; the neutrality lens then found its mastery page never stated his scope. Both
+  fixed by porting the card's clause; a Sandmel row now sits in `docs/scholar-labels.md`.
+- **Our voice doubting Jesus' words.** A messianic-prophecy parenthesis left open that Jesus' reply to John could be "a later composition". It had
+  been added by a neutrality fix on 2026-11-09; all four lenses ruled the reversal right (the paragraph claims only pre-Christian pedigree).
+- **A sentence against John 5:46.** "We are not claiming Moses secretly foresaw Calvary" — cut from five places.
+- **A retired framing.** The mastery page's Psalm 22 "public execution scene" was the retired crucifixion framing; cut.
+- **Two lone ">" lines** left by whole-paragraph cuts — caught by the stray-markup test before any review.
+
+Leftovers: `docs/content-backlog.md` PEW-22.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"
