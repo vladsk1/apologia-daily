@@ -196,8 +196,8 @@
 >
 > **⭐ 2026-11-30 — PEW-6 BATCH 9 DONE (25 of 26 essays, 26 of 27 mastery pages now through).** `hist_jesus` and `jesus_claims`
 > (essay + mastery each), with their four MK/ES essay mirrors synced in the same commit wherever the passage exists. 0 HERESY / 0 DRIFT /
-> 0 BREAK in both rounds. Leftovers: `docs/content-backlog.md` PEW-25. **What remains: `jesus-is-yahweh` (essay + mastery; waits on the
-> owner's Dunn-pronoun ruling) and `api/ask.js`.** ⚠ **HALF A PORT CAN CHANGE WHAT A WORD MEANS:** a flashcard took only the second
+> 0 BREAK in both rounds. Leftovers: `docs/content-backlog.md` PEW-25. **What remains: `jesus-is-yahweh` (essay + mastery; the Dunn label and
+> pronoun were settled 2026-11-30, backlog PEW-26, so it is unblocked) and `api/ask.js`.** ⚠ **HALF A PORT CAN CHANGE WHAT A WORD MEANS:** a flashcard took only the second
 > sentence of the card's two-sentence Tacitus reply ("independent … in the sense that matters"); without the first sentence's concession about
 > his channel of information it read as a redefinition and contradicted the page's own quiz item. Port the reply whole, or not at all.
 > ⚠ **A META OR TITLE CHANGE NEEDS `node tools/build-search-index.mjs`** — batch 8's first push went red on nav-consistency for exactly that.
