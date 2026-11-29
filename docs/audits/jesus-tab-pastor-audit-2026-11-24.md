@@ -457,6 +457,32 @@ orthodoxy and neutrality; they stay marked "AI-translated, pending native-Macedo
 
 Leftovers: `docs/content-backlog.md` PEW-24.
 
+## What was fixed 2026-11-30 (PEW-6 batch 9: `hist_jesus` and `jesus_claims`, essay + mastery page each, with the MK/ES essay mirrors)
+
+Owner go-ahead 2026-11-29 ("Start batch 9").
+
+| | Before (planner) | Final |
+|---|---|---|
+| `library/hist_jesus.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-hist_jesus.html` | NOT YET | HAND IT OVER |
+| `library/jesus_claims.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-jesus_claims.html` | NOT YET | WITH A WORD OF GUIDANCE |
+
+**Gate.** Round 1: 9 read-only lenses. Round 2: all five across the four files. 0 HERESY / 0 DRIFT / 0 BREAK throughout; orthodoxy CLEAN on
+all four in both rounds. Neutrality and pastor on Sonnet, the rest on Opus. The four MK/ES essay mirrors were synced in the same commit where
+the passage exists, and checked read-only by orthodoxy and neutrality; they stay marked as awaiting native review.
+
+**What the rounds caught.**
+- **Our voice entertaining church composition.** The jesus_claims tenants paragraph ended "if not, it shows how the earliest Gospel told his
+  story" — the card had already dropped it. Pastor and argument both named it the one change to make; cut, footnote moved.
+- **Half a port.** Flashcard 7 on the hist_jesus study page carried only "Tacitus's testimony is independent … in the sense that matters";
+  without the card's first sentence (his channel may include interrogations of Christians) it read as a redefinition. Ported whole.
+- **A cut that orphaned a "So".** FAQ 1 on jesus_claims reasoned from "the latest Gospel" to "not John" once the caveat in between was cut.
+- **A superseded premise drilled.** The hist_jesus flashcard 1 and Drill 1 placeholder still drilled "executed under Pilate"; both now match
+  the corrected premise the rubric grades.
+
+Leftovers: `docs/content-backlog.md` PEW-25.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"
