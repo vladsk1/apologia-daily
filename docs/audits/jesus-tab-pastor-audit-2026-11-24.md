@@ -341,6 +341,35 @@ pastor on Sonnet, the rest on Opus: cross-model dual consensus met.
 
 Leftovers: `docs/content-backlog.md` PEW-20.
 
+## What was fixed 2026-11-29 (PEW-6 batch 5: `earlycreed`, `jesuschar`, `uniqueness` — essay and mastery page each)
+
+Owner go-ahead 2026-11-29 ("Start batch 5"). `hist_jesus` was held back because it has Macedonian and Spanish mirrors.
+
+| | Before (planner) | Final |
+|---|---|---|
+| `library/earlycreed.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE |
+| `ev-m-earlycreed.html` | NOT YET | WITH A WORD OF GUIDANCE |
+| `library/jesuschar.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE |
+| `ev-m-jesuschar.html` | NOT YET | HAND IT OVER |
+| `library/uniqueness.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-uniqueness.html` | NOT YET | HAND IT OVER |
+
+**Gate.** Round 1: 13 read-only lenses. Round 2: all five lenses across the six files. Round 3: four lenses on the last two spans.
+0 HERESY throughout. Neutrality and pastor on Sonnet, the rest on Opus: cross-model dual consensus met.
+
+**What the rounds caught.**
+- **Two doctrinal drifts, both older than this batch.** A mastery reply said the creed's "according to the Scriptures" "reads as the
+  community scrambling to interpret what had happened"; and "a sceptic may *reasonably* doubt that Jesus predicted his death" put our
+  voice behind the doubt. Both cut.
+- **Our voice leaving room for invention (rule 5).** "Whoever first framed the claim, Jesus himself or the community…" and "the trial
+  narrative dramatises…" — cut.
+- **A critic attached to the wrong claim.** Crossley's tomb critique hung by "though" on Wright's account of Jewish *belief*; cut with
+  its footnote (the tomb caveat stands once, answered, with Matthew 28:13–15 now cited).
+- **A name with no introduction.** Cutting the concession-led openers left two drill answers starting on a bare "Mettinger"; the essay's
+  description was ported in.
+
+Leftovers: `docs/content-backlog.md` PEW-21.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"

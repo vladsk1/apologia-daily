@@ -157,6 +157,15 @@
 > sentence linking the earliest worship to deity, and the argument lens blocked it; the fix was the card's own sentence, ported.
 > When a cut removes a paragraph, check what the next sentence still needs from it.
 >
+> **⭐ 2026-11-29 — PEW-6 BATCH 5 DONE (15 of 26 essays, 15 of 27 mastery pages now through).** `earlycreed`, `jesuschar`,
+> `uniqueness` — essay and `ev-m-*` page each. 0 HERESY in three rounds; two pre-existing DRIFTs caught and cut (a mastery reply
+> calling the creed's "according to the Scriptures" an after-the-fact "scramble"; "a sceptic may *reasonably* doubt" Jesus predicted
+> his death). Three pages HAND IT OVER, three WITH A WORD OF GUIDANCE (all three mastery pages were NOT YET before). Leftovers: `docs/content-backlog.md` PEW-21 (two items need
+> the owner: the unscoped "2–5 years" in the earlycreed graded rubric, and a cut sentence that came from an owner-approved batch).
+> **11 essays and 12 mastery pages remain**; `hist_jesus` goes with its MK + ES mirrors. ⚠ **FIX THE TWIN IN THE SAME PASS:** a cut
+> applied to the essay's legend reply was missed on the mastery copy, and two lenses caught it a round later. Grep the mastery page
+> for every essay sentence you cut.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
