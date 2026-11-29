@@ -176,6 +176,15 @@
 > page never stating his scope at all. A scholar-label correction gets a `docs/scholar-labels.md` row (Sandmel's was added) and a Grep of
 > every page that names him.
 >
+> **⭐ 2026-11-29 — PEW-6 BATCH 7 DONE (21 of 26 essays, 21 of 27 mastery pages now through).** `jesus_as_god_nt`,
+> `paul-divinity`, `worship-of-jesus` — the deity-tier essays with no mirrors. 0 HERESY / 0 DRIFT; orthodoxy CLEAN on all six in both
+> full rounds; five pages HAND IT OVER, one WITH A WORD OF GUIDANCE. Leftovers: `docs/content-backlog.md` PEW-23 (three card-side
+> fixes, two owner decisions). **What remains: 5 essays and 6 mastery pages** — `hist_jesus`, `hands`, `jesus_claims` (each with its
+> MK/ES mirrors), `jesus-is-yahweh` (Dunn-pronoun ruling), `ev-m-isaiah53` — and `api/ask.js`. ⚠ **A PORT CAN BE VERBATIM AND STILL
+> WRONG WHERE IT LANDS:** a footnote sentence ("the argument above therefore leans on…") was copied word for word into a mastery box
+> where "the argument above" was a different argument, and the argument lens rated it a BREAK. Check what a ported sentence's
+> pointers point at in its NEW home, not only that the words match the source.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

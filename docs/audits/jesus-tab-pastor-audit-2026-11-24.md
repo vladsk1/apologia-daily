@@ -400,6 +400,34 @@ throughout. Neutrality and pastor on Sonnet, the rest on Opus: cross-model dual 
 
 Leftovers: `docs/content-backlog.md` PEW-22.
 
+## What was fixed 2026-11-29 (PEW-6 batch 7: `jesus_as_god_nt`, `paul-divinity`, `worship-of-jesus` — essay and mastery page each)
+
+Owner go-ahead 2026-11-29 ("Start batch 7"). All three are deity tier with no MK/ES mirrors.
+
+| | Before (planner) | Final |
+|---|---|---|
+| `library/jesus_as_god_nt.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-jesus_as_god_nt.html` | NOT YET | HAND IT OVER |
+| `library/paul-divinity.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-paul-divinity.html` | NOT YET | WITH A WORD OF GUIDANCE |
+| `library/worship-of-jesus.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-worship-of-jesus.html` | NOT YET | HAND IT OVER |
+
+**Gate.** Round 1: 13 read-only lenses. Round 2: all five across the six files. Round 3: citations on two mechanical fixes. 0 HERESY /
+0 DRIFT throughout; orthodoxy CLEAN on all six in both full rounds. Neutrality and pastor on Sonnet, the rest on Opus.
+
+**What the rounds caught.**
+- **A verbatim port that was wrong where it landed.** Footnote 19's "the argument above therefore leans on the Philippians hymn and on
+  Marana tha" was copied into a mastery box about creation, where it did not follow; the argument lens rated it a BREAK. The box was cut.
+- **A ported sentence that misparsed.** The card's "a confession he received … from a man who had been the movement's enemy" reads as Paul
+  receiving the creed from an enemy; cut from the essay (the card still carries it).
+- **A flat date on a study page.** The paul-divinity study page dated the creed "to within a few years" in its free summary, premise and
+  graded rubric; it now carries the card's scoped date, as the owner approved for the creed page.
+- **A defender with no source.** Moo was newly named on paul-divinity; his footnote and bibliography entry were ported from the sibling
+  essay that already carried them.
+
+Leftovers: `docs/content-backlog.md` PEW-23.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"
