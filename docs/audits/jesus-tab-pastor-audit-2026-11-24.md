@@ -314,6 +314,33 @@ spans. 0 HERESY / 0 DRIFT throughout. Neutrality and pastor on Sonnet, the rest 
 
 Leftovers: `docs/content-backlog.md` PEW-19.
 
+## What was fixed 2026-11-29 (PEW-6 batch 4: `christ-before-bethlehem`, `humanity`, `crucified-messiah` — essay and mastery page each)
+
+Owner go-ahead 2026-11-29 ("Start batch 4"). The first batch stamped under the CI pastor gate (`tools/pastor-gate.mjs`).
+
+| | Round 1 (pastor) | Final (round 2) |
+|---|---|---|
+| `library/christ-before-bethlehem.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `ev-m-christ-before-bethlehem.html` | NOT YET (Drill 3) | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `library/humanity.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE, near HAND IT OVER |
+| `ev-m-humanity.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+| `library/crucified-messiah.html` | HAND IT OVER | HAND IT OVER |
+| `ev-m-crucified-messiah.html` | NOT YET | HAND IT OVER WITH A WORD OF GUIDANCE |
+
+**Gate.** Round 1: 13 read-only lenses. Round 2: all five lenses across the six files. 0 HERESY / 0 DRIFT in both. Neutrality and
+pastor on Sonnet, the rest on Opus: cross-model dual consensus met.
+
+**What the rounds caught.**
+- **A cut took a premise with it.** The humanity Hardest reply lost its homage/Shema excursus (matching card and essay) and with it the
+  only sentence tying the earliest worship to deity. Fixed by porting the card's own sentence.
+- **Coached doubt.** The christ-before-bethlehem Drill 3 model answer told the believer to say "And I'll be honest, each of those can be
+  pushed on too". Cut.
+- **A defender named with no footnote.** Moo, newly named beside the Colossians dispute, now carries footnote 12 (an authored citation;
+  the work and his position confirmed by the citations lens).
+- **An accuracy correction.** "the Jerusalem church of the 30s" became the card's "the earliest Aramaic-speaking churches".
+
+Leftovers: `docs/content-backlog.md` PEW-20.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"

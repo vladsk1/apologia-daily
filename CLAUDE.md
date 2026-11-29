@@ -149,6 +149,14 @@
 > from 2026-11-29 without a `pastor` date (`tools/pastor-gate.mjs`); `tests/stray-markup.test.mjs` catches a stray ">" AND a closing
 > tag that lost its ">". ⚠ **When a planner's OLD/NEW block ends in a tag, the delimiter `>>>` is the LAST three ">" of the run** —
 > batch 3's reader took the first three and cut 23 tags short.
+> **⭐ 2026-11-29 — PEW-6 BATCH 4 DONE (12 of 26 essays, 12 of 27 mastery pages now through).** `christ-before-bethlehem`,
+> `humanity`, `crucified-messiah` — essay and `ev-m-*` page each. 0 HERESY / 0 DRIFT in two rounds; the two plain-reading essays
+> HAND IT OVER, the other four HAND IT OVER WITH A WORD OF GUIDANCE (two were NOT YET in round 1). First batch stamped under the new
+> CI pastor gate. Leftovers: `docs/content-backlog.md` PEW-20. **14 essays and 15 mastery pages remain.** ⚠ **A CUT CAN REMOVE A
+> PREMISE, NOT ONLY A CAVEAT:** cutting the humanity page's homage/Shema excursus (rightly, to match the card) also took the only
+> sentence linking the earliest worship to deity, and the argument lens blocked it; the fix was the card's own sentence, ported.
+> When a cut removes a paragraph, check what the next sentence still needs from it.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
