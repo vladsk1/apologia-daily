@@ -108,6 +108,10 @@ test('api/ask.js retains its core orthodoxy guardrails', () => {
     'salvation through christ alone',
     'begins to exist',        // the Kalam wording rule ("...that BEGINS to exist has a cause")
     'denominational neutrality',
+    'build the case on believing scholarship',  // READER-IN-THE-PEW block (PEW-6, 2026-12-03)
+    'a dissent is never left standing',
+    'inspiration-safe',
+    'the honesty floor',
   ];
   for (const s of required) assert.ok(ask.includes(s), `api/ask.js is missing a guardrail: "${s}"`);
 });

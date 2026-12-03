@@ -506,6 +506,26 @@ pass was made. Neutrality and pastor on Sonnet, the rest on Opus.
 **This closes the essay and mastery layer:** all 26 Jesus-tab essays and all 27 mastery pages have been through the reader-in-the-pew
 pass. Only `api/ask.js` remains. Leftovers: `docs/content-backlog.md` PEW-27.
 
+## What was fixed 2026-12-03 (PEW-6, last item: the reader-in-the-pew block in `api/ask.js`)
+
+Owner go-ahead 2026-12-03 ("Start api/ask.js"). The live AI's system prompt gained one block ("THE READER IN THE PEW — WHOSE VOICE BUILDS
+THE CASE") and a fourth FINAL SELF-CHECK item. Nothing existing was removed or reworded.
+
+**Gate.** Three rounds of read-only lenses (argument and orthodoxy on Opus; neutrality and pastor on Sonnet), one merged fix pass per round,
+lens-supplied wording used verbatim. Final: orthodoxy CLEAN (0 HERESY / 0 DRIFT), argument sound, neutrality CLEAN, pastor HAND IT OVER.
+
+**What the rounds caught.**
+- **The ported dissent rule contradicted denominational neutrality** (argument BREAK; all four lenses). It now says the neutrality rule
+  governs disputes between Christian traditions and no verdict is landed there.
+- **"Scripture first" read as presentation order.** It now says the rule decides whose voice carries the case, not the order of evidence.
+- **"Leave it out" invited hiding a real difficulty.** The rule now names what may never be cut and requires the answer to end on the reason
+  the case still stands.
+- **"Name a defender" invited a name from a guess.** Now: only if confident that scholar holds the view; otherwise the reason without a name.
+- **The inspiration rule had only its prohibitions.** It now affirms that the Gospels faithfully report Jesus and allows "selected, arranged,
+  translated and summarised".
+
+**Not tested:** live model behaviour (only possible after deploy). Leftovers: `docs/content-backlog.md` PEW-28. **PEW-6 is complete.**
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"

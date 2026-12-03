@@ -211,6 +211,17 @@
 > capital letter and every port came from a card sentence the owner had already settled (the Dunn sentence, PEW-26). The batches that
 > took three and four rounds were the ones where a claim was narrowed or a label chosen mid-batch.
 >
+> **⭐ 2026-12-03 — PEW-6 IS COMPLETE: the live AI now carries the READER-IN-THE-PEW rule.** `api/ask.js` gained a block "THE READER
+> IN THE PEW — WHOSE VOICE BUILDS THE CASE" (rule items 1–6 adapted to an answer) and a fourth FINAL SELF-CHECK item; nothing existing
+> was reworded. Three gate rounds; final: orthodoxy CLEAN, argument sound, neutrality CLEAN, pastor HAND IT OVER. Leftovers and the
+> owed **live check** (model behaviour was not testable before deploy): `docs/content-backlog.md` PEW-28. ⚠ **A RULE WRITTEN FOR A PAGE
+> CAN CONTRADICT A RULE WRITTEN FOR THE PROMPT:** ported word for word, "a bare 'this is debated' is an unanswered doubt — answer it or
+> leave it out … land our verdict" told the AI to take sides on baptism or predestination, where DENOMINATIONAL NEUTRALITY tells it to say
+> that the traditions differ. All four lenses caught it. When a content rule is moved into a prompt, read it against every other
+> instruction in that prompt and write the tiebreak into the rule itself. ⚠ Two more that the lenses caught: "Scripture first" read as
+> presentation order (it means whose voice carries the case), and "leave it out" is the cheapest way for a model to obey, so the rule
+> must say which concessions may never be cut.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
