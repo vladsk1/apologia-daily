@@ -222,6 +222,18 @@
 > presentation order (it means whose voice carries the case), and "leave it out" is the cheapest way for a model to obey, so the rule
 > must say which concessions may never be cut.
 >
+> **⭐ 2026-12-04 — RESURRECTION TAB, CARD LAYER DONE (reader-in-the-pew pass on all 8 cards of `ev-s2.html`, MK/ES mirrors synced).**
+> Two gate rounds (9 lenses, then 5); 0 HERESY; pastor ratings 0 / 4 / 4 → 1 hand it over, 7 with a word of guidance, 0 not yet.
+> Orthodoxy left two older passages flagged at DRIFT level, non-blocking, because no certified sentence exists to port (`arg-paul`
+> "reaches us second-hand"; `arg-burial` "the later Gospels work to relieve the embarrassment") — `docs/content-backlog.md` RPEW-3.
+> Owner's calls: RPEW-2. Leftovers: RPEW-1. **What remains: the 8 essays and 8 study pages (RPEW-4).** Audit:
+> `docs/audits/resurrection-tab-pastor-audit-2026-12-03.md`. ⚠ **THE CARDS HAD CLAIMED MORE THAN THEIR ESSAYS IN FOUR PLACES, AND THE
+> RETIRED-CLAIMS CHECK SAW NONE OF THEM:** the five hundred and James inside "the creed Paul received" stood on three cards in wording
+> the pattern does not match. A pastor's-eye pass is not only a hedge-removal pass — give the citations lens the whole card.
+> ⚠ **A MIRROR WORKER CAN CUT THE OLD SENTENCE AND FORGET THE NEW ONE:** on the Macedonian copy that left "crossed the one line their
+> monotheism had always drawn" standing bare. Seven such misses were found only by reading every span against the English; a tag and
+> line count cannot see them.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
