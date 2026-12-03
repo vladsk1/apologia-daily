@@ -202,6 +202,15 @@
 > his channel of information it read as a redefinition and contradicted the page's own quiz item. Port the reply whole, or not at all.
 > ⚠ **A META OR TITLE CHANGE NEEDS `node tools/build-search-index.mjs`** — batch 8's first push went red on nav-consistency for exactly that.
 >
+> **⭐ 2026-12-03 — PEW-6 BATCH 10 DONE: THE ESSAY AND MASTERY LAYER IS COMPLETE (26 of 26 essays, 27 of 27 mastery pages).**
+> `jesus-is-yahweh` was the last pair. One gate round, five lenses, all passed with nothing blocking, so no fix pass was made. Leftovers:
+> `docs/content-backlog.md` PEW-27. **What remains of PEW-6: `api/ask.js` only** (a gated file; any change to its instruction blocks
+> re-clears argument + orthodoxy). Still the owner's to decide: "arguably dominant" (never add or remove it until ruled), the two
+> "Contested · not bedrock" badges on `ev-m-jesus_claims.html`, and the virgin-birth share card. ⚠ **A CLEAN FIRST ROUND IS WHAT A
+> CUT-AND-PORT PLAN LOOKS LIKE WHEN THE CARD WAS FIXED FIRST:** this pair needed no second round because every authored word was a
+> capital letter and every port came from a card sentence the owner had already settled (the Dunn sentence, PEW-26). The batches that
+> took three and four rounds were the ones where a claim was narrowed or a label chosen mid-batch.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

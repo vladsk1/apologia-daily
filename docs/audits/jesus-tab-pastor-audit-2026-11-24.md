@@ -483,6 +483,29 @@ the passage exists, and checked read-only by orthodoxy and neutrality; they stay
 
 Leftovers: `docs/content-backlog.md` PEW-25.
 
+## What was fixed 2026-12-03 (PEW-6 batch 10, the last pair: `jesus-is-yahweh` essay + mastery page)
+
+Owner go-ahead 2026-12-03 ("Start final batch"), after the Dunn label and pronoun were settled on 2026-11-30 (PEW-26).
+
+| | Before (planner) | Final |
+|---|---|---|
+| `library/jesus-is-yahweh.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE |
+| `ev-m-jesus-is-yahweh.html` | NOT YET | WITH A WORD OF GUIDANCE |
+
+**Gate.** One round of five read-only lenses on the applied text; every lens passed both files (0 HERESY / 0 DRIFT / 0 BREAK), so no fix
+pass was made. Neutrality and pastor on Sonnet, the rest on Opus.
+
+**What the plan fixed.**
+- **The rubric and share card ended on a list of limits.** `ARG_PREMISES[2]` closed with a parenthesis naming McGrath and four caveats;
+  it now ends on the two-natures confession.
+- **A scholar made to say what he does not hold.** The accordion introduced "a distinct, subordinate figure, not a person of the one God"
+  as James McGrath's argument; his ledger row says he must never be filed with those who deny Jesus is God by nature. The lead-in is cut.
+- **Five flashcards drilled limits**, and the Drill 3 model volunteered them unprompted.
+- **The Dunn sentence** now matches the card on every tier and ends on our reply.
+
+**This closes the essay and mastery layer:** all 26 Jesus-tab essays and all 27 mastery pages have been through the reader-in-the-pew
+pass. Only `api/ask.js` remains. Leftovers: `docs/content-backlog.md` PEW-27.
+
 ## What should stay
 
 Retiring the probability figures and the *echad* argument; "even on the critics' date, Daniel predates Jesus"
