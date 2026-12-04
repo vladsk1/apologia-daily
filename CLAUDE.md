@@ -237,6 +237,11 @@
 > every reviewer on Opus, 0 HERESY / 0 BREAK; all six now "with a word of guidance" (four were "not yet"). Leftovers: RPEW-5.
 > Next batch: `appearances`, `emptytomb`, `paulconv` (MK/ES essay mirrors move with them). ⚠ **A planner's OLD/NEW pair can drop
 > a closing `>`** — the stray-markup test caught `</p` on the burial essay; lint every pair for tag balance before applying.
+> **Then RPEW-4 batch 2 done:** `appearances`, `emptytomb`, `paulconv` (essay + study page each, MK/ES essay mirrors synced and
+> Opus-checked), two rounds on Opus, 0 HERESY / 0 BREAK; pastor: three "hand it over", three "with a word of guidance". Leftovers:
+> RPEW-6. Left: `sceptics`, `minimalfacts`, after the owner's James ruling (RPEW-2 (5)). ⚠ **A certified sentence is certified
+> for its own context:** a model answer ported from the burial page ("you are … skipping the Judean evidence") was fair to the
+> sceptic it answered there and a strawman of Crossan here — the argument lens blocked it. Re-check who a port now answers.
 >
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what

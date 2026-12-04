@@ -163,3 +163,11 @@ study pages (RPEW-4). Pastoral sign-off is still pending.
 - **What changed:** 140 planned edits, almost all cuts of repeated caveats and self-commentary, plus verbatim ports from the certified cards and essays; then one merged fix pass of 9. The known-tomb caveat now stands once per topic, before the verdict; the deity-tier wording "in defiance of the *Shema*" / "the one line their whole religion forbade" / "abandon the Sabbath" is gone from postres; the burial scorer neither requires nor rewards the known-tomb claim.
 - **Gate:** two rounds, all reviewers on Opus, read-only, files hash-verified: round 1 (argument, orthodoxy, neutrality, pastor, citations) 0 HERESY / 0 BREAK; round 2 (four lenses) confirmed all 9 fixes. Full record in each file's stamp.
 - **Left:** backlog RPEW-5 (23 optional or pre-existing items), RPEW-3 essay work, RPEW-2 owner rulings. Pastoral sign-off still pending.
+
+### What was fixed 2026-12-04 — RPEW-4 batch 2 (`appearances`, `emptytomb`, `paulconv`: essay + study page each, plus the MK/ES essay mirrors)
+
+- **Pastor lens after round 2:** appearances essay HAND IT OVER; appearances study page WITH GUIDANCE; empty-tomb essay WITH GUIDANCE; empty-tomb study page HAND IT OVER; Paul essay WITH GUIDANCE; Paul study page WITH GUIDANCE. No NOT YET.
+- **What changed:** 115 planned edits (cuts of repeated caveats and self-commentary, ports from the certified cards and essays, one move), then one merged fix pass of 9. The known-tomb caveat stands once per topic, before the answers; sincerity-not-proof stands once, before the verdict; dissenters are no longer named in the free FAQs; the bodily resurrection is confessed at each verdict.
+- **The one blocking catch:** a model answer ported from the burial study page told readers Crossan "skips the Judean evidence" — true of the sceptic it answered there, false of Crossan, who engages it. Cut. Lesson: a certified sentence is certified for its own context; re-check who it now answers.
+- **Gate:** two rounds, all reviewers on Opus, read-only, files hash-verified. Round 2 read only around each fix (cheaper) and confirmed all 9. Full record in each file's stamp.
+- **Left:** backlog RPEW-6 (17 optional, pre-existing or essay-work items), RPEW-2 owner rulings. Pastoral sign-off still pending.
