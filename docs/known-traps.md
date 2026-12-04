@@ -57,8 +57,11 @@ wrong · what to say instead.
 - **"Nicaea, 300 bishops."** Use "roughly 250 to 318" (the sources vary); "300" is rounded folklore.
 - **Francis Collins for ID.** Collins founded BioLogos to *oppose* the design inference — never
   recruit him as a premise for intelligent design.
-- **"Paul wrote the creed."** Paul **received** the 1 Cor 15:3–7 formula (he says so); it predates
-  him. Don't say he authored it.
+- **"Paul wrote the creed."** Paul **received** the 1 Cor 15:3–5 formula (he says so); it predates
+  him. Don't say he authored it. Whether v. 7 ("then he appeared to James") belonged to the received
+  formula or was Paul's own addition is debated — either way it is early tradition Paul passes on. Don't
+  say as settled that the received / earliest creed names James (or, conversely, that v. 7 is Paul's own addition), and don't pin the "within a few years"
+  dating on v. 7 (owner ruling RPEW-2 (5), 2026-12-04).
 - **"7 manuscripts for Plato."** A discredited apologetics figure; don't use the manuscript-count
   comparison in that form.
 
