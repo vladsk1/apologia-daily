@@ -156,3 +156,10 @@ read-only fidelity reviewer (7 misses found and fixed across the two).
 flagged at DRIFT level on `arg-paul` and `arg-burial` (RPEW-3) — the smaller leftovers (RPEW-1), and the eight essays and eight
 study pages (RPEW-4). Pastoral sign-off is still pending.
 
+
+### What was fixed 2026-12-04 — RPEW-4 batch 1 (`burial`, `postres`, `disciplesbelief`: essay + study page each)
+
+- **Before → after (pastor lens):** burial essay NOT YET → WITH GUIDANCE; burial study page NOT YET → WITH GUIDANCE; postres essay WITH GUIDANCE → WITH GUIDANCE; postres study page NOT YET → WITH GUIDANCE; disciplesbelief essay WITH GUIDANCE → WITH GUIDANCE; disciplesbelief study page NOT YET → WITH GUIDANCE (close to HAND IT OVER).
+- **What changed:** 140 planned edits, almost all cuts of repeated caveats and self-commentary, plus verbatim ports from the certified cards and essays; then one merged fix pass of 9. The known-tomb caveat now stands once per topic, before the verdict; the deity-tier wording "in defiance of the *Shema*" / "the one line their whole religion forbade" / "abandon the Sabbath" is gone from postres; the burial scorer neither requires nor rewards the known-tomb claim.
+- **Gate:** two rounds, all reviewers on Opus, read-only, files hash-verified: round 1 (argument, orthodoxy, neutrality, pastor, citations) 0 HERESY / 0 BREAK; round 2 (four lenses) confirmed all 9 fixes. Full record in each file's stamp.
+- **Left:** backlog RPEW-5 (23 optional or pre-existing items), RPEW-3 essay work, RPEW-2 owner rulings. Pastoral sign-off still pending.

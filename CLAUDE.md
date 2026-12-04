@@ -233,6 +233,10 @@
 > ⚠ **A MIRROR WORKER CAN CUT THE OLD SENTENCE AND FORGET THE NEW ONE:** on the Macedonian copy that left "crossed the one line their
 > monotheism had always drawn" standing bare. Seven such misses were found only by reading every span against the English; a tag and
 > line count cannot see them.
+> **Later the same day — RPEW-4 batch 1 done:** `burial`, `postres`, `disciplesbelief` (essay + study page each), two gate rounds,
+> every reviewer on Opus, 0 HERESY / 0 BREAK; all six now "with a word of guidance" (four were "not yet"). Leftovers: RPEW-5.
+> Next batch: `appearances`, `emptytomb`, `paulconv` (MK/ES essay mirrors move with them). ⚠ **A planner's OLD/NEW pair can drop
+> a closing `>`** — the stray-markup test caught `</p` on the burial essay; lint every pair for tag balance before applying.
 >
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
