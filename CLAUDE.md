@@ -243,6 +243,14 @@
 > for its own context:** a model answer ported from the burial page ("you are … skipping the Judean evidence") was fair to the
 > sceptic it answered there and a strawman of Crossan here — the argument lens blocked it. Re-check who a port now answers.
 >
+> **Then RPEW-4 batch 3 done — the Resurrection tab is complete (8 cards, 8 essays, 8 study pages):** `sceptics`, `minimalfacts`
+> (essay + study page each, MK/ES minimal-facts mirrors synced and Opus-checked), two rounds on Opus, 0 HERESY / 0 BREAK; pastor:
+> three "hand it over", one "with a word of guidance". The owner said "do batch 3" without a James ruling, so the CAUTIOUS reading
+> was applied to these four files (v. 7's place in the received formula debated, stated once; either way early tradition) — the
+> card layer still says "the creed names James" (RPEW-2 (5), owner to confirm). Leftovers: RPEW-7. ⚠ **A port can carry the card's
+> looser wording into the essay tier:** the card's "accepted by a majority of historians" widened Habermas's "scholars surveyed favour
+> arguments for" — four lenses caught it; the essay keeps the footnote's wording and the cards are logged to follow.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

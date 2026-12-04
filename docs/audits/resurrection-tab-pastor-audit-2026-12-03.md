@@ -171,3 +171,13 @@ study pages (RPEW-4). Pastoral sign-off is still pending.
 - **The one blocking catch:** a model answer ported from the burial study page told readers Crossan "skips the Judean evidence" — true of the sceptic it answered there, false of Crossan, who engages it. Cut. Lesson: a certified sentence is certified for its own context; re-check who it now answers.
 - **Gate:** two rounds, all reviewers on Opus, read-only, files hash-verified. Round 2 read only around each fix (cheaper) and confirmed all 9. Full record in each file's stamp.
 - **Left:** backlog RPEW-6 (17 optional, pre-existing or essay-work items), RPEW-2 owner rulings. Pastoral sign-off still pending.
+
+### What was fixed 2026-12-04 — RPEW-4 batch 3 (`sceptics`, `minimalfacts`: essay + study page each, plus the MK/ES minimal-facts essay mirrors)
+
+- **James:** the owner said "do batch 3" without choosing, so the cautious reading was applied in these four files — the received creed core is 1 Cor 15:3–5; whether v. 7 belonged to it is debated (stated once per file); either way it is early tradition, and Paul knew James personally (Gal 1:19). The card layer is not yet changed (RPEW-2 (5)).
+- **Pastor lens after round 2:** sceptics essay HAND IT OVER; sceptics study page WITH GUIDANCE (before: NOT YET); minimal-facts essay HAND IT OVER; minimal-facts study page HAND IT OVER (before: NOT YET).
+- **What changed:** 69 planned edits, then one merged fix pass. The empty tomb is still never a minimal fact; the FAQ now gives Habermas's own claim (roughly three-quarters of the scholars surveyed favour arguments for it) instead of "accepted by a majority of historians"; Allison's demoted line is no longer quoted as his words; the study pages no longer coach the believer to concede.
+- **The one blocking catch:** the sceptics study page answered "the appearance to James was added later" by asserting v. 7 was in the creed — the very point in dispute. Now answered on either reading.
+- **Gate:** two rounds, all reviewers on Opus, read-only, files hash-verified; round 2 read only around each fix. Full record in each file's stamp.
+- **Left:** backlog RPEW-7 (11 items, incl. porting the narrower empty-tomb wording to the cards), the RPEW-2 owner rulings. Pastoral sign-off still pending.
+- **Status:** all 8 cards, 8 essays and 8 study pages of the Resurrection tab have now had the reader-in-the-pew pass.
