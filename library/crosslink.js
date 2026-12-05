@@ -59,7 +59,7 @@
   var CREED = {
     slug: 'earlycreed',
     essay: '/library/earlycreed.html',
-    label: 'The early creed of 1 Corinthians 15:3–7'
+    label: 'The early creed of 1 Corinthians 15:3–5'
   };
   var RESURRECTION = {
     slug: 'minimal',
