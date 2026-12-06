@@ -203,3 +203,18 @@ Round 1: only ev-m-archaeology was rated NOT YET; the others did not block. Roun
 | ev-m-canon.html | with a word | OBJ[1] doubt-sentence cut; "This is genuinely contested." cut; badge "Early"; glossary scoped "(usually dated c. 170–200)" |
 
 Leftovers: `docs/content-backlog.md` RBPEW-2.
+
+## What was fixed 2026-12-06 (RBPEW-3, essays batch 2: prophecy, consistency, eyewitnesses)
+
+Round 1: only library/prophecy.html was rated NOT YET (narrowly, on the over-claims in the new nations sections); the others did not block. Round-2 ratings below.
+
+| File | Pastor (round 2) | Main change |
+|---|---|---|
+| library/prophecy.html | with a word (was NOT YET) | new sections on Tyre, Cyrus and Jeremiah's seventy years (owner-requested), each ending on its verdict; over-claims cut ("on any dating", "remarkable precision", "firmly placed in 605", Daniel 1:1 anchor); arithmetic made consistent ("within two or three years of seventy"); LXX shorter-edition point answered in one sentence |
+| ev-m-prophecy.html | **HAND IT OVER** | broken tag repaired; bounded verdict trimmed |
+| library/consistency.html | with a word | FAQ "Neither is certain, and the texts don't tell us which is right" (both copies) |
+| ev-m-consistency.html | with a word | "Defenders concede"; "The honest scope:" label cut |
+| library/eyewitnesses.html | with a word | FAQ now answers first: "No. The essay's reply isn't to deny that memory drifts…" (both copies) |
+| ev-m-eyewitnesses.html | with a word | OBJ[0] model opens on the answer; four limit-ending sentences cut; glossary wording restored to the owner-approved form |
+
+Leftovers: `docs/content-backlog.md` RBPEW-3.
