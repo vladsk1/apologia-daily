@@ -188,3 +188,18 @@ Gathercole port; a "won few followers" fence on Hengel (essay 237 omits it); the
 deep tier (orthodoxy's wording: "how those lines should be read is debated"), still with no believing answer, because no essay
 covers Tyre, Cyrus or Jeremiah. Owner decision owed: commission an essay, trim the card to what the essays carry, or leave it.
 Everything left: `docs/content-backlog.md` RBPEW-1.
+
+## What was fixed 2026-12-06 (RBPEW-2, essays batch 1: manuscript, archaeology, canon)
+
+Round 1: only ev-m-archaeology was rated NOT YET; the others did not block. Round-2 ratings below.
+
+| File | Pastor (round 2) | Main change |
+|---|---|---|
+| library/manuscript.html | **HAND IT OVER** | limit-endings cut (premises, Ehrman "subtler claim", "Two honesties", Tacitus aside); limits paragraph de-hedged; Conclusion ends on "We can be confident we are reading what the apostolic generation wrote." Kenyon fence kept. |
+| ev-m-manuscript.html | with a word | memorised layer aligned to the essay; P52 summary ported from ev-s4; Metzger port withdrawn; OBJ[1] restored to certified wording |
+| library/archaeology.html | with a word | "that should be conceded plainly" cut (essay, FAQ 3 and its JSON-LD twin) |
+| ev-m-archaeology.html | with a word (was NOT YET) | "conceded plainly" refrain gone; critics-against-Hoffmeier clause cut; Kitchen caveat said once with McConville named; flashcard 12 now lands the verdict (declared port of FAQ 3 + Conclusion) |
+| library/canon.html | **HAND IT OVER** | Serapion summing-up moved after its footnote; conclusion kept on its verdict |
+| ev-m-canon.html | with a word | OBJ[1] doubt-sentence cut; "This is genuinely contested." cut; badge "Early"; glossary scoped "(usually dated c. 170–200)" |
+
+Leftovers: `docs/content-backlog.md` RBPEW-2.
