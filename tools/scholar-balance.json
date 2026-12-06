@@ -9,6 +9,11 @@
   ],
   "defenders": [
     { "name": "Richard Bauckham", "pattern": "\\bBauckham\\b" },
+    { "name": "James K. Hoffmeier", "pattern": "\\bHoffmeier\\b" },
+    { "name": "Joseph Verheyden", "pattern": "\\bVerheyden\\b" },
+    { "name": "Alexander Mittelstaedt", "pattern": "\\bMittelstaedt\\b" },
+    { "name": "Karl Armstrong", "pattern": "\\bKarl Armstrong\\b" },
+    { "name": "David Seccombe", "pattern": "\\bSeccombe\\b" },
     { "name": "Larry Hurtado", "pattern": "\\bHurtado\\b" },
     { "name": "N. T. Wright", "pattern": "\\bWright\\b" },
     { "name": "Gordon Fee", "pattern": "\\bFee\\b" },

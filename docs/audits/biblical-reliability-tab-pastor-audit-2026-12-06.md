@@ -146,3 +146,45 @@ Sanders, Casey, Levine used as hostile witnesses). Authorship's refrains are far
 - **Orthodoxy:** prophecy (granted unfulfilled prophecy, Tyre); jewishness (unjust-judge parable).
 - **Neutrality:** manuscript L77 ("questionable spots" for the longer ending of Mark / the woman caught in adultery); consistency L782 ("Adamic covenant").
 - **Citations:** every "not in the essay" item above.
+
+## What was fixed 2026-12-06 (RBPEW-1, the whole fix queue in one batch)
+
+All twelve cards in one pass (the planned three batches were merged, because the cut/move/port items and the bench ports touched
+the same paragraphs). One read-only Opus planner per card group read card + paired essay in full and proposed exact-match
+CUT > MOVE > PORT edits; a script asserted each OLD string once; then three gate rounds, every lens a read-only Opus Explore
+agent, `ev-s4.html` md5 checked before and after each round (unchanged by every reviewer).
+
+| Round | Edits | Lenses | Result |
+|---|---|---|---|
+| 1 | ~182 planner edits | citations, argument, orthodoxy, neutrality, pastor | 0 HERESY; neutrality 1 BREAK (a ported Servant reply on deadseascrolls without its concession); ~20 smaller requests |
+| 2 | 20 merged fixes | same five | all five STAMPABLE; 0 BREAK; 8 small requests (incl. orthodoxy known-traps: my free-tier "on the standard view, were not copying each other" hardened John's independence) |
+| 3 | 8 fixes | same five, narrow | all five STAMPABLE, 0 findings |
+
+| Measure | Before | After | How measured |
+|---|---|---|---|
+| HAND IT OVER / WITH GUIDANCE / NOT YET | 0 / 3 / 9 | **12 / 0 / 0** | pastor lens, rounds 2–3 |
+| Named defence v named dissent (+ hostile witness) | 63 v 8 (+8) | 75 v 7 (+8) | `node tools/check-scholar-balance.mjs ev-s4.html` |
+| Hedges | — | 28 (0.8/1k words) | same |
+| Units flagged by the counter | 4 | 2 (jewishness PLAIN-TIER: Vermes, used as a hostile witness, pastor-passed; authorship REFRAIN: the Cerinthus report, once in the deep tier and once in Research Line 5) | same |
+
+What the pass did, by kind: wrong-tier caveats cut from free summaries, Q&A, The Case, Plainly and the explain scripts; every
+verdict box but prophecy's reordered so the one bounded limit comes first and the earned verdict last (prophecy left to the
+owner); named defenders ported from the essays (Hoffmeier on archaeology; Verheyden and Keener on canon; Mittelstaedt, Armstrong,
+Seccombe, Robinson, Hemer and Keener on earlydate; Martin Hengel, Bauckham and Gathercole on authorship; Davidson/Beale/Gladd on
+consistency); the "unjust judge = a story about God" parables run cut from jewishness (no essay behind it); manuscript's "the
+questionable spots" for the longer ending of Mark / the woman caught in adultery made neutral; consistency's "Adamic covenant"
+(a Reformed term) removed.
+
+Declined on record (each lens agreed): porting a longer Tuckett limit into eyewitnesses Line 2 (round 3 instead replaced the
+sentence with the essay's own, because the old wording credited Tuckett with the essay's summary); trimming the eyewitness
+Gathercole port; a "won few followers" fence on Hengel (essay 237 omits it); the archaeology Hoffmeier limit port; consistency's
+"across confessions".
+
+**The lesson of this batch, and it is the same one again: every round-2 finding was in a string I authored.** The free-tier
+"on the standard view, were not copying each other" (a known trap), "Even at its most modest" (left pointing at a cut paragraph),
+"The simplest reading." (our voice claiming the minority's word). The ports survived.
+
+**`arg-prophecy` is still the owner's.** The five "honest readers should say so" Tyre refrains are down to one statement in the
+deep tier (orthodoxy's wording: "how those lines should be read is debated"), still with no believing answer, because no essay
+covers Tyre, Cyrus or Jeremiah. Owner decision owed: commission an essay, trim the card to what the essays carry, or leave it.
+Everything left: `docs/content-backlog.md` RBPEW-1.
