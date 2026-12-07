@@ -218,3 +218,12 @@ Round 1: only library/prophecy.html was rated NOT YET (narrowly, on the over-cla
 | ev-m-eyewitnesses.html | with a word | OBJ[0] model opens on the answer; four limit-ending sentences cut; glossary wording restored to the owner-approved form |
 
 Leftovers: `docs/content-backlog.md` RBPEW-3.
+
+## What was fixed 2026-12-07 (RBPEW-4, the prophecy card re-ported from the essay)
+
+| File | Pastor (round 2) | Main change |
+|---|---|---|
+| ev-s4.html `arg-prophecy` | with a word | Tyre, Cyrus and Jeremiah wording brought into line with the certified essay; nothing the essay does not claim is now claimed; the Cyrus section ends on the essay's verdict |
+| ev-s4.mk.html, ev-s4.es.html | not read by the pastor lens | same changes, AI-translated (pending native gate) |
+
+Leftovers: `docs/content-backlog.md` RBPEW-4.
