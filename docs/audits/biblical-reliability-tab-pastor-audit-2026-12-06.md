@@ -257,3 +257,17 @@ Round 1: 0 HERESY / 0 DRIFT; one BREAK (a cut half-applied on ev-m-authorship, l
 | ev-m-authorship.html | **HAND IT OVER** (was NOT YET in round 1 for the broken sentence) | the same refrains cut from the summary, syllogism, ARG_PREMISES, flashcards, ORDER, OBJ models; two duplicate objection blocks and two "The room" boxes removed |
 
 Leftovers: `docs/content-backlog.md` RBPEW-6.
+
+## What was fixed 2026-12-07 (RBPEW-7, the RBPEW-6 leftovers)
+
+Owner chose groups A+B of the twelve RBPEW-6 leftovers. 26 edits over the six files (detail: `docs/content-backlog.md` RBPEW-7). One gate round on Opus, read-only, hashed before and after:
+
+| Lens | Result |
+|---|---|
+| citations | 6/6 PASS, 0 ERROR (1 optional CHECK: badge dispute now stated only in words) |
+| argument | 6/6 PASS (2 POLISH) |
+| orthodoxy | CLEAN 6/6; 1 clarifier candidate ("not inerrancy or the resurrection"), left — the appositive fences it |
+| neutrality | 0 BREAK / 0 WEAK (2 POLISH) |
+| pastor | HAND IT OVER — names essay, ev-m-names, gospel-authorship essay, ev-m-authorship |
+
+Every edit removed weight; none added a hedge, a named dissenter or an inspiration concession to a plain tier. The polish points are logged, not applied.
