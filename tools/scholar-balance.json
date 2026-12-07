@@ -71,7 +71,9 @@
     { "name": "Benjamin Gladd", "pattern": "\\bGladd\\b" },
     { "name": "Philip Harner", "pattern": "\\bHarner\\b" },
     { "name": "Julius Mantey", "pattern": "\\bMantey\\b" },
-    { "name": "David Shepherd", "pattern": "David Shepherd" }
+    { "name": "David Shepherd", "pattern": "David Shepherd" },
+    { "name": "Lewis Ayres", "pattern": "Ayres", "note": "Patristic historian (Nicaea and Its Legacy, 2004); cited on the slow reception of homoousios after 325." },
+    { "name": "Fred Sanders", "pattern": "Fred Sanders" }
   ],
   "dissenters": [
     { "name": "Bart Ehrman", "pattern": "\\bEhrman\\b" },
@@ -130,6 +132,10 @@
       "defender": ["James D. G. Dunn"],
       "dissenter": ["Paula Fredriksen"],
       "why": "On Wrede's messianic-secret theory Dunn argued AGAINST Wrede — that the secrecy in Mark has a historical rather than a purely theological origin (library/jesus-messiah-claim.html, footnote 14, 'The Messianic Secret in Mark'). He is this card's named reply to Wrede, not a dissenter from it. Paula Fredriksen is the card's second named objection, with a section of her own ('He never plainly said it' — stated fairly, where she is named in the first sentence), so she counts as dissent here."
+    },
+    "ev-s6.html#arg-constantine_myth": {
+      "witness": ["Bart Ehrman"],
+      "why": "On this card's question (did Constantine or Nicaea invent the Trinity / the deity of Jesus?) Ehrman argues AGAINST the myth: the card cites him as a skeptic who has dismantled the pagan-copycat thesis, and its pointer names his developmental thesis only as what the essay answers. He is a hostile witness here, not the objection."
     },
     "ev-s3.html#arg-hist_jesus": {
       "witness": ["Bart Ehrman", "Maurice Casey"],
