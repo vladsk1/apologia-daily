@@ -1,9 +1,9 @@
 {
   "generated": "tools/build-objections.mjs",
   "note": "Harvested VERBATIM (reply side) from certified ev-m-*.html mastery pages. Do not hand-edit; re-run the build.",
-  "count": 327,
+  "count": 326,
   "categories": {
-    "Biblical Reliability": 38,
+    "Biblical Reliability": 37,
     "General": 68,
     "God's Existence": 48,
     "Jesus": 66,
@@ -73,16 +73,16 @@
       "argName": "The Argument from Undesigned Coincidences",
       "category": "Biblical Reliability",
       "front": "A critic says the author of Acts simply mined Paul’s letters. Your reply?",
-      "back": "Dependence has not been ruled out, but Acts does not behave like a document built out of the letters: it never verbatim-quotes them and diverges where a borrower would lean on his source — suggestive rather than decisive. The real weight falls on the shape of the agreements: harmonizers connect the dots; these texts leave them unconnected.",
+      "back": "Acts does not behave like a document built out of the letters: it never verbatim-quotes them and diverges where a borrower would lean on his source — suggestive rather than decisive. The real weight falls on the shape of the agreements: harmonizers connect the dots; these texts leave them unconnected.",
       "source": "ev-m-coincidences.html"
     },
     {
-      "id": "coincidences-what-does-the-literary-dependence-objection-righ",
+      "id": "coincidences-how-far-does-the-literary-dependence-objection-r",
       "arg": "coincidences",
       "argName": "The Argument from Undesigned Coincidences",
       "category": "Biblical Reliability",
-      "front": "What does the literary-dependence objection rightly force a defender to concede?",
-      "back": "That where a coincidence holds only between texts in a known dependence relation — especially Mark and a Gospel that used Mark — redaction is a live alternative and such cases carry less weight. A defender cannot simply wave away Markan priority, the majority view; McGrew herself treats cases as having different strengths and sets aside ones too weak to lean on.",
+      "front": "How far does the literary-dependence objection reach?",
+      "back": "Where a coincidence holds only between texts in a known dependence relation — especially Mark and a Gospel that used Mark — redaction is a live alternative and such cases carry less weight. McGrew herself treats cases as having different strengths and sets aside ones too weak to lean on. But the objection does not reach the strongest cases.",
       "source": "ev-m-coincidences.html"
     },
     {
@@ -109,7 +109,7 @@
       "argName": "The Argument from Undesigned Coincidences",
       "category": "Biblical Reliability",
       "front": "Why should the “green grass” case be held loosely?",
-      "back": "Mark’s green grass and John’s nearby Passover cohere, since the grass is green only briefly in spring. But this is where the literary-dependence objection bites hardest: if John knew Mark, he could have inferred the season from Mark, so the case should be conceded as weak if John used Mark and dropped from the load-bearing cases.",
+      "back": "Mark’s green grass and John’s nearby Passover cohere, since the grass is green only briefly in spring. But this is where the literary-dependence objection bites hardest: if John knew Mark, he could have inferred the season from Mark, so the case should be conceded as weak if John used Mark and dropped from the load-bearing cases. But that move has no purchase on cases where the explanatory detail is buried in an unrelated context for an unrelated reason.",
       "source": "ev-m-coincidences.html"
     },
     {
@@ -131,21 +131,12 @@
       "source": "ev-m-deadseascrolls.html"
     },
     {
-      "id": "deadseascrolls-what-is-pluriformity-and-why-must-the-honest-apo",
-      "arg": "deadseascrolls",
-      "argName": "The Dead Sea Scrolls and Old Testament Reliability",
-      "category": "Biblical Reliability",
-      "front": "What is pluriformity — and why must the honest apologist concede it?",
-      "back": "Before standardization, largely complete by the end of the first century AD, the biblical books circulated in more than one textual form at once. Conceding it is the price of telling the truth: the slogan that the Scrolls prove the Bible never changed is false as stated.",
-      "source": "ev-m-deadseascrolls.html"
-    },
-    {
       "id": "deadseascrolls-why-does-the-breadth-of-the-qumran-library-matte",
       "arg": "deadseascrolls",
       "argName": "The Dead Sea Scrolls and Old Testament Reliability",
       "category": "Biblical Reliability",
       "front": "Why does the breadth of the Qumran library matter?",
-      "back": "Fragments of every book of the Hebrew Bible except Esther (and, on most counts, Nehemiah, though that identification is debated) are among more than two hundred biblical scrolls. That is a whole library, not one lucky survival — a real cross-section of the text centuries before the medieval Masoretes.",
+      "back": "Fragments of every book of the Hebrew Bible except Esther (and, on most counts, Nehemiah) are among more than two hundred biblical scrolls. That is a whole library, not one lucky survival — a real cross-section of the text centuries before the medieval Masoretes.",
       "source": "ev-m-deadseascrolls.html"
     },
     {
@@ -226,7 +217,7 @@
       "argName": "The Argument from the Jewishness of Jesus",
       "category": "Biblical Reliability",
       "front": "“passages like Matthew 22:7 show the Gospels are post-war documents.”",
-      "back": "Grant that some Gospels were finished, and in places shaped, after 70 — which most of the field holds. But late shaping can add an anachronism; it does not supply the large body of accurate pre-war, Palestinian detail. A late hand explains a late fingerprint; it does not explain why the rest of the prints are early.",
+      "back": "Even if every one of those readings were granted, late shaping can add an anachronism; it does not by itself supply the large body of accurate pre-war, Palestinian detail. A late hand explains a late fingerprint; it does not explain why the rest of the prints are early.",
       "source": "ev-m-jewishness.html"
     },
     {
@@ -235,7 +226,7 @@
       "argName": "The Argument from the Jewishness of Jesus",
       "category": "Biblical Reliability",
       "front": "Why does the pre-70 detail matter against later invention?",
-      "back": "The Gospels assume a functioning Temple, a working priesthood, live Pharisee–Sadducee disputes, and a village map of pre-war Galilee — a world the war of 66–70 swept away. A later author reconstructing it from books would be prone to anachronism; the Gospels get it right in passing. A probabilistic, comparative judgment, not a proof.",
+      "back": "The Gospels assume a functioning Temple, a working priesthood, live Pharisee–Sadducee disputes, and a village map of pre-war Galilee — a world the war of 66–70 swept away. A later author reconstructing it from books would be prone to anachronism; the Gospels get it right in passing.",
       "source": "ev-m-jewishness.html"
     },
     {

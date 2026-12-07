@@ -227,3 +227,19 @@ Leftovers: `docs/content-backlog.md` RBPEW-3.
 | ev-s4.mk.html, ev-s4.es.html | not read by the pastor lens | same changes, AI-translated (pending native gate) |
 
 Leftovers: `docs/content-backlog.md` RBPEW-4.
+
+
+## What was fixed 2026-12-07 (RBPEW-5, essays batch 3: deadseascrolls, jewishness, coincidences)
+
+Round 1: 0 HERESY / 0 BREAK; no file NOT YET. Round 2: all five lenses pass. Round 3 (argument + pastor) confirmed the last five port/cut fixes. Final ratings below.
+
+| File | Pastor (final) | Main change |
+|---|---|---|
+| library/deadseascrolls.html | **HAND IT OVER** | meta/og/JSON-LD description ends on "remarkable stability, and pluriformity" |
+| ev-m-deadseascrolls.html | **HAND IT OVER** | "all except Esther"; slogan sentence cut from the honest box; pluriformity flashcard ends on the faithful-preservation verdict; checks[2] "within that stretch" |
+| library/jewishness.html | with a word | repeated caveats cut before round 1; no change after; bench gap baselined |
+| ev-m-jewishness.html | **HAND IT OVER** | "even granting" frame and "a late hand explains a late fingerprint" answer on flashcard 9, OBJ[1], the drill and the honest box; repeated "not a proof" refrain cut twice |
+| library/coincidences.html | **HAND IT OVER** | FAQ 2 "on the whole" (visible + JSON-LD; MK twin synced) |
+| ev-m-coincidences.html | with a word | third Pervo/Tyson copy cut from the P2 room box |
+
+Leftovers: `docs/content-backlog.md` RBPEW-5.

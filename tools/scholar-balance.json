@@ -87,7 +87,7 @@
     { "name": "Robert M. Price", "pattern": "Robert (M\\. )?Price" },
     { "name": "John Hick", "pattern": "\\bHick\\b" },
     { "name": "Jane Schaberg", "pattern": "\\bSchaberg\\b" },
-    { "name": "John J. Collins", "pattern": "(?<!Francis )\\bCollins\\b" },
+    { "name": "John J. Collins", "pattern": "(?<!Francis )(?<!London: )(?<!Londres: )\\bCollins\\b" },
     { "name": "Burton Mack", "pattern": "Burton (L\\. )?Mack\\b" },
     { "name": "Robert Funk", "pattern": "Robert (W\\. )?Funk\\b" },
     { "name": "H. S. Reimarus", "pattern": "\\bReimarus\\b" },
