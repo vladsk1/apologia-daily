@@ -243,3 +243,17 @@ Round 1: 0 HERESY / 0 BREAK; no file NOT YET. Round 2: all five lenses pass. Rou
 | ev-m-coincidences.html | with a word | third Pervo/Tyson copy cut from the P2 room box |
 
 Leftovers: `docs/content-backlog.md` RBPEW-5.
+
+
+## What was fixed 2026-12-07 (RBPEW-6, essays batch 4 of 4: names, gospel-authorship)
+
+Round 1: 0 HERESY / 0 DRIFT; one BREAK (a cut half-applied on ev-m-authorship, leaving a broken sentence), which made that page NOT YET. Round 2: all five lenses pass on all six files. With this batch, every Biblical Reliability essay and study page has been through the reader-in-the-pew pass.
+
+| File | Pastor (final) | Main change |
+|---|---|---|
+| library/names.html | **HAND IT OVER** | repeated "still debated / contested / ongoing" copies cut (kept once at the reply); "that model concedes" (Gregor & Blais) ported from the card; "before the books were written far away" cut; verdict ends on the verdict; FAQ 2 no longer names Tuckett in its first sentence |
+| ev-m-names.html | **HAND IT OVER** | flashcard prompts no longer ask for "the honest limit"; OBJ models open on the answer; "a fairness most defenders skip" cut; verdict box ends on the verdict; flashcard carries the resurrection fence |
+| library/gospel-authorship.html | **HAND IT OVER** | authorship refrains kept once each, in the deep tier, with answers; "Matthew's use of Mark" cut from the conclusion; FAQ 1 ends on the card's "strong and live"; "what the minority has done" |
+| ev-m-authorship.html | **HAND IT OVER** (was NOT YET in round 1 for the broken sentence) | the same refrains cut from the summary, syllogism, ARG_PREMISES, flashcards, ORDER, OBJ models; two duplicate objection blocks and two "The room" boxes removed |
+
+Leftovers: `docs/content-backlog.md` RBPEW-6.
