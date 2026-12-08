@@ -257,6 +257,8 @@
 > TPEW-1 shape recurred in a graded model answer:** cutting "Anyone who claims Genesis 1:26 proves… should stop. So the verse carries no
 > weight…" left only Heiser's warning, in his voice — three lenses caught it. Keep one "no" in our voice wherever a proof-text is raised.
 >
+> **Then TPEW-2 batch 2 done (2026-12-08):** `holy_spirit`, `philosophical_trinity`, `early_church_trinity` (essay + `ev-m-*` each). Two rounds, five read-only Opus lenses; 0 HERESY / 0 DRIFT; one round-1 BREAK fixed. Pastor: one HAND IT OVER, five WITH A WORD OF GUIDANCE. **8 pairs left.** ⚠ **Half a port is not a port:** the study page took the first half of the ev-s6 tritheism orthonote and dropped the second, turning a fence into a warm description of the Social model in our own voice. Port a fence whole.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

@@ -249,3 +249,18 @@ wanted the echad fences kept) — the summary copy stays.
 Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 BREAK, one DRIFT (the Gen 1:26 fence lost from a graded model answer — the TPEW-1 failure shape again, caught by orthodoxy, argument and neutrality together); round 2 all PASS. Leftovers: `docs/content-backlog.md` TPEW-2.
 
 ⚠ **The lesson, again:** a cut that removes the site's own "no" from a model answer leaves the scholar's warning standing in *his* voice, not ours. Before cutting a sentence that says "no" to a proof-text, check the reply still says it once in our voice.
+
+## What was fixed 2026-12-08 (TPEW-2 batch 2: holy_spirit, philosophical_trinity, early_church_trinity essays + study pages)
+
+| File | Pastor lens | Main change |
+|---|---|---|
+| `library/holy_spirit.html` | HAND IT OVER | "honest/candid/conceding" self-labels cut; the limit stated once, ending on Gregory's answer |
+| `ev-m-holy_spirit.html` | WITH A WORD OF GUIDANCE | "Concede … cleanly" becomes the card's "It is true:"; fairness box cut; quiz hint now the certified "the full deity of the Spirit is a conclusion the church rightly drew from the convergence of the evidence (381)" |
+| `library/philosophical_trinity.html` | WITH A WORD OF GUIDANCE | FAQ 2 fence moved beside the Social model; FAQ 3, Honest-State paragraph and conclusion end on the verdict |
+| `ev-m-philosophical_trinity.html` | WITH A WORD OF GUIDANCE | free summary carries the whole ev-s6 tritheism fence; repeated "genuinely contested" endings cut; "Honest limit" → "The limit" |
+| `library/early_church_trinity.html` | WITH A WORD OF GUIDANCE | McGrath's 1 Cor 8:6 reading answered by the certified nt_trinity sentences; the paragraph ends on our reading; FAQ "some bore the scars" |
+| `ev-m-early_church_trinity.html` | WITH A WORD OF GUIDANCE | Constantine line now the card's "convened … pressed for unity, but he did not write the doctrine"; two limit boxes and the fairness box cut |
+
+Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 DRIFT, one BREAK (neutrality); round 2 all PASS. Leftovers: `docs/content-backlog.md` TPEW-2 items (8)–(12).
+
+⚠ **The lesson:** half a port is not a port. The study page's free summary took only the first half of the ev-s6 orthonote ("not three gods, and not three independent, separable beings") and dropped its second half ("Every orthodox account holds one undivided divine essence; critics warn the stronger social versions drift toward tritheism"). Read alone, that turned a fence into a warm description of the Social model in our own voice. Port a fence whole, or not at all.
