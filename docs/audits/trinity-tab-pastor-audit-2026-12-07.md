@@ -264,3 +264,18 @@ Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 BREAK, one DRI
 Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 DRIFT, one BREAK (neutrality); round 2 all PASS. Leftovers: `docs/content-backlog.md` TPEW-2 items (8)–(12).
 
 ⚠ **The lesson:** half a port is not a port. The study page's free summary took only the first half of the ev-s6 orthonote ("not three gods, and not three independent, separable beings") and dropped its second half ("Every orthodox account holds one undivided divine essence; critics warn the stronger social versions drift toward tritheism"). Read alone, that turned a fence into a warm description of the Social model in our own voice. Port a fence whole, or not at all.
+
+## What was fixed 2026-12-08 (TPEW-2 batch 3: analogies, trinity_islam, trinity_jw essays + study pages)
+
+| File | Pastor lens | Main change |
+|---|---|---|
+| `library/analogies.html` | HAND IT OVER | unchanged (read in full by every lens; not re-stamped) |
+| `ev-m-analogies.html` | HAND IT OVER | "Honest limit" labels become "Unique, not incoherent:" (ev-s6) and "One caveat for the chemists:" (essay); fairness box cut |
+| `library/trinity_jw.html` | HAND IT OVER | "honest/candid" labels cut; BeDuhn answered in the same paragraph by the certified ev-s6 reply (the prologue places the Word on the Creator's side, 1:3) |
+| `ev-m-trinity_jw.html` | HAND IT OVER | Colwell limit stated first and briefly, Harner and Wallace after it; 1:18 "the case in point", not the identical construction; the Spirit clause (Eph 4:30, Acts 5:3–4, Acts 13:2) in the verdict box and card 3 |
+| `library/trinity_islam.html` | HAND IT OVER | h2 "The Reply"; self-labelling cuts; FAQ 3 ends on the bounded verdict (visible + JSON-LD) |
+| `ev-m-trinity_islam.html` | WITH A WORD OF GUIDANCE | free summary is the ev-s6 port; key-move box ends on the sweeping-form claim, its Ash'ari scope sentence restored; concession openers and fairness box cut; card 7 "conceded is the category, not the conclusion" |
+
+Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 DRIFT / 0 BREAK; round 2 all PASS. Leftovers: `docs/content-backlog.md` TPEW-2 items (13)–(20).
+
+⚠ **The lesson:** a scope sentence is a fence, not a hedge. Round 1 cut "Note the scope honestly: this bites against mainstream Ash'ari Sunnism … the Mu'tazila denied the uncreated Word …" as a caveat; argument and orthodoxy both asked for it back, because without it "take away the sweeping form of the objection" read as a claim about Islam as a whole. Cut the self-praise ("honestly"), keep the scope.

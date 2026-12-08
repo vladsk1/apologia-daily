@@ -259,6 +259,8 @@
 >
 > **Then TPEW-2 batch 2 done (2026-12-08):** `holy_spirit`, `philosophical_trinity`, `early_church_trinity` (essay + `ev-m-*` each). Two rounds, five read-only Opus lenses; 0 HERESY / 0 DRIFT; one round-1 BREAK fixed. Pastor: one HAND IT OVER, five WITH A WORD OF GUIDANCE. **8 pairs left.** ⚠ **Half a port is not a port:** the study page took the first half of the ev-s6 tritheism orthonote and dropped the second, turning a fence into a warm description of the Social model in our own voice. Port a fence whole.
 >
+> **Then TPEW-2 batch 3 done (2026-12-08):** `analogies`, `trinity_islam`, `trinity_jw` (study pages; the JW and Islam essays; the analogies essay read and left unchanged). Two rounds, five read-only Opus lenses; 0 HERESY / 0 DRIFT / 0 BREAK. Pastor: five HAND IT OVER, one WITH A WORD OF GUIDANCE. **5 pairs left.** ⚠ **A scope sentence is a fence, not a hedge:** cutting the Islam key-move box's "this bites against mainstream Ash'ari Sunnism … the Mu'tazila denied the uncreated Word" let the box claim more than it earns; two lenses asked for it back. Cut the self-praise word, keep the scope.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
