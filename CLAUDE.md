@@ -263,6 +263,8 @@
 >
 > **Then TPEW-2 batch 4 done (2026-12-08):** `trinity_mormons`, `modalism`, `eternal_generation` (essay + `ev-m-*` each). One gate round, five read-only Opus lenses, all passed with nothing blocking, so no fix pass. Pastor: five HAND IT OVER, one WITH A WORD OF GUIDANCE. **2 pairs left** (`relations`, `proto-trinitarian`). Leftovers: TPEW-2 (21)–(28), incl. an unfenced radiance analogy in the `ev-m-eternal_generation` free summary.
 >
+> **Then TPEW-2 batch 5 done (2026-12-08). TPEW-2 IS COMPLETE: all 17 Trinity essays and study pages have been through the pass.** `relations`, `proto-trinitarian` (essay + `ev-m-*` each; no mirrors). Two rounds, five read-only Opus lenses; 0 HERESY / 0 DRIFT / 0 BREAK. Pastor: two HAND IT OVER, two WITH A WORD OF GUIDANCE. Leftovers: TPEW-2 (29)–(41). ⚠ **Cutting a concession-opener can take the true half of the concession with it:** the planned cut of "Concede first: …" also removed "the apparatus is later than Paul … no single verse states it whole", and two lenses asked for it back. Cut the label; keep the grant that the reply answers.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

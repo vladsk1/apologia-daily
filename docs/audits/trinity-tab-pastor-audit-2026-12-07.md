@@ -294,3 +294,25 @@ Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 DRIFT / 0 BREA
 One round, five read-only Opus lenses; 0 HERESY / 0 DRIFT / 0 BREAK / 0 NOT YET; no fix pass. Leftovers: `docs/content-backlog.md` TPEW-2 items (21)–(28).
 
 ⭐ **Why one round was enough:** every addendum-5 lesson was in the planner brief (scope sentences are fences; renaming a label is not reducing a drumbeat; port a fence whole), the plans authored nothing but card labels and two capitals, and every cut came with the line where its claim still stands. The pastor lens's remaining guidance is all pre-existing text the batch did not touch.
+
+## What was fixed 2026-12-08 (TPEW-2 batch 5: relations, proto-trinitarian essays + study pages; TPEW-2 COMPLETE)
+
+| File | Pastor lens | Main change |
+|---|---|---|
+| `library/relations.html` | HAND IT OVER | Self-praise frames cut from the Tuggy/Cartwright reply; the concession itself kept. Duplicate filioque clause cut; "not ours to adjudicate" and fn 17 kept. |
+| `ev-m-relations.html` | HAND IT OVER | P2 filioque box cut whole; neutrality kept at the glossary, accordion 6 and PROPS. Fairness box cut. Flashcard 10 ends on the certified "So the charge of incoherence does not succeed…". |
+| `library/proto-trinitarian.html` | WITH A WORD OF GUIDANCE | Five self-praise labels cut. The out-of-scope coherence clause cut from the Ehrman reply. Ends on the confession, with the limit said once just above. |
+| `ev-m-proto-trinitarian.html` | WITH A WORD OF GUIDANCE | Free summary ends on ev-s6:2648. Limit boxes end on ported reasons. Fairness box and the unseen model's critic list cut. Drill 3 no longer coaches "contested" or a closing doubt. |
+
+Two rounds, five read-only Opus lenses.
+
+- **Round 1:** 0 HERESY / 0 DRIFT / 0 BREAK / 0 NOT YET caused by the diff.
+- **Fix pass** (three strings, all restores or same-page ports):
+  - Flashcard 10 got back the true half of the Ehrman concession.
+  - Drill 3 "on a reading that is influential though contested" became "on N. T. Wright's reading".
+  - The relations P2 room got back HEAD's Plantinga sentence.
+- **Round 2** on those strings: all five lenses pass.
+
+Leftovers: `docs/content-backlog.md` TPEW-2 items (29)–(41).
+
+⭐ **Lesson: cutting a concession-opener can take the true half of the concession with it.** The planned cut covered the whole of "Concede first: the apparatus is later than Paul, [coherence is debated], and no single verse states it whole". The coherence clause did have to go. The vocabulary grant did not, and the argument and pastor lenses both asked for it back. Cut the label and the out-of-scope clause; keep the grant that the reply answers.
