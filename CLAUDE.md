@@ -251,6 +251,12 @@
 > looser wording into the essay tier:** the card's "accepted by a majority of historians" widened Habermas's "scholars surveyed favour
 > arguments for" — four lenses caught it; the essay keeps the footnote's wording and the cards are logged to follow.
 >
+> **⭐ 2026-12-08 — TPEW-2 BATCH 1 DONE: the Trinity essays + study pages have started** (`shema`, `nt_trinity`, `ot_trinity`, essay +
+> `ev-m-*` each; no MK/ES mirrors). Two rounds, five read-only Opus lenses; 0 HERESY / 0 BREAK; four HAND IT OVER, two WITH A WORD OF
+> GUIDANCE. Leftovers: `docs/content-backlog.md` TPEW-2. **11 pairs left** (batches of about three; ask before each publish). ⚠ **The
+> TPEW-1 shape recurred in a graded model answer:** cutting "Anyone who claims Genesis 1:26 proves… should stop. So the verse carries no
+> weight…" left only Heiser's warning, in his voice — three lenses caught it. Keep one "no" in our voice wherever a proof-text is raised.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

@@ -234,3 +234,18 @@ singular-subject reading). ES: 110 edits ported where the Spanish carries the pa
 
 Declined on record: the pastor lens's round-1 request to cut the `shema` echad refrain conflicted with orthodoxy and argument (who
 wanted the echad fences kept) — the summary copy stays.
+
+## What was fixed 2026-12-08 (TPEW-2 batch 1: shema, nt_trinity, ot_trinity essays + study pages)
+
+| File | Pastor lens | Main change |
+|---|---|---|
+| `library/shema.html` | HAND IT OVER | repeated concessions cut; scholarship paragraph ends on the FAQ-3 verdict; conclusion in card order |
+| `ev-m-shema.html` | HAND IT OVER | memorised layer de-hedged; limit boxes end forward; "Where the argument really stands" ends on our verdict |
+| `library/nt_trinity.html` | WITH A WORD OF GUIDANCE | 1 Cor 8:6 answer ported whole from `paul-divinity.html:178`; conclusion ends on "Either way, the councils…" |
+| `ev-m-nt_trinity.html` | WITH A WORD OF GUIDANCE | short ports end on the FAQ-3 verdict or the anti-modalist "shared by Father and Son"; first citations + neutrality pass |
+| `library/ot_trinity.html` | HAND IT OVER | "should stop" repeats cut; "Further texts" corrected; FAQ 2 opens "No." |
+| `ev-m-ot_trinity.html` | HAND IT OVER | Gen 1:26 "carries no weight" restored in the graded model; duplicate cut |
+
+Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 BREAK, one DRIFT (the Gen 1:26 fence lost from a graded model answer — the TPEW-1 failure shape again, caught by orthodoxy, argument and neutrality together); round 2 all PASS. Leftovers: `docs/content-backlog.md` TPEW-2.
+
+⚠ **The lesson, again:** a cut that removes the site's own "no" from a model answer leaves the scholar's warning standing in *his* voice, not ours. Before cutting a sentence that says "no" to a proof-text, check the reply still says it once in our voice.
