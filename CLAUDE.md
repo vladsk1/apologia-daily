@@ -261,6 +261,8 @@
 >
 > **Then TPEW-2 batch 3 done (2026-12-08):** `analogies`, `trinity_islam`, `trinity_jw` (study pages; the JW and Islam essays; the analogies essay read and left unchanged). Two rounds, five read-only Opus lenses; 0 HERESY / 0 DRIFT / 0 BREAK. Pastor: five HAND IT OVER, one WITH A WORD OF GUIDANCE. **5 pairs left.** ⚠ **A scope sentence is a fence, not a hedge:** cutting the Islam key-move box's "this bites against mainstream Ash'ari Sunnism … the Mu'tazila denied the uncreated Word" let the box claim more than it earns; two lenses asked for it back. Cut the self-praise word, keep the scope.
 >
+> **Then TPEW-2 batch 4 done (2026-12-08):** `trinity_mormons`, `modalism`, `eternal_generation` (essay + `ev-m-*` each). One gate round, five read-only Opus lenses, all passed with nothing blocking, so no fix pass. Pastor: five HAND IT OVER, one WITH A WORD OF GUIDANCE. **2 pairs left** (`relations`, `proto-trinitarian`). Leftovers: TPEW-2 (21)–(28), incl. an unfenced radiance analogy in the `ev-m-eternal_generation` free summary.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.

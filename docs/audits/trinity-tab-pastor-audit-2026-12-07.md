@@ -279,3 +279,18 @@ Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 DRIFT, one BRE
 Two rounds, five read-only Opus lenses each; round 1 0 HERESY / 0 DRIFT / 0 BREAK; round 2 all PASS. Leftovers: `docs/content-backlog.md` TPEW-2 items (13)–(20).
 
 ⚠ **The lesson:** a scope sentence is a fence, not a hedge. Round 1 cut "Note the scope honestly: this bites against mainstream Ash'ari Sunnism … the Mu'tazila denied the uncreated Word …" as a caveat; argument and orthodoxy both asked for it back, because without it "take away the sweeping form of the objection" read as a claim about Islam as a whole. Cut the self-praise ("honestly"), keep the scope.
+
+## What was fixed 2026-12-08 (TPEW-2 batch 4: trinity_mormons, modalism, eternal_generation essays + study pages)
+
+| File | Pastor lens | Main change |
+|---|---|---|
+| `library/trinity_mormons.html` | HAND IT OVER | narrative-scenes reply opens on the certified "The scenes prove distinction…"; "honest" labels cut; conclusion keeps its scope, loses the repeated "live conversation" |
+| `ev-m-trinity_mormons.html` | HAND IT OVER | free summary is the ev-s6 port (the "in effect tritheism" label goes with its fence); fairness box, Tuggy social-models concession and four "Honest limit" labels cut |
+| `library/modalism.html` | HAND IT OVER | 17:24 limit moved before the 17:5 answer (no words changed); repeated mystery concession and FAQ opener cut |
+| `ev-m-modalism.html` | HAND IT OVER | the "not the further puzzle" scope said once, before the verdict; mystery room and fairness box cut; flashcard 3 ends on the verdict |
+| `library/eternal_generation.html` | HAND IT OVER | "honest/full strength" openers cut; "reports rather than adjudicates" once, at "takes no side" and FAQ 3 |
+| `ev-m-eternal_generation.html` | WITH A WORD OF GUIDANCE | radiance fence kept, its mystery repeat cut; the EFS sentence cut from answers to a Jehovah's Witness; fairness box cut |
+
+One round, five read-only Opus lenses; 0 HERESY / 0 DRIFT / 0 BREAK / 0 NOT YET; no fix pass. Leftovers: `docs/content-backlog.md` TPEW-2 items (21)–(28).
+
+⭐ **Why one round was enough:** every addendum-5 lesson was in the planner brief (scope sentences are fences; renaming a label is not reducing a drumbeat; port a fence whole), the plans authored nothing but card labels and two capitals, and every cut came with the line where its claim still stands. The pastor lens's remaining guidance is all pre-existing text the batch did not touch.
