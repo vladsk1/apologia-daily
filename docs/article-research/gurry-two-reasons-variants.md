@@ -187,7 +187,7 @@ figures, the 138,000-word count, and above all "preservation is not truth". The 
 
 ---
 
-> **Status 2026-12-13:** GUR-6 and GUR-1 are DONE (owner-approved, shipped in one commit; see `docs/content-backlog.md`). GUR-2..5 and GUR-7..9 are NOT approved and remain open. GUR-1 shipped without the Codex Vaticanus folio examples below (not verified against DigiVatLib) — the correction point rests on Codex Sinaiticus instead. Read the rows below as history for those two.
+> **Status 2026-12-13:** GUR-6 and GUR-1 are DONE (owner-approved, shipped in one commit; see `docs/content-backlog.md`); GUR-9 is DONE (owner-approved, shipped with TCI-5; the answer now ports the essay body's full Ehrman sentence). GUR-2..5, GUR-7 and GUR-8 are NOT approved and remain open. GUR-1 shipped without the Codex Vaticanus folio examples below (not verified against DigiVatLib) — the correction point rests on Codex Sinaiticus instead. Read the rows below as history for those three.
 
 ## Rows this mine logged — awaiting go-ahead
 Worst first. **None is in `docs/content-backlog.md` yet; the supervising session adds them. Nothing ships until the

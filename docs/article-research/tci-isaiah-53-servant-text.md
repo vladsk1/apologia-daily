@@ -223,7 +223,7 @@ circular as textual evidence.
 
 ---
 
-> **Status 2026-12-13:** TCI-1 (light version), TCI-2, TCI-3, TCI-4 and TCI-6 are DONE (owner-approved; see `docs/content-backlog.md`). TCI-5, TCI-7 and TCI-8 are NOT approved and remain open (TCI-7 explicitly not approved). Hazard 5 is now met on the essays, ev-m-isaiah53, the ev-s3 card and the answer page; it stays open on `ev-s4.html` L89/L143 (+ES/MK) "no change to (any) theological content" and the DSS surfaces, both TCI-5 territory. The DJD 32 placement question was worded around, not settled. Read the TCI-1..3 rows below as history.
+> **Status 2026-12-13:** TCI-1 (light version), TCI-2, TCI-3, TCI-4, TCI-5 and TCI-6 are DONE (owner-approved; see `docs/content-backlog.md`). TCI-7 and TCI-8 are NOT approved and remain open (TCI-7 explicitly declined). Hazard 5 is now closed: the essays, ev-m-isaiah53, the ev-s3 card, the Isaiah 53 answer, the DSS essay/ev-m/answer/brief and `ev-s4.html` (+ES/MK) all name 53:11 as an adopted reading and say the variants "overturn no doctrine" (not "doctrinally inert" / "no theological content"). The DJD 32 placement question was worded around, not settled. Read the TCI-1..6 rows below as history.
 
 ## Rows this mine logged — awaiting go-ahead
 Worst first. **None is in `docs/content-backlog.md` yet; the supervising session adds them. Nothing ships until the
