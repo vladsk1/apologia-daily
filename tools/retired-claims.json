@@ -525,7 +525,7 @@
       "retired": "2026-07-28",
       "what": "Stoner's probability figures for messianic prophecy (1 in 10^17 and similar).",
       "why": "library/messianic-prophecy.html calls it pseudo-mathematics that should be retired: the probabilities are guesses multiplied as if independent.",
-      "instead": "Argue from textually secure prophecies (Isaiah 53:9) and from the Dead Sea Scrolls' pre-Christian dating, not from manufactured odds.",
+      "instead": "Argue from prophecies whose key words are textually secure (Isaiah 53:9: 'wicked' and 'rich' stand in every copy) and from the Dead Sea Scrolls' pre-Christian dating, not from manufactured odds.",
       "patterns": [
         "Stoner"
       ],
@@ -549,7 +549,7 @@
           "Stoner calculated the odds at 1 in ten to the seventeenth"
         ],
         "must_not_fire": [
-          "Argue from textually secure prophecies like Isaiah 53:9 and the Dead Sea Scrolls' pre-Christian dating, not from manufactured odds"
+          "Argue from prophecies whose key words are textually secure, like Isaiah 53:9, and the Dead Sea Scrolls' pre-Christian dating, not from manufactured odds"
         ]
       }
     },
