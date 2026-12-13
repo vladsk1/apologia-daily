@@ -223,6 +223,8 @@ circular as textual evidence.
 
 ---
 
+> **Status 2026-12-13:** TCI-1 (light version), TCI-2 and TCI-3 are DONE (owner-approved; see `docs/content-backlog.md`). TCI-4..8 are NOT approved and remain open (TCI-7 explicitly not approved). Hazard 5 is met on the essays, ev-m-isaiah53 and the ev-s3 deep dive; it stays open on the answer page (TCI-4) and the card's "none of them altering the portrait" line (TCI-6). The DJD 32 placement question was worded around, not settled. Read the TCI-1..3 rows below as history.
+
 ## Rows this mine logged — awaiting go-ahead
 Worst first. **None is in `docs/content-backlog.md` yet; the supervising session adds them. Nothing ships until the
 owner says go.** A mining ② is always P1. ⚠ Hazard 5: TCI-1, TCI-2 and TCI-3 should ship together, so that no page cites
