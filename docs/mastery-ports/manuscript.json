@@ -13,7 +13,7 @@
   },
   {
    "t": "Branching transmission",
-   "d": "Manuscript transmission is not a single whispered chain, as in the game of telephone. Copies were carried to Egypt, Syria, Rome, and Asia Minor, translated into Latin, Coptic and Syriac, and quoted across the Mediterranean, so the streams cross-check one another; a vast, geographically scattered tradition cannot easily bury the original in every branch at once."
+   "d": "Manuscript transmission is not a single whispered chain, as in the game of telephone. Copies were carried to Egypt, Syria, Rome, and Asia Minor, translated into Latin, Coptic and Syriac, and quoted across the Mediterranean, so the streams cross-check one another; a vast, geographically scattered tradition cannot easily bury the original in every branch at once. Many scribes also checked and corrected copies; Codex Sinaiticus alone carries thousands of corrections, though not every one was an improvement, so the comparison of witnesses decides."
   },
   {
    "t": "Textual variant",
@@ -136,6 +136,10 @@
   {
    "q": "What can a small tradition hide that a large, scattered one cannot?",
    "a": "A small tradition — three copies in one place — can hide a corruption in every surviving witness. A vast, geographically scattered one, carried across regions and languages, cannot easily bury the original in every branch at once."
+  },
+  {
+   "q": "Did the scribes simply copy whatever was in front of them?",
+   "a": "No. Many checked their work and corrected slips, and Codex Sinaiticus alone carries thousands of corrections, by its first scribes and by later readers. Not every correction was an improvement, so the comparison of witnesses, not any one corrector, decides."
   },
   {
    "q": "Why is the raw count of Greek manuscripts not itself the argument?",
