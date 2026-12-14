@@ -2,7 +2,8 @@
 
 **Sources.**
 - **S1.** Craig A. Evans, "The Resurrection of Jesus in the Light of Jewish Burial Practices," *The City*
-  (Houston Baptist University, now Houston Christian University), 4 May 2016.
+  (Houston Baptist University, now Houston Christian University), 4 May 2016; in print *The City* 9, no. 1 (Spring 2016): 7–14
+  (issue PDF https://www.hbu.edu/publications/thecity/201603-TheCity.pdf, verified by the citations lens 2026-12-14; n. 1 on p. 11).
   https://hc.edu/news-and-events/2016/05/04/craig-evans-resurrection-jesus-light-jewish-burial-p-ractices/ —
   read in full in the built-in browser on 2026-12-14 (about 2,300 words, one footnote).
 - **S2.** "Craig Evans: Was the Body of Jesus Placed in a Known Tomb?" Center for Faith and Culture, Southeastern
@@ -211,7 +212,12 @@ locus, `ev-s2` mirrors. The lecture video behind S2 was not watched.
 | EVB-2 | ✅ DONE 2026-12-14 | `burial.html` (+fn 12), `arg-burial` (+MK/ES), `ev-m-burial.html` | none |
 | EVB-3 | ✅ DONE 2026-12-14 | `burial.html` only | the authored "sectarian text" bound was dropped (the label is itself contested); fn 9 is now a verbatim port of `crucified-messiah.html` L193, Galatians 3:13 included |
 | EVB-4 | ✅ DONE 2026-12-14 | `burial.html`, `arg-burial` (+MK/ES), `ev-m-burial.html`, live-AI brief | scoped "from Judaea" (Gavello and Fenstanton are outside it); "we know Yehohanan was crucified only because…"; placed so each paragraph still ends on its verdict; on `ev-m-burial` moved out of the "Honest limit" box; in the brief, conditional ("if pressed …") |
-| EVB-5 – EVB-8 | OPEN — awaiting owner | — | — |
+| EVB-5 | ✅ DONE 2026-12-14 | `burial.html` (+fn 10) | the drafted "the power of life and death lay with the governor … Rome's own victims, buried by Jews" was cut to "crucifixion in Roman Judaea was Rome's penalty … men Rome had condemned" (neutrality) |
+| EVB-6 | ✅ DONE 2026-12-14 | `burial.html`, `arg-burial` (+MK/ES), `ev-m-burial.html` | "the jurists say" → "Ulpian says … most of all in such cases" (*maxime*); sentence moved after the Augustus sentence; study page lands on the card's Pilate sentence |
+| EVB-7 | ✅ DONE 2026-12-14 | `burial.html` | "would make no sense unless … in fact buried" was a BREAK; now "take it for granted that executed men would be buried" |
+| EVB-8 | ✅ DONE 2026-12-14 | `emptytomb.html` fn 3 (+MK/ES) | Evans's article named in full, so the second-hand page can be traced |
+| EVB-9 | ✅ DONE 2026-12-14 | `burial.html`, `crucified-messiah.html`, `arg-burial` (+MK/ES), `ev-m-burial.html`, live-AI brief | none |
+| EVB-10 | ✅ DONE 2026-12-14 | `burial.html`, `arg-burial` (+MK/ES), `ev-m-burial.html` | see the note below |
 
 **Gate:** five lenses, all read-only `Explore` agents, two rounds, checksum manifest unchanged before and after each
 round — citations + argument (Opus), orthodoxy (Opus), neutrality (Fable), pastor (Opus). Round 1: no BREAK,
@@ -223,9 +229,13 @@ copies are AI-translated and still await a native doctrinal reader; their pastor
 EVB-1..4 pastor lens found: `burial.html` now answers its own title (a decent burial, hurried by the Sabbath, in Joseph's
 family tomb as Magness reads it; McCane reads it as a criminal's burial; we hold the Gospels' account), McCane's "softened"
 charge is answered where stated, the card's bare "(though this is itself debated)" is cut, and `ev-m-burial`'s McCane reply
-ports Evans and the "We hold" pivot. Two gate rounds, round 2 clean. Residue: backlog EVB-11. EVB-5 to EVB-9 follow.
+ports Evans and the "We hold" pivot. Two gate rounds, round 2 clean. Residue: backlog EVB-11. 
 
-## Rows this mine logged — awaiting go-ahead (as proposed, 2026-12-14; rows 1–4 since shipped — see ledger)
+**EVB-5..9 (same day, same approval).** Two gate rounds, four read-only lenses; round 1 found one BREAK (the EVB-7 reductio
+overreached from a rule to a practice) and three WEAKs, all fixed from lens wording; round 2 clean, pastor "hand it over" on the
+essay, card and study page. Residue: backlog EVB-12. **Every row this mine logged is now shipped.**
+
+## Rows this mine logged — as proposed, 2026-12-14 (all eight shipped the same day, with EVB-9 and EVB-10 from the gate — see ledger)
 Worst first. All eight were logged in `docs/content-backlog.md` as OPEN — awaiting owner. **No ② was found, so there is no
 P1.** Each row that needs new prose says so: no certified sentence exists for it except where a port is named.
 
