@@ -235,6 +235,10 @@ ports Evans and the "We hold" pivot. Two gate rounds, round 2 clean. Residue: ba
 overreached from a rule to a practice) and three WEAKs, all fixed from lens wording; round 2 clean, pastor "hand it over" on the
 essay, card and study page. Residue: backlog EVB-12. **Every row this mine logged is now shipped.**
 
+**EVB-11 + EVB-12 (same day; owner: "do EVB-11 and EVB-12").** The residue of both earlier gates, shipped in one batch. One
+lesson worth keeping: the drafted John 19:39–40 answer to McCane was a BREAK for two lenses — John's spices are the critic's own
+exhibit for a "dignified" burial, and spices are not mourning rites — so it was cut. Residue: backlog EVB-13.
+
 ## Rows this mine logged — as proposed, 2026-12-14 (all eight shipped the same day, with EVB-9 and EVB-10 from the gate — see ledger)
 Worst first. All eight were logged in `docs/content-backlog.md` as OPEN — awaiting owner. **No ② was found, so there is no
 P1.** Each row that needs new prose says so: no certified sentence exists for it except where a port is named.
