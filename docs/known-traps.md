@@ -150,6 +150,9 @@ trap is proving them from the wrong source or hardening the hedge into a fact.)
   field swung back toward John's knowing the Synoptics after the mid-1980s. Say instead: "many scholars treat John
   as drawing on traditions substantially independent of the Synoptics, though this is itself debated" (the certified
   `multiatt.html` wording). (Barnett mine, pass 2, 2026-11-21.)
+  ⚠ One owner-approved exception: on the `arg-burial` card's "Research the evidence" Line 3 (+MK/ES) the trailing
+  "(though this is itself debated)" was cut (EVB-10(b), 2026-12-14), because "many scholars treat …" plus "on that
+  reading" already carries the attribution. Do not put the flag back there, and never harden the line to "most scholars".
 - **Johannine authorship — don't assert John son of Zebedee *wrote* John.** Apostolic authorship by
   the son of Zebedee is a minority position; `eyewitnesses.html` and the Gospels-reliability material
   stay on the broader "early, within-living-memory, eyewitness-rooted tradition" case. Don't narrow it

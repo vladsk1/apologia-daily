@@ -219,6 +219,12 @@ orthodoxy CLEAN; the WEAK items were fixed in one pass from lens-supplied wordin
 pastor "hand it over with a word of guidance" on all three pages, each better than before. The Macedonian and Spanish
 copies are AI-translated and still await a native doctrinal reader; their pastor date was left unchanged.
 
+**EVB-10 (2026-12-14, owner in the mining session: "do EVB-10 first the 5-9").** The pre-existing burial-page items the
+EVB-1..4 pastor lens found: `burial.html` now answers its own title (a decent burial, hurried by the Sabbath, in Joseph's
+family tomb as Magness reads it; McCane reads it as a criminal's burial; we hold the Gospels' account), McCane's "softened"
+charge is answered where stated, the card's bare "(though this is itself debated)" is cut, and `ev-m-burial`'s McCane reply
+ports Evans and the "We hold" pivot. Two gate rounds, round 2 clean. Residue: backlog EVB-11. EVB-5 to EVB-9 follow.
+
 ## Rows this mine logged — awaiting go-ahead (as proposed, 2026-12-14; rows 1–4 since shipped — see ledger)
 Worst first. All eight were logged in `docs/content-backlog.md` as OPEN — awaiting owner. **No ② was found, so there is no
 P1.** Each row that needs new prose says so: no certified sentence exists for it except where a port is named.
