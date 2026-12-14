@@ -26,8 +26,11 @@ tag-stripped text before either source was opened. The other surfaces (`ev-s2.ht
 `arg-emptytomb`, `ev-m-burial.html`, `ev-m-emptytomb.html`, the two answers, the two briefs, `/sources`) were checked
 by targeted reads and greps, and independently by the two second-lens passes below.
 
-**Status: MINED — rows awaiting owner go-ahead.** Rows EVB-1 to EVB-8 are proposed at the end and logged in
-`docs/content-backlog.md` as OPEN — awaiting owner. Nothing has shipped; no live page was edited.
+**Status (updated 2026-12-14): EVB-1 to EVB-4 SHIPPED; EVB-5 to EVB-8 still OPEN — awaiting owner.** The owner
+approved rows 1–4 ("Do EVB-1 to 4"); they are live on `library/burial.html`, the `ev-s2.html` `arg-burial` card
+(+MK/ES), `ev-m-burial.html` and the live-AI brief `resurrection-joseph-of-arimathea-burial`, after two gate rounds
+(see the ledger below). Two new rows came out of that gate: EVB-9 (optional polish) and EVB-10 (pre-existing items).
+Treat the "Rows" table below as history for rows 1–4 — the ledger says what actually shipped.
 
 **Who the author is.** Craig A. Evans (PhD Claremont, DHabil Budapest) was, when S1 was written, John Bisagno
 Distinguished Professor of Christian Origins at Houston Baptist University. A historical-Jesus and Second Temple
@@ -201,8 +204,23 @@ locus, `ev-s2` mirrors. The lecture video behind S2 was not watched.
 
 ---
 
-## Rows this mine logged — awaiting go-ahead
-Worst first. All eight are in `docs/content-backlog.md` as OPEN — awaiting owner. **No ② was found, so there is no
+## Ledger — what shipped (2026-12-14)
+| Row | Status | Where it shipped | Wording changed at the gate |
+|---|---|---|---|
+| EVB-1 | ✅ DONE 2026-12-14 | `burial.html` (new fn 14; old 14–20 → 15–21), `arg-burial` (+MK/ES), `ev-m-burial.html` | "sharpest" → "An obvious counter-example"; the counter-example now states what it challenges ("nothing suggests those bodies were taken down for burial by sunset") and that Titus *let it go on* in the hope of surrender; on `ev-m-burial` it sits before the reply's verdict |
+| EVB-2 | ✅ DONE 2026-12-14 | `burial.html` (+fn 12), `arg-burial` (+MK/ES), `ev-m-burial.html` | none |
+| EVB-3 | ✅ DONE 2026-12-14 | `burial.html` only | the authored "sectarian text" bound was dropped (the label is itself contested); fn 9 is now a verbatim port of `crucified-messiah.html` L193, Galatians 3:13 included |
+| EVB-4 | ✅ DONE 2026-12-14 | `burial.html`, `arg-burial` (+MK/ES), `ev-m-burial.html`, live-AI brief | scoped "from Judaea" (Gavello and Fenstanton are outside it); "we know Yehohanan was crucified only because…"; placed so each paragraph still ends on its verdict; on `ev-m-burial` moved out of the "Honest limit" box; in the brief, conditional ("if pressed …") |
+| EVB-5 – EVB-8 | OPEN — awaiting owner | — | — |
+
+**Gate:** five lenses, all read-only `Explore` agents, two rounds, checksum manifest unchanged before and after each
+round — citations + argument (Opus), orthodoxy (Opus), neutrality (Fable), pastor (Opus). Round 1: no BREAK,
+orthodoxy CLEAN; the WEAK items were fixed in one pass from lens-supplied wording. Round 2: all STAMPABLE / CLEAN,
+pastor "hand it over with a word of guidance" on all three pages, each better than before. The Macedonian and Spanish
+copies are AI-translated and still await a native doctrinal reader; their pastor date was left unchanged.
+
+## Rows this mine logged — awaiting go-ahead (as proposed, 2026-12-14; rows 1–4 since shipped — see ledger)
+Worst first. All eight were logged in `docs/content-backlog.md` as OPEN — awaiting owner. **No ② was found, so there is no
 P1.** Each row that needs new prose says so: no certified sentence exists for it except where a port is named.
 
 | Row | Priority | Verdict | Fix | Primary to verify | Target page(s) | Gate tier | Reader impact |
