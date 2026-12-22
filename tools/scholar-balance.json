@@ -10,6 +10,12 @@
   "defenders": [
     { "name": "Richard Bauckham", "pattern": "\\bBauckham\\b" },
     { "name": "James K. Hoffmeier", "pattern": "\\bHoffmeier\\b" },
+    { "name": "Robin Collins", "pattern": "Robin Collins\\b" },
+    { "name": "Edward Feser", "pattern": "\\bFeser\\b" },
+    { "name": "David Oderberg", "pattern": "\\bOderberg\\b" },
+    { "name": "Alexander Pruss", "pattern": "\\bPruss\\b" },
+    { "name": "Stephen Wykstra", "pattern": "\\bWykstra\\b" },
+    { "name": "Robert Holyer", "pattern": "\\bHolyer\\b" },
     { "name": "Joseph Verheyden", "pattern": "\\bVerheyden\\b" },
     { "name": "Alexander Mittelstaedt", "pattern": "\\bMittelstaedt\\b" },
     { "name": "Karl Armstrong", "pattern": "\\bKarl Armstrong\\b" },
@@ -89,7 +95,7 @@
     { "name": "Robert M. Price", "pattern": "Robert (M\\. )?Price" },
     { "name": "John Hick", "pattern": "\\bHick\\b" },
     { "name": "Jane Schaberg", "pattern": "\\bSchaberg\\b" },
-    { "name": "John J. Collins", "pattern": "(?<!Francis )(?<!London: )(?<!Londres: )\\bCollins\\b" },
+    { "name": "John J. Collins", "pattern": "(?<!Francis )(?<!Robin )(?<!London: )(?<!Londres: )\\bCollins\\b" },
     { "name": "Burton Mack", "pattern": "Burton (L\\. )?Mack\\b" },
     { "name": "Robert Funk", "pattern": "Robert (W\\. )?Funk\\b" },
     { "name": "H. S. Reimarus", "pattern": "\\bReimarus\\b" },
@@ -133,6 +139,14 @@
       "defender": ["James D. G. Dunn"],
       "dissenter": ["Paula Fredriksen"],
       "why": "On Wrede's messianic-secret theory Dunn argued AGAINST Wrede — that the secrecy in Mark has a historical rather than a purely theological origin (library/jesus-messiah-claim.html, footnote 14, 'The Messianic Secret in Mark'). He is this card's named reply to Wrede, not a dissenter from it. Paula Fredriksen is the card's second named objection, with a section of her own ('He never plainly said it' — stated fairly, where she is named in the first sentence), so she counts as dissent here."
+    },
+    "ev-s1.html#arg-finetuning": {
+      "defender": ["John J. Collins"],
+      "why": "Registry correction (God’s Existence pastor audit, 2026-12-22): on this card every bare ‘Collins’ is Robin Collins, the philosopher whose likelihood argument the card defends, not John J. Collins the Old Testament scholar. The bare-surname pattern cannot tell them apart, so on this unit its hits count as defence."
+    },
+    "library/finetuning.html": {
+      "defender": ["John J. Collins"],
+      "why": "Same correction as the fine-tuning card: every bare ‘Collins’ in this essay is Robin Collins, a defender of the fine-tuning argument."
     },
     "ev-s6.html#arg-constantine_myth": {
       "witness": ["Bart Ehrman"],
