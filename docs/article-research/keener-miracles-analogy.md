@@ -49,7 +49,7 @@ the note records his *argument* in our words. None of these pieces is quotable o
 bibliography, FAQ) and `library/laws.html` (its companion on what laws of nature are), before any Keener piece was
 opened. No MK/ES mirror of `miracles.html` exists; the `arg-miracles` card has MK/ES mirrors.
 
-**Status: MINED, 2026-12-14. Five rows logged (KMIR-1…5). KMIR-1 SHIPPED 2026-12-22 (owner: "yes fix the Hume wording"); its gate residue is KMIR-6. KMIR-2…5 not started — awaiting owner go-ahead.** No live content
+**Status: MINED, 2026-12-14. Five rows logged (KMIR-1…5). KMIR-1 SHIPPED 2026-12-22 (owner: "yes fix the Hume wording"); its gate residue is KMIR-6. KMIR-6(a) SHIPPED 2026-12-22. KMIR-2 and KMIR-4 SHIPPED 2026-12-22 (owner: "Do 2 and 4"); residue in KMIR-6(j). KMIR-3 and KMIR-5 not started — awaiting owner.** No live content
 changed.
 
 ---
