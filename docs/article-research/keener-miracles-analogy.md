@@ -49,7 +49,7 @@ the note records his *argument* in our words. None of these pieces is quotable o
 bibliography, FAQ) and `library/laws.html` (its companion on what laws of nature are), before any Keener piece was
 opened. No MK/ES mirror of `miracles.html` exists; the `arg-miracles` card has MK/ES mirrors.
 
-**Status: MINED, 2026-12-14. Five rows logged (KMIR-1…5), none started — awaiting owner go-ahead.** No live content
+**Status: MINED, 2026-12-14. Five rows logged (KMIR-1…5). KMIR-1 SHIPPED 2026-12-22 (owner: "yes fix the Hume wording"); its gate residue is KMIR-6. KMIR-2…5 not started — awaiting owner go-ahead.** No live content
 changed.
 
 ---
@@ -228,7 +228,6 @@ decides order within a priority. Nothing below has been started.
 
 **Count, measured from this table:** 5 rows: 1 P1, 1 P2, 2 P3, 1 P4. KMIR-1 should ship first and alone (it touches the
 card's free tier, the Jesus tab and the live AI). KMIR-2, -3 and -4 sit in the same essay sections and should be one
-batch. KMIR-5 needs two primaries read first. **Hazards routed: none yet** — when KMIR-1 ships, add a
-`tools/retired-claims.json` entry for "Hume held that no testimony could ever establish a miracle" (allow-listed where
-Hume's own conditional maxim is quoted), and a `docs/known-traps.md` row for the Pew "200 million witnessed miracles"
+batch. KMIR-5 needs two primaries read first. **Hazards routed:** `tools/retired-claims.json` entry `hume-no-testimony-ever-unscoped` added when KMIR-1 shipped
+(2026-12-22; Hume's own "unless" maxim and every scoped form are exempted by lookahead, so no allow-list was needed); still owed: a `docs/known-traps.md` row for the Pew "200 million witnessed miracles"
 framing when KMIR-2 ships.

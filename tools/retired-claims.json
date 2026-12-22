@@ -1311,6 +1311,48 @@
         ]
       },
       "allow_reason": "OWNER DECISION 2026-11-22: \"dont need to fix reels\" - the three already-produced reel specs keep the old label and stay allow-listed; not owed work."
+    },
+    {
+      "id": "hume-no-testimony-ever-unscoped",
+      "retired": "2026-12-22",
+      "what": "Stating Hume's conclusion without its scope: that 'no testimony could ever make a miracle believable/credible' or 'no amount of testimony can establish a miracle', full stop.",
+      "why": "Hume limits his conclusion himself: 'I beg the limitations here made may be remarked, when I say, that a miracle can never be proved, so as to be the foundation of a system of religion' (Enquiry X, E 10.36; E 10.35 'make it a just foundation for any such system of religion'), allowing only a non-religious case at E 10.36 (and at E 10.37 he still refuses a well-attested non-religious resurrection). Found by the Keener miracles mine (2026-12-14, KMIR-1) on the miracles essay, the ev-s5 card (free tier), its MK/ES mirrors, the live-AI brief, active-reading-data, the ev-s3 resurrection card, asked-and-answered (+demo) and the glossary; fixed 2026-12-22. Our replies stand unchanged, since a miracle offered as the ground of a religion is the case in dispute.",
+      "instead": "'no testimony could make a miracle credible as the foundation of a religion' (ES 'como fundamento de una religión'; MK 'како темел на една религија'); or quote Hume: 'a miracle can never be proved, so as to be the foundation of a system of religion.'",
+      "patterns": [
+        "\\bno (amount of )?testimony (could|can|would)( ever)? (make|render) (one|a miracle|any miracle|belief in (one|a miracle))( ever)? (believable|credible|reasonable|rational)(?![^.<\\n]{0,40}(foundation|ground|fundamento|темел|unless|a menos que|освен ако))",
+        "\\bno (amount of )?testimony (could|can)( ever)? (establish|prove) (one|a miracle|any miracle)\\b(?![^.<\\n]{0,40}(foundation|ground|fundamento|темел|unless|a menos que|освен ако))",
+        "ning[uú]n testimonio podr[ií]a( jam[aá]s)? hacer cre[ií]ble (uno|un milagro)(?![^.<\\n]{0,40}(foundation|ground|fundamento|темел|unless|a menos que|освен ако))",
+        "ning(u|ú|&uacute;)n(a cantidad de)? testimonio puede establecer (uno|un milagro)(?![^.<\\n]{0,40}(foundation|ground|fundamento|темел|unless|a menos que|освен ако))",
+        "(ниедно|никакво)( количество)? сведоштво( никогаш)? (не може|не би можело) да (направи едно чудо веродостојно|го утврди|утврди чудо)(?![^.<\\n]{0,40}(foundation|ground|fundamento|темел|unless|a menos que|освен ако))",
+        "\\btestimony (can|could) never make (a|any) miracle( rationally)? (believable|credible)(?![^.<\\n]{0,40}(foundation|ground|fundamento|темел|unless|a menos que|освен ако))",
+        "\\bHume argued miracles are always more improbable than any testimony"
+      ],
+      "allow": [],
+      "netting": "claim",
+      "corpus": {
+        "must_fire": [
+          "Hume's subtler argument grants that miracles are possible but says no testimony could ever make one believable, because all our experience",
+          "He argued instead that no testimony could ever make belief in one reasonable&mdash;an epistemological argument",
+          "David Hume argued that no testimony can establish a miracle, since it is always likelier the witnesses erred.",
+          "so no amount of testimony can establish one, because it is always more probable",
+          "Hume argued no testimony could ever make a miracle credible—a serious objection",
+          "el de Hume (ningún testimonio podría hacer creíble uno) &mdash; fallan ambos",
+          "David Hume argumentó que ningún testimonio puede establecer un milagro, porque",
+          "Дејвид Хјум тврдел дека никакво сведоштво не може да утврди чудо, бидејќи",
+          "Hume argued that testimony can never make a miracle rationally believable, because miracles are maximally improbable.",
+          "Hume argued miracles are always more improbable than any testimony for them."
+        ],
+        "must_not_fire": [
+          "says no testimony could ever make one believable as the foundation of a religion, because all our experience",
+          "David Hume argued that no testimony can establish a miracle as the foundation of a religion, since",
+          "That no testimony is sufficient to establish a miracle, unless the testimony be of such a kind",
+          "so no testimony could make one credible unless its falsehood would be more miraculous",
+          "no human testimony can have such force as to prove a miracle, and make it a just foundation for any such system of religion",
+          "ningún testimonio podría jamás hacer creíble uno como fundamento de una religión, porque",
+          "никакво сведоштво не може да утврди чудо како темел на една религија, бидејќи",
+          "Hume argued that testimony can never make a miracle believable as the foundation of a religion, because"
+        ]
+      }
     }
   ]
 }
