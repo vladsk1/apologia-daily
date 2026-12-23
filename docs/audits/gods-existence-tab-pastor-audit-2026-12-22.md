@@ -1035,3 +1035,17 @@ the first silently dropped the second, and two lenses caught the missing cut. Ke
 ⚠ **Lesson: cutting a critic's NAME can put his CONCLUSION in our voice.** Removing "William Rowe gave the objection its most influential
 modern form:" from a free FAQ left "therefore reasonable to believe that no such God exists" unattributed. Two lenses blocked it. In a free
 tier, cut the objection's argument with the name, or keep the attribution — never the argument alone.
+
+
+## What was fixed 2026-12-23 (GPEW-2 batch 1: ontological, beauty, desire — essays + study pages)
+
+| File | Edits | Pastor r1 → r2 | Note |
+|---|---|---|---|
+| library/ontological.html | 20 + F7 | guidance → HAND IT OVER | S5 caveat moved before the "genius" sentence; scholarship paragraph ends on the defenders; FAQ 1 ports the card's two sentences around Plantinga's own limit; conclusion opens on the bounded limit |
+| ev-m-ontological.html | 45 + F1–F6 | guidance → HAND IT OVER | Gödel cut from the page (round-1 BREAK); concession-only objection block cut; Mackie/Oppy restored beside Plantinga in The Room; S5 caveat ported once into the precision check |
+| library/beauty.html | 16 + F8–F10 | guidance → guidance | subjectivist reply re-framed ("But notice how strange…"), "concedes a standard"; FAQ 3 single concession |
+| ev-m-beauty.html | 43 pairs + 1 box removal + F11–F12 | guidance → guidance | "Honestly stated" box cut (fence survives elsewhere); pronoun fix; "concedes a standard" ×3 |
+| library/desire.html | 17 + F13 | HAND IT OVER → HAND IT OVER | ends on Lewis's verdict; FAQ 1 ports the card's "shape of the longing" sentence |
+| ev-m-desire.html | 43 | HAND IT OVER → HAND IT OVER | "Honest limit" ×2 and "real fork" boxes cut; summary para 3 ported from the card |
+
+MK essay mirrors (library/mk/ontological, beauty, desire): every edit mirrored in the same commit, Opus mirror check MATCHES. Lesson repeated: a cut of a caveat must be checked against every sentence that leaned on it in the same tier — the Gödel clause in the scholarship card outlived the two boxes that qualified it, and two lenses caught it. Leftovers: `docs/content-backlog.md` GPEW-2.
