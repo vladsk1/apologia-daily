@@ -1049,3 +1049,17 @@ tier, cut the objection's argument with the name, or keep the attribution — ne
 | ev-m-desire.html | 43 | HAND IT OVER → HAND IT OVER | "Honest limit" ×2 and "real fork" boxes cut; summary para 3 ported from the card |
 
 MK essay mirrors (library/mk/ontological, beauty, desire): every edit mirrored in the same commit, Opus mirror check MATCHES. Lesson repeated: a cut of a caveat must be checked against every sentence that leaned on it in the same tier — the Gödel clause in the scholarship card outlived the two boxes that qualified it, and two lenses caught it. Leftovers: `docs/content-backlog.md` GPEW-2.
+
+## What was fixed 2026-12-23 (GPEW-2 batch 2: evil, evil-evidence, properly-basic — essays + study pages)
+
+Same method as batch 1: one read-only Sonnet planner per pair (CUT > MOVE > PORT, each edit with the claim it qualified and where that claim still stands), the session's own "what did this qualify?" read (two declined: the ev-m-properly-basic derive-card "where does it stop" row and the OBJ[3] opener), assert-guarded scripts, then two gate rounds of five read-only lenses (citations Sonnet 5.5; argument, orthodoxy, neutrality, pastor Opus 5.5 — owner excluded Fable). Round 1: 0 BLOCKING, 0 HERESY/0 DRIFT, neutrality STAMPABLE; two argument MEDIUMs, both made by cuts. Round 2 clean on all five.
+
+| File | Edits | Pastor before → after | What changed |
+|---|---|---|---|
+| library/evil.html | 17 | (not rated) → HAND IT OVER | eight self-praise "honest/dishonest" frames cut; FAQ 1 opens "No argument removes the pain"; FAQ 2 limit before Rowe; FAQ 3 ends on the evil.html:182 port |
+| library/evil-evidence.html | 11 + F5 | guidance → guidance | "honest people land on both sides" ×2 cut; Wielenberg out of the FAQ first sentence; the evidential objection now carries the :182 answer (E11) |
+| ev-m-evil.html | 27 + F1, F3, F4 | NOT YET → guidance | free summary's limit pile cut to one bounded limit (F1 restored it after a cut broke the antecedent); Rowe/Wielenberg out of the flashcards; Drill 3 "I can't prove that to you" cut; Gold model opens on the answer |
+| library/properly-basic.html | 10 | guidance → HAND IT OVER | limit before verdict in the opening and the evil section; Martin/DeRose out of FAQ 2 (card sentence ported); fideism paragraph ends "Defeasibility is real, not nominal." |
+| ev-m-properly-basic.html | 28 + F6–F8 | (not rated) → guidance | "depends on theism" kept once (accordion) and cut from drill, cards, placeholder; Hick and the pluralist parenthetical out of flashcard 11; grader rubric attributes the natural tendency ("can hold with Calvin", F8) |
+
+Mirrors: library/mk/evil.html (no FAQ block, body + meta only), library/es/evil.html (body, meta, FAQ + JSON-LD), library/mk/properly-basic.html — every edit mirrored in the same commit; Opus mirror check MATCHES. Lesson: **a cut can break an antecedent in a free tier as easily as a caveat** — "It does not solve suffering" silently re-attached to "the outrage" once its subject sentence went; and **cutting a qualifier from a memorised string (a grader rubric) can turn an attributed claim into the grader's own assertion**. Leftovers: `docs/content-backlog.md` GPEW-2 items (10)–(17).
