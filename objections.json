@@ -1,11 +1,11 @@
 {
   "generated": "tools/build-objections.mjs",
   "note": "Harvested VERBATIM (reply side) from certified ev-m-*.html mastery pages. Do not hand-edit; re-run the build.",
-  "count": 325,
+  "count": 324,
   "categories": {
     "Biblical Reliability": 37,
     "General": 67,
-    "God's Existence": 48,
+    "God's Existence": 47,
     "Jesus": 66,
     "Old Testament & Jesus": 2,
     "Science & Faith": 26,
@@ -991,7 +991,7 @@
       "argName": "The Argument from Desire",
       "category": "God's Existence",
       "front": "It’s just an evolutionary byproduct.",
-      "back": "Not refutation but a question of adequacy: evolution explains why we keep striving, but less clearly the SHAPE of Joy - a homesickness for a place never been, that intensifies when every earthly good is secured. A survival instinct satisfied by nothing attainable is a strange one. A clue, not a proof.",
+      "back": "Not refutation but a question of adequacy: evolution explains why we keep striving, but less clearly the SHAPE of Joy - a homesickness for a place never been, that intensifies when every earthly good is secured. A survival instinct satisfied by nothing attainable is a strange one. Not a proof, but a clue the naturalist must explain away and the theist can take at face value.",
       "source": "ev-m-desire.html"
     },
     {
@@ -1000,25 +1000,16 @@
       "argName": "The Argument from Desire",
       "category": "God's Existence",
       "front": "Wanting something doesn’t make it exist.",
-      "back": "Grant it at once - any defender treating this as a proof has overreached. Lewis said \"most probable explanation,\" not a demonstration; it is abductive and cumulative. Many impossible desires (to fly, to live forever) are a real good aimed at an impossible mode.",
+      "back": "Grant it at once. Lewis said \"most probable explanation,\" not a demonstration. Many impossible desires (to fly, to live forever) are a real good aimed at an impossible mode.",
       "source": "ev-m-desire.html"
     },
     {
-      "id": "desire-what-is-beversluis-s-circularity-charge-and-how-",
+      "id": "desire-what-is-the-circularity-charge-and-how-do-you-an",
       "arg": "desire",
       "argName": "The Argument from Desire",
       "category": "God's Existence",
-      "front": "What is Beversluis’s circularity charge, and how do you answer it?",
+      "front": "What is the circularity charge, and how do you answer it?",
       "back": "A desire counts as \"natural\" only if it has a real object - the very thing to be proved - so the inconvenient cases get filed under \"artificial.\" The honest answer CONCEDES the distinction is not load-bearing (\"spontaneous and universal\" is not \"has a real object\"; the desire never to die looks natural yet has no object in this life) and shifts the case to the shape of Joy.",
-      "source": "ev-m-desire.html"
-    },
-    {
-      "id": "desire-where-does-the-honest-case-really-rest-and-why-n",
-      "arg": "desire",
-      "argName": "The Argument from Desire",
-      "category": "God's Existence",
-      "front": "Where does the honest case really rest - and why not on the natural/artificial distinction?",
-      "back": "On the phenomenological surplus - the peculiar shape of Joy - because the natural/artificial distinction draws a fair circularity charge and cannot be made load-bearing. The major premise is a contested hinge no neutral instrument settles.",
       "source": "ev-m-desire.html"
     },
     {
@@ -1207,7 +1198,7 @@
       "argName": "The Ontological Argument",
       "category": "God's Existence",
       "front": "How do you answer the reverse/symmetry parody?",
-      "back": "The two claims are not perfectly symmetric: maximal greatness is a positive, coherent concept whose impossibility would need a hidden contradiction no one has produced. In our judgment that tilts the scales; it does not compel. And the atheist must now hold God is impossible, not merely absent.",
+      "back": "The two claims are not perfectly symmetric: maximal greatness is a positive, coherent concept whose impossibility would need a hidden contradiction no one has produced. In our judgment that tilts the scales. And the atheist must now hold God is impossible, not merely absent.",
       "source": "ev-m-ontological.html"
     },
     {
@@ -1216,7 +1207,7 @@
       "argName": "The Ontological Argument",
       "category": "God's Existence",
       "front": "How does the modal version answer Kant?",
-      "back": "Against any form that treats bare existence as one more perfection, Kant’s objection has real force. The modal version shifts the ground to NECESSARY existence as a modal property - though whether it fully escapes Kant is itself debated.",
+      "back": "Against any form that treats bare existence as one more perfection, Kant’s objection has real force. The modal version shifts the ground to NECESSARY existence as a modal property.",
       "source": "ev-m-ontological.html"
     },
     {
