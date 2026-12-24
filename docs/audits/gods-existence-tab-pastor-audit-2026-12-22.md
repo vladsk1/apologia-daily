@@ -1078,3 +1078,18 @@ Same method: one read-only Sonnet planner per pair (CUT > MOVE > PORT), the sess
 | ev-m-moral.html | 20 + F6 | (not rated) → HAND IT OVER | Euthyphro/Morriston repeats cut to one copy (:470, with the H₂O answer); the "Honest narrowing" box cut (fence stands at :444); the Street port moved to follow the design reply (F6) |
 
 Mirrors: library/mk + library/es copies of all three essays, every applicable edit in the same commit (mk/moral has no FAQ block; es/kalam never carried two of the target sentences); Opus mirror check MATCHES. Lessons: **a "who holds it" box stripped of its dissenters becomes a consensus claim** — cut the box, do not leave half of it; **a ported sentence's pointer ("thereby") must point at the same argument in its new home**; and **a sentence of scope is not a limit-ending** — moving the Three Doors modesty sentence ahead of the verdict orphaned "the conclusion", and the argument lens had it put back. Leftovers: `docs/content-backlog.md` GPEW-2 items (18)–(26).
+
+## What was fixed 2026-12-25 (GPEW-2 batch 4: leibniz, consciousness, thomistic — essays + study pages)
+
+Same method: one read-only Sonnet planner per pair (CUT > MOVE > PORT), the session's own "what did this qualify?" read, assert-guarded scripts, then gate rounds of five read-only lenses (citations Sonnet 5.5; argument, orthodoxy, neutrality, pastor Opus 5.5 — owner excluded Fable). Round 1: orthodoxy CLEAN on all six; two BLOCKING findings (neutrality + pastor), both made by cuts, fixed in one 3-string pass. Round 2 clean on all five. A failed mastery-contract test (11 flashcards) brought one card back whole; round 3 on that page clean.
+
+| File | Edits | Pastor before → after | What changed |
+|---|---|---|---|
+| library/leibniz.html | 3 | (not rated) → HAND IT OVER | "This is contested", "a disservice to claim more" and "promising but not decisive" cut; the van Inwagen reply now ends "reasonable, not desperate" |
+| ev-m-leibniz.html | 16 + F2 | (not rated) → HAND IT OVER | four "confidence rather than certainty" repeats cut to one; second "The room" box cut whole; van Inwagen, Russell and Oppy out of the flashcards; flashcard 4's "(this leads to modal collapse)" cut (F2) |
+| library/consciousness.html | 9 | (not rated) → HAND IT OVER | four honesty frames and "a clue, not a proof" tails cut (FAQ visible + JSON-LD); Adams now "pressed", in the card's order (Adams 1987 after Swinburne 1979) |
+| ev-m-consciousness.html | 26 + F3 + restore | (not rated) → HAND IT OVER | "not fully settled" repeats and two "The room" boxes cut; the Searle reply replaced by the ev-s1.html:737 card reply, with its bridge sentence (F3); Dennett out of flashcard 6; "Who holds what?" restored whole |
+| library/thomistic.html | 6 | (not rated) → HAND IT OVER | "honesty requires" / "Candor demands it" cut; the Third Way repeat and the inertia refrain cut; FAQ 3 tail cut (visible + JSON-LD) |
+| ev-m-thomistic.html | 18 + F1 | (not rated) → guidance | both "The room" boxes and two Honest boxes cut whole; bounded verdict limit-first; Oppy de-named in the plain layers; Feser named on the inertia reply (F1, port of essay :183) |
+
+Mirrors: library/mk copies of all three essays (no ES), 18 edits in the same commit; Opus mirror check MATCHES. Lessons: **de-naming a critic in a memorised card can turn his objection into our claim** — "(van Inwagen: this leads to modal collapse)" without the name contradicted the page's own reply; **a "who holds it" box can be the only place a defender is named beside a dissenter** — check what a box carried before cutting it whole; and **the mastery contract counts flashcards** — run `node --test` before the gate, not after. Leftovers: `docs/content-backlog.md` GPEW-2 items (27)–(32).
