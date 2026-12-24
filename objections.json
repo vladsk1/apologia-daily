@@ -973,7 +973,7 @@
       "argName": "The Argument from Consciousness",
       "category": "God's Existence",
       "front": "The strongest objection: Chalmers and Nagel aren’t theists.",
-      "back": "Granting the hard problem is real does not entail God. Chalmers prefers naturalistic dualism; Nagel (atheist) a non-theistic teleology. The failure of materialism opens a space theism shares with panpsychism and naturalistic dualism.",
+      "back": "Granting the hard problem is real does not entail God. Chalmers prefers naturalistic dualism; Nagel (atheist) a non-theistic teleology. The failure of materialism opens a space theism shares with panpsychism and naturalistic dualism. A foundational personal Mind explains why consciousness is unified, rational and directed — features its rivals must leave as brute.",
       "source": "ev-m-consciousness.html"
     },
     {
@@ -1144,7 +1144,7 @@
       "argName": "The Leibniz Contingency Argument",
       "category": "God's Existence",
       "front": "How does \"explanation by free choice\" answer modal collapse?",
-      "back": "The explanans (God) is necessary, but the explaining ACT is free - a free agent could have chosen otherwise - so the world is explained without being necessitated. It leans on a libertarian view of free will, which is itself contested.",
+      "back": "The explanans (God) is necessary, but the explaining ACT is free - a free agent could have chosen otherwise - so the world is explained without being necessitated.",
       "source": "ev-m-leibniz.html"
     },
     {
@@ -1328,15 +1328,6 @@
       "source": "ev-m-religious.html"
     },
     {
-      "id": "thomistic-oppy-s-challenge-why-not-a-necessary-physical-st",
-      "arg": "thomistic",
-      "argName": "The Thomistic Cosmological Argument",
-      "category": "God's Existence",
-      "front": "Oppy’s challenge - why not a necessary physical state?",
-      "back": "A brute necessary physical state is composite and changeable, so it still has potency to be actualized - it fails the very test that forced us up the series. Only something purely actual and absolutely simple can be the terminus. Whether the cosmos could be that is the live crux.",
-      "source": "ev-m-thomistic.html"
-    },
-    {
       "id": "thomistic-potency-and-act-why-must-whatever-changes-be-cha",
       "arg": "thomistic",
       "argName": "The Thomistic Cosmological Argument",
@@ -1370,6 +1361,15 @@
       "category": "God's Existence",
       "front": "Why must the First Cause be only one?",
       "back": "Two purely actual beings would have to differ, and difference requires one to have some potency or limitation the other lacks - contradicting pure actuality. So there is only one. (This is the oneness of the divine nature, not a denial of the Trinity.)",
+      "source": "ev-m-thomistic.html"
+    },
+    {
+      "id": "thomistic-why-not-a-necessary-physical-state",
+      "arg": "thomistic",
+      "argName": "The Thomistic Cosmological Argument",
+      "category": "God's Existence",
+      "front": "Why not a necessary physical state?",
+      "back": "A brute necessary physical state is composite and changeable, so it still has potency to be actualized - it fails the very test that forced us up the series. Only something purely actual and absolutely simple can be the terminus.",
       "source": "ev-m-thomistic.html"
     },
     {
