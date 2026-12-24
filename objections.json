@@ -1072,16 +1072,7 @@
       "argName": "The Kalam Cosmological Argument",
       "category": "God's Existence",
       "front": "\"Mathematicians use infinities fine (Cantor)\" — reply?",
-      "back": "Coherent as a mathematical concept is not the same as instantiable as a concrete collection in the physical world. Hilbert’s Hotel is counterintuitive, not contradictory — so the claim narrows to concrete instantiation, and whether THAT holds is the disputed hinge.",
-      "source": "ev-m-kalam.html"
-    },
-    {
-      "id": "kalam-morriston-s-objection-to-premise-1-and-the-reply",
-      "arg": "kalam",
-      "argName": "The Kalam Cosmological Argument",
-      "category": "God's Existence",
-      "front": "Morriston’s objection to Premise 1 — and the reply?",
-      "back": "Our causal sense is built from events inside time, so why extend it to the beginning of time itself? Reply: the principle rests on a metaphysical insight about being and non-being (nothing has no powers, so it can produce nothing), not mere induction.",
+      "back": "Coherent as a mathematical concept is not the same as instantiable as a concrete collection in the physical world. Hilbert’s Hotel is counterintuitive, not contradictory — so the claim narrows to concrete instantiation.",
       "source": "ev-m-kalam.html"
     },
     {
@@ -1103,6 +1094,15 @@
       "source": "ev-m-kalam.html"
     },
     {
+      "id": "kalam-the-objection-that-premise-1-may-not-reach-the-b",
+      "arg": "kalam",
+      "argName": "The Kalam Cosmological Argument",
+      "category": "God's Existence",
+      "front": "The objection that Premise 1 may not reach the beginning of time — and the reply?",
+      "back": "Our causal sense is built from events inside time, so why extend it to the beginning of time itself? Reply: the principle rests on a metaphysical insight about being and non-being (nothing has no powers, so it can produce nothing), not mere induction.",
+      "source": "ev-m-kalam.html"
+    },
+    {
       "id": "kalam-then-isn-t-god-infinitely-old-reply",
       "arg": "kalam",
       "argName": "The Kalam Cosmological Argument",
@@ -1121,12 +1121,12 @@
       "source": "ev-m-kalam.html"
     },
     {
-      "id": "kalam-why-must-the-cause-be-personal-not-a-mechanism",
+      "id": "kalam-why-is-the-cause-plausibly-personal-not-a-mechan",
       "arg": "kalam",
       "argName": "The Kalam Cosmological Argument",
       "category": "God's Existence",
-      "front": "Why must the cause be personal, not a mechanism?",
-      "back": "Timeless/spaceless/immaterial — so an abstract object or an unembodied mind; abstracts cause nothing. And a changeless cause with a temporal effect is best explained by a free act of will (agent causation). Inference to the best explanation, not proof.",
+      "front": "Why is the cause plausibly personal, not a mechanism?",
+      "back": "Timeless/spaceless/immaterial — so an abstract object or an unembodied mind; abstracts cause nothing. And a changeless cause with a temporal effect is best explained by a free act of will (agent causation).",
       "source": "ev-m-kalam.html"
     },
     {
