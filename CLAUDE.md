@@ -271,6 +271,8 @@
 >
 > **Then GPEW-2 batch 2 done (2026-12-23):** `evil` (MK + ES mirrors), `evil-evidence` + `ev-m-evil`, `properly-basic` (MK mirror) + `ev-m-properly-basic`. Two rounds, five read-only lenses (Opus 5.5 + citations on Sonnet; Fable excluded, same-model dual consensus); 0 HERESY; pastor: two HAND IT OVER, three WITH A WORD OF GUIDANCE (`ev-m-evil` was NOT YET). **8 pairs left.** Leftovers: GPEW-2 (10)–(17). ⚠ **A cut in a free tier can re-attach a pronoun:** cutting the ev-m-evil summary's "this is a consideration, not a proof" left "It does not solve suffering" meaning "the outrage"; and cutting "depends on theism" from a grader rubric turned an attributed reply into the grader's own claim. After a cut, read the next sentence's subject.
 >
+> **Then GPEW-2 batch 3 done (2026-12-24):** `kalam`, `finetuning`, `moral` (essay + `ev-m-*` each; MK + ES essay mirrors for all three). Two rounds, five read-only lenses (Opus 5.5 + citations on Sonnet; Fable excluded, same-model dual consensus); 0 HERESY; pastor: two HAND IT OVER (`moral`, `ev-m-moral`), four WITH A WORD OF GUIDANCE, none NOT YET. **5 pairs left** (`leibniz`, `consciousness`, `thomistic`, `reason`, `religious`). Leftovers: GPEW-2 (18)–(26). ⚠ **A "who holds it" box stripped of its dissenters becomes a consensus claim:** cutting Guth and Carroll from the kalam study page's Premise-2 "The room" list left Vilenkin alone above "The science converges on a beginning" — neutrality and argument both caught it; cut the whole box or leave it whole.
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
