@@ -23,7 +23,7 @@ Hebrews applies them to Jesus**, explained by his being God's agent in creation.
 pages below were read around the passage only: `trinity_jw`, `worship-of-jesus`, `phil2`, `hands` (essays); `ev-s3`,
 `ev-s6`; the `ev-m-*` pages; the Michael answer; `briefs/_data.json`; `daily-args.json`.
 
-**Status: MINED 2026-12-26. Seven rows logged (HARR-1…7). HARR-1 to -4 SHIPPED 2026-12-26 (the tables below are the state BEFORE that); -5, -6, -7 open.**
+**Status: MINED 2026-12-26. Seven rows logged (HARR-1…7). All seven are closed as of 2026-12-26: -5 needed no text (the HARR-2 paragraph covers it), the rest shipped. The tables below are the state BEFORE that.**
 
 ---
 
@@ -124,7 +124,7 @@ Error-hunter on **Opus**, argument-upgrade on **Sonnet**, both read-only `Explor
 this note's verdicts. `git status` was clean before and after (no file hashes were taken). The error-hunter found row 6,
 which the main read had missed. Both found rows 7, 8, 10 and 11 independently of each other.
 
-## Rows this mine logged — HARR-1 to -4 SHIPPED 2026-12-26; HARR-5, -6, -7 await go-ahead
+## Rows this mine logged — ALL CLOSED 2026-12-26
 
 | ID | Pri | Verdict | Row | Reader impact |
 |---|---|---|---|---|
@@ -132,9 +132,9 @@ which the main read had missed. Both found rows 7, 8, 10 and 11 independently of
 | ✅ **HARR-2** (shipped 2026-12-26) | P2 | ④ | Answer "the psalm called a human king God". | Essay + study page + card deep tier |
 | ✅ **HARR-3** (shipped 2026-12-26) | P2 | ④ | Tell readers that a Witness's Bible prints "God is your throne", and answer it. | Witness essay, card, study page, answer |
 | ✅ **HARR-4** (shipped 2026-12-26) | P2 | ③ | Give the real reasons for "O God", and say what survives if it is granted away. | Essay + study page + card |
-| HARR-5 | P3 | ④ | "Your God" in 1:9. | Essay |
-| HARR-6 | P3 | ③ | Psalm 102 as the Father's words; answer "only the agent". | Essay + study page |
-| HARR-7 | P4 | ④ | Two small fixes on 1:5 and 1:6. | Essays |
+| ✅ **HARR-5** (covered by HARR-2; no text added) | P3 | ④ | "Your God" in 1:9. | Essay |
+| ✅ **HARR-6** (shipped 2026-12-26) | P3 | ③ | Psalm 102 as the Father's words; answer "only the agent". | Essay + study page |
+| ✅ **HARR-7** (shipped 2026-12-26) | P4 | ④ | Two small fixes on 1:5 and 1:6. | Essays |
 
 **Count, measured from this table:** 7 rows: 1 P1, 3 P2, 2 P3, 1 P4. HARR-2, -4, -5 and -6 touch the same paragraphs and
 should be one batch. All are deity tier: citations, argument, orthodoxy, neutrality, pastor.

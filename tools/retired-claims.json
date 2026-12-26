@@ -1048,14 +1048,16 @@
       "why": "False as stated: Psalm 45 is itself a hymn to God's viceroy, the Davidic king, whom it calls elohim (Murray Harris, Tyndale Bulletin 35, 1984). The flat 'no agent was ever prayed to' has a similar problem in Testament of Levi 5:5.",
       "instead": "'No known shaliach ever received the cultic devotion - the prayer, the invocation - that the sources give Jesus.' Pliny's report that Christians sang a hymn to Christ as to a god stays: it is evidence, not a claim about what was reserved.",
       "patterns": [
-        "\\bno (known )?(<em>)?(shaliach|agent)\\b[^.]{0,220}\\bhymn[^.]{0,30}to a god"
+        "\\bno (known )?(<em>)?(shaliach|agent)\\b[^.]{0,220}\\bhymn[^.]{0,30}to a god",
+        "\\bprayer, hymns?, (invocation|sacrifice)\\b[^.]{0,120}\\b(reserved|his alone)\\b"
       ],
       "allow": [],
       "netting": "claim",
       "corpus": {
         "must_fire": [
           "No <em>shaliach</em> in Jewish thought ever received the cultic devotion &mdash; the prayer, the invocation, the hymn offered to a god &mdash; that the sources give Jesus",
-          "no agent in Jewish thought was ever prayed to, or received the hymn sung \"to a god\""
+          "no agent in Jewish thought was ever prayed to, or received the hymn sung \"to a god\"",
+          "none of it amounted to the cultic devotion of prayer, hymn, invocation, and sacred meal, which was reserved for the one God alone"
         ],
         "must_not_fire": [
           "No known shaliach ever received the cultic devotion — the prayer, the invocation — that the sources give Jesus.",
