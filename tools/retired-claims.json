@@ -1377,6 +1377,26 @@
           "Hume argued that testimony can never make a miracle believable as the foundation of a religion, because"
         ]
       }
+    },
+    {
+      "id": "hosea-out-of-context-objection-lands",
+      "retired": "2026-12-27",
+      "what": "Granting, without qualification, that the out-of-context objection to Matthew's use of Hosea 11:1 lands.",
+      "why": "library/prophecy.html says it lands against the apologist who treats the citation as a prediction and does not land against Matthew. A live-AI brief told the model to grant it (BEAL-1).",
+      "instead": "The objection lands against the apologist who treats the citation as a prediction; it does not land against Matthew, who presents Jesus as reliving Israel's story. Typology is still not evidence of foreknowledge.",
+      "patterns": [
+        "\\bgrant(s|ed|ing)? that the out-of-context objection lands"
+      ],
+      "allow": [],
+      "netting": "phrase",
+      "corpus": {
+        "must_fire": [
+          "Where Matthew cites Hosea 11:1, grant that the out-of-context objection lands"
+        ],
+        "must_not_fire": [
+          "the out-of-context objection lands against the apologist who treats the citation as a prediction; it does not land against Matthew"
+        ]
+      }
     }
   ]
 }
