@@ -4,7 +4,7 @@
     "reviewed": {
       "argument": "2026-07-24",
       "orthodoxy": "2026-07-24",
-      "by": "2026-12-13 TPEW-16: only the Kyrios/Septuagint strings changed in this file were gated (citations, argument, orthodoxy, neutrality, pastor; R1+R2) - the rest of the file was NOT re-read; dates left as they were. See backlog row TPEW-16. || Science&Faith batch (9 essays, 69 takeaways): apologia-argument SOUND (0 CRITICAL/MAJOR; 2 optional MINOR applied) + apologia-orthodoxy CLEAN (0 heresy/drift; 1 optional NOTE applied). Argument-specific rules held: kalam begins-to-exist, fine-tuning data-conceded/design-inferred (never 'scientists agree it's designed'), laws describe-not-prescribe, miracles possible-not-proven. Single-gate (Science&Faith)."
+      "by": "2026-12-27 BEAL-10 (g): 11 takeaways written for reworded sections (holy_spirit, islam-sira, islam-wahy x2, jesuschar, modalism, names, paulconv, titles, trinity_islam, trinity_mormons) and gated (five lenses, two rounds); the rest of the file was NOT re-read, dates left as they were. || 2026-12-13 TPEW-16: only the Kyrios/Septuagint strings changed in this file were gated (citations, argument, orthodoxy, neutrality, pastor; R1+R2) - the rest of the file was NOT re-read; dates left as they were. See backlog row TPEW-16. || Science&Faith batch (9 essays, 69 takeaways): apologia-argument SOUND (0 CRITICAL/MAJOR; 2 optional MINOR applied) + apologia-orthodoxy CLEAN (0 heresy/drift; 1 optional NOTE applied). Argument-specific rules held: kalam begins-to-exist, fine-tuning data-conceded/design-inferred (never 'scientists agree it's designed'), laws describe-not-prescribe, miracles possible-not-proven. Single-gate (Science&Faith)."
     },
     "batches": [
       {
@@ -311,6 +311,7 @@
     "Conclusion: What This Does and Does Not Establish": "The Gospels read like testimony deserving a hearing—not proof of authorship or the miracles."
   },
   "names": {
+    "The State of Scholarship": "How far the Gospel names point to named eyewitnesses remains contested; but few deny that they sit far closer to the Palestinian profile than to the diaspora one, and that is genuine, significant corroborating evidence for an early Palestinian provenance.",
     "Stating the Argument Carefully": "Name frequencies are local and time-bound; the Gospel names match first-century Palestine.",
     "How the Argument Developed": "Ilan catalogued Palestinian Jewish names; Bauckham tested the Gospels against that independent baseline.",
     "Premise 1: Why Name Frequency Is a Watermark": "Name frequencies leak unconsciously from real life and are very hard for an outsider to reproduce by guesswork.",
@@ -538,6 +539,7 @@
     "Conclusion: What This Does and Does Not Establish": "Even bracketing John, the earliest Jesus assumed prerogatives only God rightly holds."
   },
   "jesuschar": {
+    "The State of the Scholarship": "The \"Lord, liar, or lunatic\" argument is rhetorically powerful, though not a standalone proof; in our judgment the prayer and devotion offered to Jesus from the first are better explained by his inclusion in the one God's identity than by the honour due to an exalted agent.",
     "The Man Who Would Not Stay in the Box": "Jesus' spotless character and his staggering claims come as one inseparable package.",
     "The Claim and the Character": "A sinless man made claims no good, sane person could make innocently.",
     "Lewis's Trilemma": "Lewis's trilemma forecloses the tame 'great teacher' option, though it isn't a full proof.",
@@ -573,6 +575,7 @@
     "What It Does and Doesn't Establish": "The New Testament presents Jesus sharing Israel's one God's prerogatives—early and deliberately."
   },
   "titles": {
+    "The State of the Scholarship": "Titles develop, and what the earliest devotion implied is still argued; but on whether high devotion to Jesus was early or late, the scholarly tide has largely turned toward early.",
     "The Question, Stated Carefully": "No single title proves deity; together they place Jesus in God's identity.",
     "Son of Man: The Misleading Title": "'Son of Man' invokes Daniel 7's heavenly figure—arguably the most exalted title, not the humblest.",
     "Messiah, Son of God, Son of David: The Royal Titles": "Rooted in royal, human kingship, these titles are stretched in the New Testament to name Jesus' unique, eternal Sonship.",
@@ -657,6 +660,7 @@
     "What This Defence Does and Does Not Establish": "A philosophical defence does not prove God is triune (that rests on revelation); it answers the charge of incoherence by showing the doctrine is a mystery, not nonsense."
   },
   "modalism": {
+    "The Strongest Objection, and the Reply": "The deepest Oneness charge—that \"three persons\" is really tritheism—fails because the persons share one undivided essence, will, and power; refuting modalism must never drift into three gods.",
     "What Modalism Claims": "Modalism (Sabellianism) says God is a single divine person appearing in three successive modes or masks—an admirable jealousy for God's oneness, but an error the church rejected.",
     "The Texts Oneness Believers Press": "Oneness Pentecostals marshal real texts—the full deity of Jesus, John’s unity sayings, baptism “in Jesus’ name”—which deserve a fair hearing at full strength before any reply.",
     "The Biblical Case for Three Distinct Persons": "Orthodoxy gives up nothing modalism rightly cares about (one God; Jesus fully God), yet the structure of the New Testament shows three genuinely distinct persons, not one person in three roles.",
@@ -665,6 +669,7 @@
     "Conclusion": "Modalism is right that God is one and Jesus is fully God, but it turns the Son's prayers into soliloquy and empties the eternal love of Father for Son: the truth is one God in three genuinely distinct, co-equal persons."
   },
   "holy_spirit": {
+    "The Reply": "The Spirit is a divine person, distinct from the Father and the Son yet sharing with them the one undivided being of God. Personal action, divine attribute, and equal rank converge in him, and no doctrine of impersonal force can carry that.",
     "What the Doctrine Claims": "The Holy Spirit is the third person of the one God—fully, co-equally, and co-eternally divine—not a mask, not a third god, and not an impersonal force.",
     "The First Claim: The Spirit Is a Person": "The Spirit does what only a personal agent can do—speaks, teaches, wills, intercedes, and can be lied to and grieved—which no impersonal force can be.",
     "The Second Claim: The Spirit Is God": "Lying to the Spirit simply is lying to God (Acts 5), and the Spirit holds the attributes and does the works—creating, giving life, being everywhere—that belong to God alone.",
@@ -702,6 +707,7 @@
     "What the Creed Does—and Does Not—Do": "The creed is not a proof but a summary—it fixes the irreducible center of Christianity and marks the widest circle Catholics, Orthodox, and Protestants still stand inside together."
   },
   "trinity_islam": {
+    "The Reply": "The Muslim objection to the Trinity assumes that God's oneness must mean undifferentiated simplicity. That is the very point in dispute: tawhid, Islam's doctrine of oneness, asserts it rather than demonstrates it, and Islam's own debate over God's eternal attributes shows it is no undisputed axiom.",
     "The Charge: Tawhid and the Sin of Shirk": "Islam's tawhid—God's absolute oneness—makes shirk (associating a partner with God) the gravest sin, so the Muslim objection to the Trinity springs from genuine reverence, not stubbornness.",
     "The Three Qur'anic Texts": "The Qur'an's key anti-Trinitarian texts forbid saying \"Three,\" reject \"the third of three,\" name a God-Jesus-Mary triad, and deny that God has a begotten offspring.",
     "What Christians Do Not Claim": "The Qur'an's explicit targets are not the Nicene Trinity: no Christian places Mary in the Godhead, and \"three gods\" is tritheism—a heresy the church condemns as firmly as Islam does.",
@@ -723,6 +729,7 @@
     "What This Does and Doesn’t Establish": "The Watchtower's own prooftexts, read in context and even in its own translation, point the other way: the Son is the uncreated Creator, not the first creature."
   },
   "trinity_mormons": {
+    "The State of the Question": "LDS theology, by its own self-description, teaches three separate divine beings, a Father with a physical body, eternal progression, and a plurality of gods; it cannot be squared with Isaiah's monotheism or with the immutability of God.",
     "Stating the Question Carefully": "Latter-day Saints use \"Godhead\" and confess Father, Son, and Holy Ghost—but as three separate beings, not one; the real question is whether God is one being or several.",
     "What the Latter-day Saints Actually Believe": "LDS teaching, in its own official sources, is that the Father, Son, and Spirit are three separate beings \"one in purpose,\" the Father has a body of flesh and bone, God was once a man, and there is a plurality of gods.",
     "The Historic Doctrine: One God in Three Persons": "Historic Christianity confesses one numerically single divine being in three co-equal persons—a God who is immutable and eternally God, who never became God and had no God before him.",
@@ -794,6 +801,7 @@
     "Conclusion: What This Does and Does Not Establish": "The hadith sciences are a genuine achievement, and 'all hadith are fake' is careless. What can't be sustained is the certainty Islam's practical structure leans on - enough to ground eternal law across two centuries. This doesn't make Islam false; but the Gospels stand decades, not centuries, from their events."
   },
   "islam-sira": {
+    "A Disputed Author, a Serious Method": "Ibn Ishaq, Muhammad's early biographer, was contested within his own tradition—Malik ibn Anas reportedly called him an \"imposter\"—though many equally weighty authorities defended him; the point is not fraud but that he was not beyond question. Checking the chain of named transmitters (isnad) was serious source criticism, but it tests the names more searchingly than the content.",
     "The Sources, and the Gap": "The earliest biography, Ibn Ishaq's, was written 120-135 years after Muhammad and doesn't survive - we read it through Ibn Hisham's recension two centuries on, and he tells us he edited out what might distress people. We depend on a curated source, and the curator said so.",
     "The Seventh-Century Silence—and Its Few Voices": "Seventh-century documentary evidence is thin - no contemporary life of Muhammad - but not silent: the Greek Doctrina Jacobi (c. 634-640) and other non-Muslim notices independently anchor the existence and rough dating of an Arabian prophet and his movement. They secure the bare fact, not the detailed biography.",
     "The Revisionist Challenge—Stated at Full Strength": "The revisionists pressed hard: Wansbrough read the sira as later 'salvation history,' and Crone and Cook's Hagarism rebuilt Islam's origins from non-Muslim sources alone. Their reconstructions largely failed, but the underlying worry is serious: why trust particulars written a century or two later to serve doctrinal needs?",
@@ -813,6 +821,8 @@
     "Conclusion: What the Dilemma Does and Does Not Establish": "The dilemma doesn't prove the Trinity, and the impersonal-attribute-versus-divine-person gap remains real. What it establishes is bounded but significant: the common objection that 'an eternal Word alongside God would be a second god' is one mainstream Islam does not itself hold - because it affirms exactly such a Word."
   },
   "islam-wahy": {
+    "Conclusion: What This Essay Settles": "The God great enough to send down a book need not be too great to send down himself. We hold, on the historical case argued elsewhere, that the eternal Son took a complete human nature to himself without ceasing to be God, and was vindicated by his resurrection.",
+    "Why the Islamic Model Attracts": "Islam's model of revelation is built to guard God's transcendence as Islam understands it, offers what Muslims take to be a fixed, stable text, and appears to keep monotheism simple. A Christian must understand that conviction before answering it.",
     "Wahy: God Speaks From Behind a Veil": "In Islam, God reaches us by wahy - 'sending down' his word by inspiration, from behind a veil, or via an angel (Surah 42:51), but never in person. The recited Qur'an is, on the Muslim view, God's own speech on human lips: to open it is to hear God speak.",
     "Incarnation: God Crosses the Veil in Person": "Christianity affirms all Islam says of God's transcendence, then adds the scandalous claim: the eternal Word didn't merely send a message but 'became flesh' (John 1:14) and crossed the veil in person. A book conveys God's will; only a life reveals his character - a revelation different in kind, not degree.",
     "The Word of God: One Title, Two Homes": "Wilfred Cantwell Smith's insight: the Qur'an's true counterpart is not the Bible but Christ, since each faith locates God's 'Word' differently - Islam in a book, Christianity in a person. Both use the phrase but mean different things by it. Even the Qur'an's title for Jesus, 'a Word from God' (4:171), is a doorway to talk - not shared belief about who he is.",
@@ -884,6 +894,7 @@
     "Conclusion: What This Does and Does Not Establish": "The two faiths cannot both be true at their centers; the arguments don't prove Christianity (that rests on the resurrection) but press hard pressures — the certain crucifixion, the Quran's own posture toward the Bible, and its critique of a Trinity Christians don't actually hold — as an invitation, not a cudgel."
   },
   "paulconv": {
+    "The Jerusalem visits: Paul met the witnesses": "Unusually for ancient testimony, the witness himself describes knowing the other named witnesses: in Galatians, Paul spends fifteen days with Cephas (Peter) and sees James, the Lord's brother.",
     "The witness who had everything to lose": "Paul is the resurrection witness who resists the easy explanations: not a grieving disciple but Saul of Tarsus, the church's most capable enemy — who could carry the claim back to the Jerusalem eyewitnesses and check — turned, at ruinous cost, into its most relentless missionary.",
     "The argument, stated with care": "The reasoning is an inference to the best explanation, and its conclusion is deliberately modest: Paul's sudden, costly, checkable transformation is best explained by his sincerely experiencing what he claimed — which establishes the belief was held from the start by a hostile witness, not, by itself, that Jesus rose.",
     "Saul the persecutor: the hostile witness": "Paul's self-described past as a violent persecutor (Galatians 1; Philippians 3) is bedrock even skeptics accept: he had no grief, no prior expectation, and no social incentive — an educated insider who grasped the claim, rejected it, then defected to it at the cost of everything he valued.",
