@@ -19,7 +19,7 @@ Instone-Brewer. ⚠ **This is one side of an argument, and the other side replie
 `library/typology.html`. Also read: `library/christ-before-bethlehem.html` in full; `library/prophecy.html` to the start
 of its Tyre section only.
 
-**Status: MINED 2026-12-27. Eight rows logged (BEAL-1…8); all executed the same day (owner: "Do all eight"). The verdict table below is the record as mined, not a to-do list. Leftovers BEAL-9 done the same day; BEAL-10 to -12 too; older text noted in review: BEAL-13.**
+**Status: MINED 2026-12-27. Eight rows logged (BEAL-1…8); all executed the same day (owner: "Do all eight"). The verdict table below is the record as mined, not a to-do list. Leftovers BEAL-9 done the same day; BEAL-10 to -13 too; one Spanish term left: BEAL-14.**
 
 ---
 
@@ -125,7 +125,7 @@ sentence and the page's FAQ goes further. (2) "Returning from Egypt" was called 
 ahead to Herod's death, so it is a gap, not an error (③). (3) The Hillel sentence was called overstated; it already
 says that tradition preserves and associates the list, so there is no row.
 
-## Rows this mine logged — all DONE 2026-12-27 (BEAL-9 to -12 too; older leftovers: BEAL-13)
+## Rows this mine logged — all DONE 2026-12-27 (BEAL-9 to -13 too; one Spanish term left: BEAL-14)
 
 | ID | Pri | Verdict | Row | Reader impact |
 |---|---|---|---|---|
