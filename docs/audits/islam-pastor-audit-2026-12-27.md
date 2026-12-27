@@ -1190,3 +1190,16 @@ No overclaim: 1722 ("On the premise that…"), 1725 ("On the Christian account o
 
 ---
 
+## What was fixed 2026-12-27 (IPEW-2 essay batch 1)
+
+| Essay | Before | After |
+|---|---|---|
+| `library/islam-science.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-qiraat.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-contradictions.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+
+54 planner edits, a 36-place fix pass and a last small pass; three rounds, five read-only lenses (citations on Sonnet, the rest on Opus); 0 HERESY, 0 DRIFT, one neutrality BREAK (below), fixed.
+
+**Three errors on the published cards were corrected with this batch:** card 15 said Keith Moore's Qur'anic material is absent from his standard editions (false; written the same day in IPEW-1); card 3 said the two readings of 37:12 ascribe "the same" marvelling; card 7 called the "sister of Aaron" match "triple" and "exact". Ratings of cards 3, 7 and 15 stand.
+
+Leftovers: `docs/content-backlog.md` IPEW-2.
