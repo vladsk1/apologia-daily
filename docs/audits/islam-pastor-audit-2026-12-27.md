@@ -1203,3 +1203,17 @@ No overclaim: 1722 ("On the premise that…"), 1725 ("On the Christian account o
 **Three errors on the published cards were corrected with this batch:** card 15 said Keith Moore's Qur'anic material is absent from his standard editions (false; written the same day in IPEW-1); card 3 said the two readings of 37:12 ascribe "the same" marvelling; card 7 called the "sister of Aaron" match "triple" and "exact". Ratings of cards 3, 7 and 15 stand.
 
 Leftovers: `docs/content-backlog.md` IPEW-2.
+
+## What was fixed 2026-12-29 (IPEW-2 essay batch 2)
+
+| Essay | Round 1 rating | Final |
+|---|---|---|
+| `library/islam-jesusmuslim.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-prophecy.html` | HAND IT OVER, one cut required | HAND IT OVER |
+| `library/islam-eternalword.html` | NOT YET as published; WITH A WORD OF GUIDANCE after the planned edits | HAND IT OVER (readers who want theology) |
+
+44 planner edits, a 52-place fix pass and two small passes; five read-only lenses (citations on Sonnet, the rest on Opus); 0 HERESY. One neutrality BREAK ("the only first-century evidence there is") and one orthodoxy DRIFT ("marks Jesus as a creature… This distinction is fair"), both older than the batch, both fixed.
+
+**Published pages corrected with it:** the card "Was Jesus a Muslim?" (four strings), `ev-m-trinity_islam.html` (changed strings only) and ten section recaps in `library/active-reading-data.json`.
+
+Leftovers: `docs/content-backlog.md` IPEW-2 (3) to (5).
