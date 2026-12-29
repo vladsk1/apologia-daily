@@ -33,6 +33,8 @@ wrong · what to say instead.
   WIG-22 (2026-11-19). Say "human habits and limitations" / "human ordinariness" (Luke 2:52; John 4:6), never
   "failures", "faults" or "weaknesses". **Check every MK/ES mirror sentence about Christ's humanity against the EN.**
 
+- **What Judaism reserved for God, and what Christians gave Jesus.** Three slips, each made of sentences that are orthodox one by one, which is how they passed many reviews: (1) "sacrifice, invocation, prayer" followed by "Christians gave exactly that to Jesus" (the New Testament shows no sacrifice to him; McGrath presses this); (2) the Lord’s Supper, baptism or healing listed among things Judaism reserved for God (Israel had no such rite); (3) "crossed the line" or "broke with the central prohibition" of monotheism (sounds as if Christians broke it). Say: they gave Jesus the **worship** (prayer, invocation) Jewish monotheism guarded for God, while confessing one God. Philippians 2 is a hymn **about** him, not to him. The phrase varies: grep "line they crossed", "boundary is what Jesus crosses", "gave that worship", "at the altar" (an altar image implies sacrifice; say "at the point of worship"), ES "cruzaron", MK "премин". "Sacred meal" in Hurtado’s list (resurrection pages, HANDS essay) is accepted wording: it names the kind of rite, not the Lord’s Supper. Read the sentence AFTER each "reserved for God" list, in every tier and in the ES/MK copies. (HARR-9/HARR-10, 2026-12-29.)
+
 ## Doctrine — retired claims (orthodox-but-withdrawn, or overreach)
 
 - **`pelach` "only to God."** Daniel uses *pelach* of Nebuchadnezzar's gods (Dan 3:12), so "the
