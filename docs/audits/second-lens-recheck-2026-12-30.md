@@ -1,5 +1,7 @@
 # Second-lens re-check of eight older book mines — 2026-12-30
 
+> **STATUS UPDATE — 2026-12-30 (same day): the P1 rows are worked.** SL2-1…7, 10, 12–16, 18–20 are **DONE**, and SL2-9 and SL2-17 are done in part. The fixes went through three gate rounds with read-only agents (round 1: citations, argument, orthodoxy, neutrality, pastor; rounds 2–3: confirmation), synced to the Spanish and Macedonian mirrors, and closed with 0 HERESY, orthodoxy CLEAN, and argument + neutrality STAMPABLE. **Still OPEN:** SL2-8 (*Kyrios* — owner check), SL2-11 (priestly forgiveness — researched, wording needs its own gate round), SL2-9(f), SL2-17(c)–(f) (need the book page), all P2–P4 rows (SL2-21…35), and two rows the gates generated: **SL2-36** (Bauckham revised the "one exception which proves the rule" view in 2023 — `worship-of-jesus.html` still cites it as current) and **SL2-37** (pre-existing leftovers, scope frozen). The tables below are the findings as logged, not a live to-do list; `docs/content-backlog.md` is the live status.
+
 **What this is.** The per-mine standard added on 2026-11-09 (CLAUDE.md → "THE PER-MINE STANDARD") requires two
 independent read-only passes on every mine: an **error-hunter** ("where are we WRONG or WEAKER?") and an
 **argument-upgrade** pass ("where does the source make our existing argument BETTER?"). Eight book mines predate

@@ -1109,6 +1109,8 @@ Parts One–Five (chs 1–19) all mined to the argument level with on-page footn
 
 ## Second-lens re-check — 2026-12-30 (per-mine standard, run retroactively)
 
+> **Status 2026-12-30:** the P1 rows from this re-check are worked and gated (see `docs/content-backlog.md` SL2-1…20 for which are DONE, and SL2-36/37 for follow-ups). The findings below are kept as the record, not a to-do list.
+
 This mine predates the 2026-11-09 per-mine standard, so on 2026-12-30 (owner request) the two independent read-only passes were run on it: an **error-hunter** (Sonnet) and an **argument-upgrade** pass (Fable), as `Explore` agents on a clean worktree of `origin/main` (`5d3d3bac`); nothing was changed. The book was **not** re-read: the agents worked from this note's chapter map and judged the live site themselves, ignoring this note's own verdicts. Findings that need the book's exact wording are marked so.
 
 **Result (counted from the audit file):** ② ×4 (+3 need the book page) · ③ ×8 · ④ ×2. ⚠ This note records an illustration on `appearances.html` that is not on the live page. Most are **drift**: a certified essay was corrected and a compressed surface kept the old wording.
