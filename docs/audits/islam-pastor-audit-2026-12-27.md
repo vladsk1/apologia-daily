@@ -1231,3 +1231,17 @@ Leftovers: `docs/content-backlog.md` IPEW-2 (3) to (5).
 **Published pages corrected with it:** two short answers, four AI briefs (one called Muhammad God's "His prophet"; one said God's Word is "a person, not a text"), changed strings on three Islam cards, and the recaps of the three essays.
 
 Leftovers: `docs/content-backlog.md` IPEW-2 (6) to (8).
+
+## What was fixed 2026-12-30 (IPEW-2 essay batch 4)
+
+| Essay | Before | Final |
+|---|---|---|
+| `library/islam-guard.html` | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE (hadith detail) |
+| `library/islam-tawhid.html` | NOT YET | WITH A WORD OF GUIDANCE (dense) |
+| `library/islam-wahy.html` | NOT YET | HAND IT OVER |
+
+About 124 first edits, a 31-place fix pass and five last changes; five read-only lenses (citations on Sonnet, the rest on Opus); 0 HERESY. One neutrality BREAK, older than the batch: "Sunni scholarship has never denied the stoning-verse report".
+
+**Published pages corrected with it:** three AI briefs, changed strings on three Islam cards, and the recaps of the three essays.
+
+Leftovers: `docs/content-backlog.md` IPEW-2 (9) to (11).
