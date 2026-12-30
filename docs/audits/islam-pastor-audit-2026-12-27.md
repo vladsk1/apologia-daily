@@ -1245,3 +1245,20 @@ About 124 first edits, a 31-place fix pass and five last changes; five read-only
 **Published pages corrected with it:** three AI briefs, changed strings on three Islam cards, and the recaps of the three essays.
 
 Leftovers: `docs/content-backlog.md` IPEW-2 (9) to (11).
+
+## What was fixed 2026-12-30 (IPEW-2 essay batch 5, the last four)
+
+"Before" is the pastor lens reading the old text; the planner had rated `islam` NOT YET.
+
+| Essay | Before | Final |
+|---|---|---|
+| `library/islam.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-hadith.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-jesus.html` | NOT YET | HAND IT OVER |
+| `library/islam-sira.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+
+About 150 first edits, a 71-place fix pass and 14 last changes; five read-only lenses (citations on Sonnet, the rest on Opus); 0 HERESY. The blocking findings older than the batch were the "mere creature" line on the Jesus-in-the-Quran pocket card and two AI briefs (Whittingham cited for the view he disputes; the 600,000 used as a forgery rate).
+
+**Published text corrected with it:** four short answers, four AI briefs, one pocket card, changed strings on three Islam cards, and the recaps of the four essays. **All 15 Islam cards and all 16 essays have now been through the pass.**
+
+Leftovers: `docs/content-backlog.md` IPEW-2 (12) to (14).

@@ -183,3 +183,5 @@ trap is proving them from the wrong source or hardening the hedge into a fact.)
   testimony; `gospel-authorship.html` says so. Some defenders (Barnett 2005) call the alternatives
   "far-fetched" and make Acts an *equal* primary source with Paul's letters for Paul — never import that
   register. (Barnett mine, 2026-11-21.)
+- **Ibn Ishaq's sira is not "the earliest biography we can name".** Musa ibn ʿUqba (d. c. 758) wrote a *Kitab al-Maghazi* that survives
+  in part. Say "the most influential early biography". (IPEW-2 batch 5, 2026-12-30.)
