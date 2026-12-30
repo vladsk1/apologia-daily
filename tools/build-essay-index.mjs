@@ -25,6 +25,37 @@ const DECODE = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;':
 function decode(s) { return s.replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&[a-z]+;|&#\d+;/gi, (m) => DECODE[m] || m); }
 function stripTags(s) { return decode(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim(); }
 
+// Clarifier notes (library/orthonote.js): on the page these are pop-up boxes headed
+// "Is saying" / "Not saying". Plain tag-stripping glued all of that into the middle of
+// the surrounding sentence, so the live AI could read a NOT-saying line as a claim.
+// Lift each note out of the sentence and append it, labelled, after the paragraph.
+// A box whose own words already negate gets "Caution:", so no double negative arises.
+const OWN_NEGATION = /^(Not\b|Nothing\b|No\b|Neither\b|(It|This) (does|is) not\b|We (do|are) not\b)/i;
+function paraText(html) {
+  const notes = [];
+  let out = '', pos = 0;
+  const open = /<span class="on-box"[^>]*>/g;
+  let m;
+  while ((m = open.exec(html))) {
+    const re = /<span\b|<\/span>/g; re.lastIndex = open.lastIndex;
+    let depth = 1, t;
+    while (depth && (t = re.exec(html))) depth += t[0] === '</span>' ? -1 : 1;
+    if (depth) throw new Error('unclosed clarifier box: ' + html.slice(m.index, m.index + 120));
+    const box = html.slice(open.lastIndex, t.index);
+    const before = html.slice(pos, m.index);
+    const part = (r) => stripTags((box.match(r) || [])[1] || '');
+    const phrase = stripTags((before.match(/<span class="on-phrase">([\s\S]*?)<\/span\s*>\s*(?:<!--onote-->)?\s*<button class="on-mark"[^>]*>[\s\S]*?<\/button>\s*$/) || [])[1] || '');
+    const head = part(/<span class="on-h">([\s\S]*?)<\/span>/);
+    const yes = part(/<span class="on-row on-yes"><b>[\s\S]*?<\/b>([\s\S]*?)(?=<span class="on-row|$)/);
+    const no = part(/<span class="on-row on-no"><b>[\s\S]*?<\/b>([\s\S]*?)(?=<span class="on-row|$)/);
+    if (!phrase || !head || !yes || !no) throw new Error('clarifier box not in the expected shape: ' + html.slice(m.index, m.index + 160));
+    notes.push(`[Clarifying note on the words “${phrase}” (${head}). We ARE saying: ${yes} ${OWN_NEGATION.test(no) ? 'Caution' : 'We are NOT saying'}: ${no}]`);
+    out += before.replace(/<button class="on-mark"[^>]*>[\s\S]*?<\/button>\s*$/, '');
+    pos = re.lastIndex; open.lastIndex = pos;
+  }
+  return [stripTags(out + html.slice(pos)), ...notes].join(' ');
+}
+
 // Extract the exact content of the first <div class="art-body"> ... balanced </div>.
 function artBody(html) {
   const m = html.match(/<div class="art-body">/);
@@ -59,7 +90,7 @@ function build() {
       if (t[1] !== undefined) { if (div === 0) section = stripTags(t[1]); continue; }
       if (div !== 0) continue;                                   // <p> nested in a div — not a top-level paragraph
       const anchor = 'p' + pIndex; pIndex++;
-      const text = stripTags(t[2]);
+      const text = paraText(t[2]);
       if (text.length < 40) continue;                            // skip labels / captions
       rows.push({ slug, title, section, anchor, text });
     }

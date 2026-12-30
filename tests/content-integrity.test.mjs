@@ -766,3 +766,11 @@ test('required-fences guard: catches a dropped fence, passes a present one, and 
   });
   assert.deepEqual(liveGaps, [], `required-fences registry has gaps: ${JSON.stringify(liveGaps)}`);
 });
+
+test("clarifier notes reach the live AI lifted out of the sentence and labelled", () => {
+  const paras = JSON.parse(readFileSync(new URL("../essay-index.json", import.meta.url), "utf8"));
+  const glued = paras.filter((p) => /Is saying|Not saying|＊/.test(p.text));
+  assert.deepEqual(glued.map((p) => p.slug + "#" + p.anchor), [], "clarifier box glued into essay prose");
+  const notes = paras.reduce((n, p) => n + p.text.split("[Clarifying note on the words").length - 1, 0);
+  assert.ok(notes > 0, "no labelled clarifier notes found");
+});
