@@ -11,3 +11,14 @@
 Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two full rounds and a narrow last check; 0 HERESY. Published with Cambrian's main wording left as it was live, by the owner's choice. The Macedonian and Spanish copies of cards 01 to 08 were synced and compared span by span with the English; native review is owed.
 
 Leftovers: `docs/content-backlog.md` SPEW-1 (1) to (4).
+
+## What was fixed 2026-12-31 (SPEW-1 (1), option B)
+
+The owner chose the middle course on intelligent design: attribute the argument to those who make it, take no side on evolution or the age of the earth, and say plainly that God made these things.
+
+| Card | Before | After |
+|---|---|---|
+| Cambrian | NOT YET | WITH A WORD OF GUIDANCE |
+| Origin of Life, Privileged Planet | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE |
+
+In round 1 of this pass the pastor lens rated Origin of Life and Privileged Planet NOT YET, for hedges that were already there; those were cut. The tab intro gained a dates line and no longer says in our own voice that DNA points to a Creator. Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY. The other six cards were not re-read by the pastor lens; their ratings stand from 2026-12-30. Native review of the Macedonian and Spanish copies, and human pastoral sign-off, are still owed.
