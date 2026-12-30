@@ -1217,3 +1217,17 @@ Leftovers: `docs/content-backlog.md` IPEW-2.
 **Published pages corrected with it:** the card "Was Jesus a Muslim?" (four strings), `ev-m-trinity_islam.html` (changed strings only) and ten section recaps in `library/active-reading-data.json`.
 
 Leftovers: `docs/content-backlog.md` IPEW-2 (3) to (5).
+
+## What was fixed 2026-12-30 (IPEW-2 essay batch 3)
+
+| Essay | Before | Final |
+|---|---|---|
+| `library/islam-dilemma.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-preservation.html` | WITH A WORD OF GUIDANCE | HAND IT OVER |
+| `library/islam-naskh.html` | NOT YET | WITH A WORD OF GUIDANCE (technical) |
+
+87 planner edits and 13 to live twins, a 72-place fix pass and 13 last changes; five read-only lenses (citations on Sonnet, the rest on Opus); 0 HERESY. Two neutrality BREAKs, both older than the batch and both outside the essays: the "Is Islam true?" answer ("the Prophet's own doubts") and the Surah 15:9 AI brief ("close to what Christians have always said about Scripture").
+
+**Published pages corrected with it:** two short answers, four AI briefs (one called Muhammad God's "His prophet"; one said God's Word is "a person, not a text"), changed strings on three Islam cards, and the recaps of the three essays.
+
+Leftovers: `docs/content-backlog.md` IPEW-2 (6) to (8).
