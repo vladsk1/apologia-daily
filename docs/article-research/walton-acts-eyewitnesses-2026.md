@@ -15,7 +15,7 @@ wording. Every scholar it cites is an **unverified lead** until opened.
 after the article, before the verdicts:** `library/gospel-authorship.html`, `library/coincidences.html`. Everything else
 (cards, study pages, answers, briefs, `names`, `archaeology`) was searched by keyword or read around the passage only.
 
-**Status: MINED 2026-12-30. WALT-1 shipped the same day; WALT-2…6, and WALT-7 from its reviewers, await the owner's go-ahead.**
+**Status: MINED 2026-12-30. WALT-1 and WALT-2 shipped the same day; WALT-3…6, and WALT-7 from its reviewers, await the owner's go-ahead.**
 
 ---
 
@@ -119,11 +119,11 @@ error-hunter alone found rows 3, 9 and 18; the argument-upgrade pass alone found
 | ID | Pri | Verdict | Row | Reader impact |
 |---|---|---|---|---|
 | ✅ **WALT-1** (shipped 2026-12-30) | **P1** | ② ③ | Four small corrections: Thomas; Luke and the early church; "the Twelve", not "apostleship"; "investigated". | Live AI brief, daily argument, answer, card, essay |
-| **WALT-2** | P2 | ③ ④ | Say why the "we" passages are read as a claim to have been there, and answer "then why does Acts differ from Paul?" | Essay + study page |
+| ✅ **WALT-2** (shipped 2026-12-30) | P2 | ③ ④ | Say why the "we" passages are read as a claim to have been there, and answer "then why does Acts differ from Paul?" | Essay + study page |
 | **WALT-3** | P3 | ③ | A name is not always a source: soften "exactly where" and give the test for when a name counts. | Essay, study page, brief |
 | **WALT-4** | P3 | ④ | Add Philip at Caesarea, as a possibility. After WALT-2. | Essay |
 | **WALT-5** | P4 | ③ | Three one-clause touches: one group in Luke 1:2; Acts 10:37; the current state of the names debate. | Essay |
 | **WALT-6** | P4 | ④ | Answer "who witnessed the private scenes?" | Answer |
 | **WALT-7** | P3 | gate findings | Four older points the WALT-1 reviewers noticed (details in the backlog). | Card, essay, answer |
 
-**Count, measured from this table:** 7 rows: 1 P1 (shipped), 1 P2, 3 P3, 2 P4.
+**Count, measured from this table:** 7 rows: 1 P1 (shipped), 1 P2 (shipped), 3 P3, 2 P4.
