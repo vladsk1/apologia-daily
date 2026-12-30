@@ -1106,3 +1106,12 @@ Verdict: ⭐⭐ a high-value chapter — Wright's **four "surprising features"**
 
 ### ⭐⭐⭐ READING COMPLETE — THE WHOLE BOOK IS MINED (pp. 3–736 + back matter skimmed), 2026-10-27.
 Parts One–Five (chs 1–19) all mined to the argument level with on-page footnotes captured inline; back matter skimmed. **The mandatory CROSS-CHECK phase is next** (re-read the paired essays; weigh each lead with the 6-verdict scheme; log `docs/content-backlog.md` rows; fill the six-surface cross-check block below; add the RSG row(s) to `docs/book-research/INDEX.md`; answer "Is RSG better than our essays anywhere?" explicitly). **Nothing committed yet; stay read-only to live content until the cross-check decides changes; do not commit this note until its cross-check block is filled.**
+
+## Second-lens re-check — 2026-12-30 (per-mine standard, run retroactively)
+
+This mine predates the 2026-11-09 per-mine standard, so on 2026-12-30 (owner request) the two independent read-only passes were run on it: an **error-hunter** (Sonnet) and an **argument-upgrade** pass (Fable), as `Explore` agents on a clean worktree of `origin/main` (`5d3d3bac`); nothing was changed. The book was **not** re-read: the agents worked from this note's chapter map and judged the live site themselves, ignoring this note's own verdicts. Findings that need the book's exact wording are marked so.
+
+**Result (counted from the audit file):** ② ×4 (+3 need the book page) · ③ ×8 · ④ ×2. ⚠ This note records an illustration on `appearances.html` that is not on the live page. Most are **drift**: a certified essay was corrected and a compressed surface kept the old wording.
+
+- Full findings, hazards and what was not checked: [`docs/audits/second-lens-recheck-2026-12-30.md`](../audits/second-lens-recheck-2026-12-30.md) → *Wright*.
+- Backlog rows: **SL2-15, -16, -17, -31** in `docs/content-backlog.md`, awaiting the owner's go-ahead. Treat the verdicts above this section as the original single-pass record; where they conflict, the re-check governs.

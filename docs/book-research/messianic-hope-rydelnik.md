@@ -309,3 +309,12 @@ thesis — fences carry over.
 - **→ /sources:** none promoted (no verified PD primary added this run; candidates listed above).
 - **→ /briefs:** none (downstream of a future essay change).
 - **→ our-sources.html:** none (no essay cites the book yet; owner rule 2026-09-24 — owned books not cited by an essay are not listed).
+
+## Second-lens re-check — 2026-12-30 (per-mine standard, run retroactively)
+
+This mine predates the 2026-11-09 per-mine standard, so on 2026-12-30 (owner request) the two independent read-only passes were run on it: an **error-hunter** (Sonnet) and an **argument-upgrade** pass (Fable), as `Explore` agents on a clean worktree of `origin/main` (`5d3d3bac`); nothing was changed. The book was **not** re-read: the agents worked from this note's chapter map and judged the live site themselves, ignoring this note's own verdicts. Findings that need the book's exact wording are marked so.
+
+**Result (counted from the audit file):** ② ×3 (+1 to verify, +1 ②/③) · ③ ×7 · ④ ×2. ⚠ This note said the site never uses Genesis 3:15 for the virgin birth; `ev-s3.html` L2711 does (SL2-21). Most are **drift**: a certified essay was corrected and a compressed surface kept the old wording.
+
+- Full findings, hazards and what was not checked: [`docs/audits/second-lens-recheck-2026-12-30.md`](../audits/second-lens-recheck-2026-12-30.md) → *Rydelnik*.
+- Backlog rows: **SL2-5, -6, -20, -21, -25, -27, -30** in `docs/content-backlog.md`, awaiting the owner's go-ahead. Treat the verdicts above this section as the original single-pass record; where they conflict, the re-check governs.

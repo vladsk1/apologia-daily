@@ -229,3 +229,12 @@ currency (Ehrman 2014, Kirk 2016); Stoner.
 Kindle-for-PC, dense view (smallest font, widest page, 5 columns per screen), DPI-aware window capture and
 right-edge-click page turns (method in memory `book-research-notes`). Endnotes read from full-resolution
 column crops. Continuity checked screen to screen; one jump found (the Matthew gap above).
+
+## Second-lens re-check — 2026-12-30 (per-mine standard, run retroactively)
+
+This mine predates the 2026-11-09 per-mine standard, so on 2026-12-30 (owner request) the two independent read-only passes were run on it: an **error-hunter** (Sonnet) and an **argument-upgrade** pass (Fable), as `Explore` agents on a clean worktree of `origin/main` (`5d3d3bac`); nothing was changed. The book was **not** re-read: the agents worked from this note's chapter map and judged the live site themselves, ignoring this note's own verdicts. Findings that need the book's exact wording are marked so.
+
+**Result (counted from the audit file):** ② ×4 (+1 to verify) · ③ ×8 · ④ ×2. Most are **drift**: a certified essay was corrected and a compressed surface kept the old wording.
+
+- Full findings, hazards and what was not checked: [`docs/audits/second-lens-recheck-2026-12-30.md`](../audits/second-lens-recheck-2026-12-30.md) → *Bird*.
+- Backlog rows: **SL2-2, -3, -4, -12, -26, -28** in `docs/content-backlog.md`, awaiting the owner's go-ahead. Treat the verdicts above this section as the original single-pass record; where they conflict, the re-check governs.

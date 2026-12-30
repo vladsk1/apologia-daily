@@ -294,3 +294,12 @@ The five contributors reply that:
 - **Endnotes:** read from the same 1458×1028 captures, with column crops as a fallback.
 - **Continuity:** checked screen to screen; no gaps.
 - **Working notes:** scratchpad files `hgbj-notes*.md`, our words only, not committed.
+
+## Second-lens re-check — 2026-12-30 (per-mine standard, run retroactively)
+
+This mine predates the 2026-11-09 per-mine standard, so on 2026-12-30 (owner request) the two independent read-only passes were run on it: an **error-hunter** (Sonnet) and an **argument-upgrade** pass (Fable), as `Explore` agents on a clean worktree of `origin/main` (`5d3d3bac`); nothing was changed. The book was **not** re-read: the agents worked from this note's chapter map and judged the live site themselves, ignoring this note's own verdicts. Findings that need the book's exact wording are marked so.
+
+**Result (counted from the audit file):** ② ×7 · ③ ×7 · ④ ×1. Most are **drift**: a certified essay was corrected and a compressed surface kept the old wording.
+
+- Full findings, hazards and what was not checked: [`docs/audits/second-lens-recheck-2026-12-30.md`](../audits/second-lens-recheck-2026-12-30.md) → *Bird et al.*.
+- Backlog rows: **SL2-1, -9, -18, -27, -33** in `docs/content-backlog.md`, awaiting the owner's go-ahead. Treat the verdicts above this section as the original single-pass record; where they conflict, the re-check governs.
