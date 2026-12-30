@@ -99,7 +99,7 @@ var ARGS = [
   { t: "The Argument from the Laws of Nature", b: "Rational, discoverable laws are evidence (not proof) of a rational Author of order." },
   { t: "The Shema and Trinitarian Monotheism", b: "Deuteronomy 6:4 doesn't disprove the Trinity — it defines what the Trinity affirms." },
   { t: "The Trinity in the New Testament", b: "Father, Son, and Spirit appear together repeatedly — in baptism, blessing, and mission." },
-  { t: "The Old Testament Foundations", b: "The 'Let Us' passages, the Angel of the Lord, and Wisdom in Proverbs 8." },
+  { t: "The Old Testament Foundations", b: "The Angel of the Lord, the Spirit of God, and Wisdom in Proverbs 8." },
   { t: "The Trinity in the Early Church", b: "The doctrine was not invented at Nicaea — it was confessed from the very beginning." },
   { t: "The Philosophical Defence of the Trinity", b: "Is the Trinity a contradiction? Why 'one nature, three persons' is coherent." },
   { t: "Responding to Muslims on the Trinity", b: "Tawhid, shirk, and why the Trinity is not polytheism." },
