@@ -16,7 +16,7 @@ batch as the article's later pages). `library/coincidences.html`: body in full, 
 body in full, not its last notes. Everything else (cards, study pages, answers, briefs, `daily-args`) was searched by keyword or
 read around the passage only.
 
-**Status: MINED 2026-12-31. BLOM-1 to -12 were fixed the same day; BLOM-13 and -14 wait for the owner.** The "Ours" column shows the wording before those fixes.
+**Status: MINED 2026-12-31. BLOM-1 to -14 were fixed the same day.** The "Ours" column shows the wording before those fixes.
 
 ---
 
@@ -147,7 +147,7 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 | **BLOM-10** | P3 | gate findings | DONE 2026-12-31. Smaller older points the BLOM-8 reviewers noticed. | Cards, study pages |
 | **BLOM-11** | P3 | gate findings | DONE 2026-12-31. Older wording found while fixing BLOM-3. | Card, answer, essay |
 | **BLOM-12** | P3 | gate findings | DONE 2026-12-31. Older wording the BLOM-4 pastor reviewer noticed. | Essay |
-| **BLOM-13** | P3 | gate findings | Older wording the BLOM-5 reviewers noticed. | Study page |
-| **BLOM-14** | P3 | gate findings | Older wording the BLOM-6 to -12 reviewers noticed. | Cards, study pages |
+| **BLOM-13** | P3 | gate findings | DONE 2026-12-31. Older wording the BLOM-5 reviewers noticed. | Study page |
+| **BLOM-14** | P3 | gate findings | DONE 2026-12-31. Older wording the BLOM-6 to -12 reviewers noticed. | Cards, study pages |
 
 **Count, measured from this table:** 13 rows: 2 P1 (shipped), 4 P2 (BLOM-3, -4 and -8 done, -6 open), 6 P3 (BLOM-5 done), 1 P4. BLOM-8 to -13 came from the reviewers.
