@@ -187,3 +187,11 @@ trap is proving them from the wrong source or hardening the hedge into a fact.)
   register. (Barnett mine, 2026-11-21.)
 - **Ibn Ishaq's sira is not "the earliest biography we can name".** Musa ibn ʿUqba (d. c. 758) wrote a *Kitab al-Maghazi* that survives
   in part. Say "the most influential early biography". (IPEW-2 batch 5, 2026-12-30.)
+- **Never deny that the Son *receives* authority.** When answering "the disciples forgive too" (John 20:23) or
+  any derived-authority objection, say the disciples' authority is *derived from his*, never "the authority comes
+  from him, not to him" — the Son is given authority (Matthew 28:18; John 5:27; John 20:21; Daniel 7:14), and our own
+  adoption answer quotes Matthew 28:18. (SL2-29(a) batch 7 gate, 2026-12-31.)
+- **Mark 9:7 does not refute an adoptionist reading of the baptism.** An adoptionist agrees the transfiguration voice
+  *announces* a sonship conferred at 1:11. Use it only as a parallel: the same words declare there, which fits reading
+  1:11 as a declaration too. Never "not making him Son a second time" (strawman) or "Mark does not treat the baptism as
+  the moment" (overclaim). (SL2-33(a) batch 7 gate, 2026-12-31.)
