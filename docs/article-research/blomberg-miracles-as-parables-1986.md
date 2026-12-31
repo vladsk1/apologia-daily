@@ -16,7 +16,7 @@ batch as the article's later pages). `library/coincidences.html`: body in full, 
 body in full, not its last notes. Everything else (cards, study pages, answers, briefs, `daily-args`) was searched by keyword or
 read around the passage only.
 
-**Status: MINED 2026-12-31. BLOM-1 to -4 and -8 were fixed the same day; BLOM-5 to -7 and -9 to -12 wait for the owner.** The "Ours" column shows the wording before those fixes.
+**Status: MINED 2026-12-31. BLOM-1 to -5 and -8 were fixed the same day; BLOM-6, -7 and -9 to -13 wait for the owner.** The "Ours" column shows the wording before those fixes.
 
 ---
 
@@ -139,7 +139,7 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 | ✅ **BLOM-2** (shipped 2026-12-31) | **P1** | ② | Bring one card and three study pages into line with our essay on "it is I" and "pass by". | Card, study pages |
 | **BLOM-3** | P2 | ④ | DONE 2026-12-31. Mark 6:45 answered beside our lead coincidence. | Essay, study page, live AI brief |
 | **BLOM-4** | P2 | ③ | DONE 2026-12-31. "It echoes Scripture, so it was invented" is answered. | Essay |
-| **BLOM-5** | P3 | ③ | Fig tree: give the reasons. | Study page |
+| **BLOM-5** | P3 | ③ | DONE 2026-12-31. Fig tree: the reasons are given. | Study page |
 | **BLOM-6** | P2 | ④ | New short essay: "Did the nature miracles happen?" Owner's call. | New public essay |
 | **BLOM-7** | P4 | ③ ④ | What the miracles were signs of, and why Jesus refused signs on demand. | Essay |
 | ✅ **BLOM-8** (fixed 2026-12-31) | P2 | gate findings | Older points the reviewers noticed, two of them rated NOT YET by the pastor lens. | Cards, study pages, daily arguments |
@@ -147,5 +147,6 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 | **BLOM-10** | P3 | gate findings | Smaller older points the BLOM-8 reviewers noticed. | Cards, study pages |
 | **BLOM-11** | P3 | gate findings | Older wording found while fixing BLOM-3. | Card, answer, essay |
 | **BLOM-12** | P3 | gate findings | Older wording the BLOM-4 pastor reviewer noticed. | Essay |
+| **BLOM-13** | P3 | gate findings | Older wording the BLOM-5 reviewers noticed. | Study page |
 
-**Count, measured from this table:** 12 rows: 2 P1 (shipped), 4 P2 (BLOM-3, -4 and -8 done, -6 open), 5 P3, 1 P4. BLOM-8 to -12 came from the reviewers.
+**Count, measured from this table:** 13 rows: 2 P1 (shipped), 4 P2 (BLOM-3, -4 and -8 done, -6 open), 6 P3 (BLOM-5 done), 1 P4. BLOM-8 to -13 came from the reviewers.
