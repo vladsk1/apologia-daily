@@ -44,3 +44,13 @@ The study pages stated the design conclusion in our own voice in the premises, f
 | Laws of Nature | WITH A WORD OF GUIDANCE → HAND IT OVER | WITH A WORD OF GUIDANCE → HAND IT OVER |
 
 Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY / 0 DRIFT. Most round 1 findings were made by this batch's own cuts: a study answer that kept its verdict and lost its reason, and two replies in the Cosmic brief left pointing at the wrong objections. The Macedonian essay copies were synced and compared span by span; the reader's wording fixes were then applied and not re-read. Native review and human pastoral sign-off are still owed. Leftovers: `docs/content-backlog.md` SPEW-1 (7).
+
+## What was fixed 2027-01-01 (SPEW-1 (2), batch 3: the last three essays and two study pages)
+
+| Topic | Essay (round 1 → final) | Study page (round 1 → final) |
+|---|---|---|
+| Mathematics | HAND IT OVER → HAND IT OVER | WITH A WORD OF GUIDANCE → HAND IT OVER |
+| Limits of Science | HAND IT OVER → HAND IT OVER | WITH A WORD OF GUIDANCE → HAND IT OVER |
+| Miracles | HAND IT OVER → HAND IT OVER | none exists |
+
+Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY / 0 DRIFT. Round 1 blocked one consensus overclaim ("acknowledged across the board", with a critic who disputes it quoted on the same page); round 2 blocked two sentences this batch had ported without checking their new paragraph. The Macedonian Mathematics copy was synced and compared span by span; three optional wording fixes were then applied and not re-read. Native review and human pastoral sign-off are still owed. Leftovers: `docs/content-backlog.md` SPEW-1 (9). **This completes the Science set: 9 cards, 9 essays, 8 study pages.**

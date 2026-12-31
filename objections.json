@@ -1,14 +1,14 @@
 {
   "generated": "tools/build-objections.mjs",
   "note": "Harvested VERBATIM (reply side) from certified ev-m-*.html mastery pages. Do not hand-edit; re-run the build.",
-  "count": 324,
+  "count": 325,
   "categories": {
     "Biblical Reliability": 37,
     "General": 67,
     "God's Existence": 47,
     "Jesus": 66,
     "Old Testament & Jesus": 2,
-    "Science & Faith": 26,
+    "Science & Faith": 27,
     "The Resurrection": 27,
     "The Trinity": 52
   },
@@ -2084,13 +2084,22 @@
       "source": "ev-m-laws.html"
     },
     {
-      "id": "limits-what-is-the-mcmullin-fence-and-why-is-it-mandato",
+      "id": "limits-the-self-refutation-only-defeats-a-straw-man-no-",
       "arg": "limits",
       "argName": "Does Science Disprove God? The Scope and Limits of Science",
       "category": "Science & Faith",
-      "front": "What is the McMullin fence, and why is it mandatory?",
-      "back": "It is the honest other half: methodological naturalism is NOT covert atheism. McMullin (a Catholic priest) argued it “does not restrict our study of nature; it just lays down which sort of study qualifies as scientific.” So the verdict is bounded — the method CAN carry a metaphysics (Lewontin), but NEED NOT, and for many scientists it does not.",
+      "front": "“The self-refutation only defeats a straw man: no careful person holds exceptionless scientism”",
+      "back": "A scientism modest enough to survive the self-refutation is also too modest to carry the atheist conclusion: “science is our most reliable method” simply does not entail “nature is all there is,” any more than “the microscope is the best instrument for studying cells” entails “only what a microscope can see is real.” The strong version refutes itself; the version that survives no longer disproves God.",
       "source": "ev-m-limits.html"
+    },
+    {
+      "id": "mathematics-a-critic-says-we-simply-keep-the-mathematics-tha",
+      "arg": "mathematics",
+      "argName": "The Argument from Mathematics",
+      "category": "Science & Faith",
+      "front": "A critic says we simply keep the mathematics that works and forget the rest — does that selection reply dissolve the puzzle?",
+      "back": "No — you cannot select-after-the-fact a prediction. Part of the reply is true: there is a vast body of mathematics with no known application, and we do retain the tools that work. But selection explains only why our toolkit fits the problems we chose; it does not explain why pure structure keeps anticipating reality we did not yet know was there. A prediction stated in advance, which could have failed in public and sometimes does, cannot be quietly retrofitted.",
+      "source": "ev-m-mathematics.html"
     },
     {
       "id": "mathematics-on-the-theistic-proposal-why-is-the-fit-of-thoug",
@@ -2125,7 +2134,7 @@
       "argName": "The Argument from Mathematics",
       "category": "Science & Faith",
       "front": "Why is Wigner’s “gift” language not itself an argument for God?",
-      "back": "Wigner used “gift” as a figure of speech, not as an argument, and no Giver follows from the word alone. The Christian adds only that, if reality is grounded in a rational Mind, the figure happens to be literally true — which is a reading of the evidence, not a deduction from the vocabulary.",
+      "back": "Wigner used “gift” as a figure of speech, not as an argument, and no Giver follows from the word alone. The Christian adds only that, if reality is grounded in a rational Mind, the figure happens to be literally true.",
       "source": "ev-m-mathematics.html"
     },
     {
