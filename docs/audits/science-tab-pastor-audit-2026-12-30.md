@@ -22,3 +22,15 @@ The owner chose the middle course on intelligent design: attribute the argument 
 | Origin of Life, Privileged Planet | WITH A WORD OF GUIDANCE | WITH A WORD OF GUIDANCE |
 
 In round 1 of this pass the pastor lens rated Origin of Life and Privileged Planet NOT YET, for hedges that were already there; those were cut. The tab intro gained a dates line and no longer says in our own voice that DNA points to a Creator. Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY. The other six cards were not re-read by the pastor lens; their ratings stand from 2026-12-30. Native review of the Macedonian and Spanish copies, and human pastoral sign-off, are still owed.
+
+## What was fixed 2026-12-31 (SPEW-1 (2), batch 1: three essays and study pages)
+
+Option B carried from the cards to the essays, study pages and smaller places.
+
+| Topic | Essay | Study page (round 1 → final) |
+|---|---|---|
+| Cambrian | HAND IT OVER | NOT YET → WITH A WORD OF GUIDANCE |
+| Origin of Life | HAND IT OVER | NOT YET → WITH A WORD OF GUIDANCE |
+| Privileged Planet | HAND IT OVER | NOT YET → WITH A WORD OF GUIDANCE |
+
+The study pages stated the design conclusion in our own voice in the premises, flashcards and scoring text; the essays mostly did not. The Cambrian pages also understated Meyer's reply on gene networks. Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY. The Macedonian essay copies were synced and compared span by span; native review and human pastoral sign-off are still owed. Leftovers: `docs/content-backlog.md` SPEW-1 (6).
