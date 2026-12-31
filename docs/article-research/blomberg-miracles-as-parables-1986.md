@@ -16,7 +16,7 @@ batch as the article's later pages). `library/coincidences.html`: body in full, 
 body in full, not its last notes. Everything else (cards, study pages, answers, briefs, `daily-args`) was searched by keyword or
 read around the passage only.
 
-**Status: MINED 2026-12-31. No row started; all wait for the owner.**
+**Status: MINED 2026-12-31. BLOM-1 and BLOM-2 shipped the same day; BLOM-3 to BLOM-9 wait for the owner.** The "Ours" column shows the wording before those fixes.
 
 ---
 
@@ -119,7 +119,7 @@ error-hunter alone found rows 9 and 10; it also reported rows 7, 8 and 11. The a
 urged a new essay with graded verdicts over a section.
 
 **Open question from the same card (not from this article):** `ev-s3` L2158 says these details are what C. S. **Lewis**
-"observed". We could not confirm that Lewis names the grass, the 153 fish, the sixth hour or the jars. BLOM-1 should present the
+"observed". We could not confirm that Lewis names the grass, the 153 fish, the sixth hour or the jars. (Answered in the BLOM-1 gate: a reproduction of the essay shows his examples are all from John, and none of these is among them.) BLOM-1 should present the
 list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism") is opened and says so.
 
 ## Six-surface cross-check — 2026-12-31
@@ -131,16 +131,18 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 - [x] /sources — keyword search only; no relevant passage seen
 - Mandatory-fix findings: four ② (leads 7–10), in BLOM-1 and BLOM-2, both P1
 
-## Rows this mine logged — awaiting go-ahead
+## Rows this mine logged
 
 | ID | Pri | Verdict | Row | Reader impact |
 |---|---|---|---|---|
-| **BLOM-1** | **P1** | ② | Stop calling the green grass and the stone jars purposeless, and stop crediting the list to Lewis. | Two public cards (three languages), daily argument |
-| **BLOM-2** | **P1** | ② | Bring one card and three study pages into line with our essay on "it is I" and "pass by". | Card, study pages |
+| ✅ **BLOM-1** (shipped 2026-12-31) | **P1** | ② | Stop calling the green grass and the stone jars purposeless, and stop crediting the list to Lewis. | Two public cards (three languages), daily argument |
+| ✅ **BLOM-2** (shipped 2026-12-31) | **P1** | ② | Bring one card and three study pages into line with our essay on "it is I" and "pass by". | Card, study pages |
 | **BLOM-3** | P2 | ④ | Deal honestly with Mark 6:45 beside our lead coincidence. | Essay, study page, live AI brief |
 | **BLOM-4** | P2 | ③ | Answer "it echoes Scripture, so it was invented". | Essay |
 | **BLOM-5** | P3 | ③ | Fig tree: give the reasons. | Study page |
 | **BLOM-6** | P2 | ④ | New short essay: "Did the nature miracles happen?" Owner's call. | New public essay |
 | **BLOM-7** | P4 | ③ ④ | What the miracles were signs of, and why Jesus refused signs on demand. | Essay |
+| **BLOM-8** | P2 | gate findings | Older points the reviewers noticed, two of them rated NOT YET by the pastor lens. | Cards, study pages, daily arguments |
+| **BLOM-9** | P3 | gate findings | Two wordings in the essay's sea paragraph. | Essay |
 
-**Count, measured from this table:** 7 rows: 2 P1, 3 P2, 1 P3, 1 P4. None started.
+**Count, measured from this table:** 9 rows: 2 P1 (shipped), 4 P2, 2 P3, 1 P4. BLOM-8 and -9 came from the reviewers.
