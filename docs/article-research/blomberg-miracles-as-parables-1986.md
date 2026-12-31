@@ -100,7 +100,7 @@ From open reviews and pages unless marked; none of the books was opened.
 - **Criteria** of authenticity: attacked since 2012 (Keith and Le Donne; already in `multiatt`). This hits his main tool.
 - **Keener**: BBR 25.1 (2015) is about raisings, not nature miracles. His 2017 chapter, *Miracles Today* and a 2024 SAGE article
   (named by the main session, not verified here) are paid.
-- **Bethsaida**: Licona (risenjesus.com, 2016) surveys nine explanations, finds none near a consensus and leaves it open.
+- **Bethsaida**: Licona (risenjesus.com, 2016) compares about nine explanations (he does not number them), argues Mark means "to Bethsaida", finds no consensus and leaves open why the accounts differ.
   ⚠ One option he lists is that Mark was confused. Do not cite him without saying that he leaves the question open.
 
 ## Every-mine checks
@@ -127,7 +127,7 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 - [x] /answers/ — do-miracles-really-happen (nothing wrong; silent on nature miracles); what-are-undesigned-coincidences (BLOM-3)
 - [x] ev-s cards — ev-s3, ev-s4 (BLOM-1, -2); MK and ES copies need the same edits
 - [x] ev-m pages — nt_trinity, titles, jesus_as_god_nt (BLOM-2); coincidences (BLOM-3); jesuschar (BLOM-5)
-- [x] /briefs — undesigned-coincidences leads with Philip and Bethsaida (BLOM-3, reaches the live AI)
+- [x] /briefs — undesigned-coincidences leads with Philip and Bethsaida (BLOM-3 DONE 2026-12-31, brief updated)
 - [x] /sources — keyword search only; no relevant passage seen
 - Mandatory-fix findings: four ② (leads 7–10), in BLOM-1 and BLOM-2, both P1
 
@@ -137,7 +137,7 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 |---|---|---|---|---|
 | ✅ **BLOM-1** (shipped 2026-12-31) | **P1** | ② | Stop calling the green grass and the stone jars purposeless, and stop crediting the list to Lewis. | Two public cards (three languages), daily argument |
 | ✅ **BLOM-2** (shipped 2026-12-31) | **P1** | ② | Bring one card and three study pages into line with our essay on "it is I" and "pass by". | Card, study pages |
-| **BLOM-3** | P2 | ④ | Deal honestly with Mark 6:45 beside our lead coincidence. | Essay, study page, live AI brief |
+| **BLOM-3** | P2 | ④ | DONE 2026-12-31. Mark 6:45 answered beside our lead coincidence. | Essay, study page, live AI brief |
 | **BLOM-4** | P2 | ③ | Answer "it echoes Scripture, so it was invented". | Essay |
 | **BLOM-5** | P3 | ③ | Fig tree: give the reasons. | Study page |
 | **BLOM-6** | P2 | ④ | New short essay: "Did the nature miracles happen?" Owner's call. | New public essay |
