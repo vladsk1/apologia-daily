@@ -34,3 +34,13 @@ Option B carried from the cards to the essays, study pages and smaller places.
 | Privileged Planet | HAND IT OVER | NOT YET → WITH A WORD OF GUIDANCE |
 
 The study pages stated the design conclusion in our own voice in the premises, flashcards and scoring text; the essays mostly did not. The Cambrian pages also understated Meyer's reply on gene networks. Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY. The Macedonian essay copies were synced and compared span by span; native review and human pastoral sign-off are still owed. Leftovers: `docs/content-backlog.md` SPEW-1 (6).
+
+## What was fixed 2027-01-01 (SPEW-1 (2), batch 2: three essays and study pages)
+
+| Topic | Essay (round 1 → final) | Study page (round 1 → final) |
+|---|---|---|
+| Big Bang | HAND IT OVER → HAND IT OVER | WITH A WORD OF GUIDANCE → HAND IT OVER |
+| Cosmic Order | HAND IT OVER → HAND IT OVER | WITH A WORD OF GUIDANCE → HAND IT OVER |
+| Laws of Nature | WITH A WORD OF GUIDANCE → HAND IT OVER | WITH A WORD OF GUIDANCE → HAND IT OVER |
+
+Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY / 0 DRIFT. Most round 1 findings were made by this batch's own cuts: a study answer that kept its verdict and lost its reason, and two replies in the Cosmic brief left pointing at the wrong objections. The Macedonian essay copies were synced and compared span by span; the reader's wording fixes were then applied and not re-read. Native review and human pastoral sign-off are still owed. Leftovers: `docs/content-backlog.md` SPEW-1 (7).

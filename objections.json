@@ -1999,16 +1999,7 @@
       "argName": "The Argument from the Big Bang",
       "category": "Science & Faith",
       "front": "Why is the BGV theorem “evidence, not proof”?",
-      "back": "It is a result about classical spacetime, and the regime it reaches back into is exactly where quantum gravity would take over; and its own co-author Alan Guth suspects the universe did not begin — very likely eternal, though nobody knows. So it is powerful corroboration that the cosmologies we can write down run into a past boundary, not a demonstration that being itself began.",
-      "source": "ev-m-bigbang.html"
-    },
-    {
-      "id": "bigbang-why-is-the-defence-of-premise-1-honest-about-its",
-      "arg": "bigbang",
-      "argName": "The Argument from the Big Bang",
-      "category": "Science & Faith",
-      "front": "Why is the defence of Premise 1 honest about its own limits?",
-      "back": "Its warrant is the intuition that out of nothing, nothing comes, plus the robust causal track record — but that record is entirely of causes rearranging pre-existing material within time. Extending the principle to the absolute beginning, where there is no prior material and no prior moment, is a step a thoughtful critic can resist; there it is the metaphysical intuition, not induction, that carries the weight.",
+      "back": "It is a result about classical spacetime, and the regime it reaches back into is exactly where quantum gravity would take over. So it is powerful corroboration that the cosmologies we can write down run into a past boundary, not a demonstration that being itself began.",
       "source": "ev-m-bigbang.html"
     },
     {
@@ -2044,7 +2035,7 @@
       "argName": "The Argument from Cosmic Purposiveness",
       "category": "Science & Faith",
       "front": "What is the ‘past hypothesis,’ and why does it matter for purpose?",
-      "back": "The posited low-entropy initial state required to ground the arrow of time. It inverts the intuition that a godless universe would be chaotic: the overwhelming majority of possible beginnings are high-entropy, lifeless equilibria, while ours sits in a vanishingly tiny, exquisitely special corner — the reason the cosmos has any history at all.",
+      "back": "The posited low-entropy initial state required to ground the arrow of time. It sharpens the intuition that a godless universe would be chaotic: the overwhelming majority of possible beginnings are high-entropy, lifeless equilibria, while ours sits in a vanishingly tiny, exquisitely special corner — the reason the cosmos has any history at all.",
       "source": "ev-m-cosmic.html"
     },
     {
@@ -2062,8 +2053,17 @@
       "argName": "The Argument from Cosmic Purposiveness",
       "category": "Science & Faith",
       "front": "Why isn’t this a God-of-the-gaps argument?",
-      "back": "A gaps argument says ‘science can’t yet explain X, therefore God.’ This asks a question one level up: even if a deeper physics one day DERIVES the special beginning, there remains why reality is the kind of thing whose deepest laws yield an ordered, intelligible, life-and-mind-friendly cosmos. It competes with naturalism on the same evidence — though whether it succeeds is contestable.",
+      "back": "A gaps argument says ‘science can’t yet explain X, therefore God.’ This asks a question one level up: even if a deeper physics one day DERIVES the special beginning, there remains why reality is the kind of thing whose deepest laws yield an ordered, intelligible, life-and-mind-friendly cosmos. It competes with naturalism on the same evidence.",
       "source": "ev-m-cosmic.html"
+    },
+    {
+      "id": "laws-isn-t-god-just-as-much-an-unexplained-brute-fact",
+      "arg": "laws",
+      "argName": "The Argument from the Laws of Nature",
+      "category": "Science & Faith",
+      "front": "Isn’t God just as much an unexplained brute fact as the laws of physics themselves?",
+      "back": "Not all termini are equal. A Mind that intends order supplies a reason why the order obtains, whereas brute laws supply none — a terminus that explains versus one that merely halts.",
+      "source": "ev-m-laws.html"
     },
     {
       "id": "laws-state-premise-1-and-why-is-it-the-least-controve",
@@ -2075,12 +2075,12 @@
       "source": "ev-m-laws.html"
     },
     {
-      "id": "laws-why-does-the-contingency-of-the-laws-matter-and-",
+      "id": "laws-why-does-the-contingency-of-the-laws-matter",
       "arg": "laws",
       "argName": "The Argument from the Laws of Nature",
       "category": "Science & Faith",
-      "front": "Why does the contingency of the laws matter — and why is it a contested hinge?",
-      "back": "If the laws had to be as they are, no explanation beyond logic would be owed; that they could have been otherwise invites the question why they are so rather than otherwise. It is contested because whether contingent facts always demand explanation is just what some critics deny.",
+      "front": "Why does the contingency of the laws matter?",
+      "back": "If the laws had to be as they are, no explanation beyond logic would be owed; that they could have been otherwise invites the question why they are so rather than otherwise.",
       "source": "ev-m-laws.html"
     },
     {
