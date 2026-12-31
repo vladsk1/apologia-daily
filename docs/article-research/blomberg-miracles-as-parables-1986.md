@@ -16,7 +16,7 @@ batch as the article's later pages). `library/coincidences.html`: body in full, 
 body in full, not its last notes. Everything else (cards, study pages, answers, briefs, `daily-args`) was searched by keyword or
 read around the passage only.
 
-**Status: MINED 2026-12-31. BLOM-1 and BLOM-2 shipped the same day; BLOM-3 to BLOM-9 wait for the owner.** The "Ours" column shows the wording before those fixes.
+**Status: MINED 2026-12-31. BLOM-1, BLOM-2 and BLOM-8 were fixed the same day; BLOM-3 to -7, -9 and -10 wait for the owner.** The "Ours" column shows the wording before those fixes.
 
 ---
 
@@ -142,7 +142,8 @@ list as ours, not his, unless the essay ("Modern Theology and Biblical Criticism
 | **BLOM-5** | P3 | ③ | Fig tree: give the reasons. | Study page |
 | **BLOM-6** | P2 | ④ | New short essay: "Did the nature miracles happen?" Owner's call. | New public essay |
 | **BLOM-7** | P4 | ③ ④ | What the miracles were signs of, and why Jesus refused signs on demand. | Essay |
-| **BLOM-8** | P2 | gate findings | Older points the reviewers noticed, two of them rated NOT YET by the pastor lens. | Cards, study pages, daily arguments |
+| ✅ **BLOM-8** (fixed 2026-12-31) | P2 | gate findings | Older points the reviewers noticed, two of them rated NOT YET by the pastor lens. | Cards, study pages, daily arguments |
 | **BLOM-9** | P3 | gate findings | Two wordings in the essay's sea paragraph. | Essay |
+| **BLOM-10** | P3 | gate findings | Smaller older points the BLOM-8 reviewers noticed. | Cards, study pages |
 
-**Count, measured from this table:** 9 rows: 2 P1 (shipped), 4 P2, 2 P3, 1 P4. BLOM-8 and -9 came from the reviewers.
+**Count, measured from this table:** 10 rows: 2 P1 (shipped), 4 P2 (BLOM-8 fixed), 3 P3, 1 P4. BLOM-8, -9 and -10 came from the reviewers.
