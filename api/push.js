@@ -67,7 +67,7 @@ var ARGS = [
   { t: "The Historical Existence of Jesus", b: "Five independent streams of ancient evidence — including hostile witnesses." },
   { t: "Jesus as God in the New Testament", b: "From Paul's earliest letters to Revelation, every corner of the New Testament places Jesus…" },
   { t: "The HANDS Framework", b: "Honors, Attributes, Names, Deeds, Seat — five lines of divine identity converging on Jesus." },
-  { t: "Did Jesus Claim to Be God?", b: "Jesus made divine claims his Jewish audience understood clearly — and they tried to stone him for it." },
+  { t: "Did Jesus Claim to Be God?", b: "On the Gospels' account, Jesus made divine claims his Jewish audience understood clearly — and in John, they tried to stone him for it." },
   { t: "Messianic Prophecy — Foretold and Fulfilled", b: "Specific prophecies written centuries before Jesus converge on one person." },
   { t: "John 1:1 and the Pre-existence of Christ", b: "The Word was God — what the Greek actually says." },
   { t: "The Philippians 2 Hymn", b: "An early Christian hymn treating Jesus as fully divine — within years of the crucifixion." },
