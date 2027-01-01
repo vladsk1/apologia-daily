@@ -1397,6 +1397,30 @@
           "the out-of-context objection lands against the apologist who treats the citation as a prediction; it does not land against Matthew"
         ]
       }
+    },
+    {
+      "id": "marana-tha-jerusalem-church-of-the-30s",
+      "retired": "2027-01-01",
+      "what": "Placing Marana tha (1 Cor 16:22) in 'the Jerusalem church of the 30s' (or 'the first Judean church of the 30s') as a dated, located fact.",
+      "why": "library/jesus_as_god_nt.html retired that phrase for the certified 'the earliest Aramaic-speaking churches': the prayer is Aramaic and pre-Pauline, but the city and decade are not established by it (SL2-43c). It survived on an answer page, a live-AI brief and two port records. The one reel spec allowed below is an older rendered reel the owner has ruled must not be rewritten.",
+      "instead": "Marana tha is Aramaic, pre-Pauline prayer addressed to Jesus by the earliest Aramaic-speaking churches.",
+      "patterns": [
+        "\\bJerusalem church of the 30s\\b",
+        "\\bJudean church of the 30s\\b"
+      ],
+      "allow": [
+        "tools/reel/specs/jesus-god-nt.json"
+      ],
+      "netting": "phrase",
+      "corpus": {
+        "must_fire": [
+          "rooted in the Jerusalem church of the 30s",
+          "prayer addressed to Jesus by the first Judean church of the 30s"
+        ],
+        "must_not_fire": [
+          "prayer addressed to Jesus by the earliest Aramaic-speaking churches"
+        ]
+      }
     }
   ]
 }
