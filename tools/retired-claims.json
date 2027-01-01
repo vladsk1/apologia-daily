@@ -23,6 +23,30 @@
   ],
   "claims": [
     {
+      "id": "horus-never-raised",
+      "retired": "2027-01-01",
+      "what": "Saying flatly that Horus was not raised, never rose or was never brought back to life.",
+      "why": "Diodorus Siculus 1.25.6 (first century BC) reports that Isis raised her son Horus from the dead with a drug, and the Metternich Stela (fourth century BC) has him revived by spells. ev-m-uniqueness.html said 'not born of a virgin nor raised' until 2027-01-01 (APEW-4 (a)).",
+      "instead": "Horus is not born of a virgin. Egyptian stories do have him brought back to life, by his mother's drug or a god's spell, but those stories are set in the time of the gods; the gospel names a man crucified under Pontius Pilate, with witnesses.",
+      "patterns": [
+        "\\bHorus\\b[^.;]{0,60}\\bnor (?:was he )?(?:raised|resurrected)\\b",
+        "\\bHorus (?:was|is) (?:not|never) (?:raised|resurrected|brought back)\\b",
+        "\\bHorus never (?:rose|came back)\\b"
+      ],
+      "allow": [],
+      "netting": "phrase",
+      "corpus": {
+        "must_fire": [
+          "Horus is not born of a virgin nor raised",
+          "Horus was never resurrected"
+        ],
+        "must_not_fire": [
+          "Egyptian stories do have Horus brought back to life",
+          "Horus was not virgin-born"
+        ]
+      }
+    },
+    {
       "id": "islam-lexical-bridge",
       "retired": "2026-07-29",
       "what": "Arguing from the shared English word 'Word': the Qur'an is God's eternal Word, the Qur'an calls Jesus God's Word, therefore Jesus is eternal.",
