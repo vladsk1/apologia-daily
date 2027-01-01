@@ -1,7 +1,7 @@
 {
   "generated": "tools/build-objections.mjs",
   "note": "Harvested VERBATIM (reply side) from certified ev-m-*.html mastery pages. Do not hand-edit; re-run the build.",
-  "count": 325,
+  "count": 327,
   "categories": {
     "Biblical Reliability": 37,
     "General": 67,
@@ -10,7 +10,7 @@
     "Old Testament & Jesus": 2,
     "Science & Faith": 27,
     "The Resurrection": 27,
-    "The Trinity": 52
+    "The Trinity": 54
   },
   "objections": [
     {
@@ -2937,6 +2937,24 @@
       "front": "“Ye are gods” — Psalm 82, quoted by Jesus himself in John 10.",
       "back": "Read Psalm 82 to its end: the “gods” are condemned to DIE like men (82:7) — a demotion scene, the worst possible proof-text for exaltation. Jesus’ use in John 10 is an a-fortiori argument about a word’s flexibility, made while claiming something categorically higher (“I and the Father are one”) — which is why they again sought to arrest him (10:39).",
       "source": "ev-m-trinity_mormons.html"
+    },
+    {
+      "id": "trinity-in-hebrews-how-do-you-answer-the-son-is-only-god-s-exalted-",
+      "arg": "trinity-in-hebrews",
+      "argName": "The Trinity in Hebrews",
+      "category": "The Trinity",
+      "front": "How do you answer “the Son is only God’s exalted agent”?",
+      "back": "With Psalm 102. The Father says to the Son that he laid the foundation of the earth and will remain when the heavens wear out (1:10–12). The one through whom all things were made (John 1:3) cannot himself be among the things that were made.",
+      "source": "ev-m-trinity-in-hebrews.html"
+    },
+    {
+      "id": "trinity-in-hebrews-why-is-psalm-102-the-strongest-text-in-hebrews-1",
+      "arg": "trinity-in-hebrews",
+      "argName": "The Trinity in Hebrews",
+      "category": "The Trinity",
+      "front": "Why is Psalm 102 the strongest text in Hebrews 1?",
+      "back": "It is a prayer to the LORD, the unchanging Creator, and the Father says its words to the Son (1:10–12). No king was ever told that he laid the foundation of the earth. The Son stands on the Maker’s side of the line.",
+      "source": "ev-m-trinity-in-hebrews.html"
     }
   ]
 }

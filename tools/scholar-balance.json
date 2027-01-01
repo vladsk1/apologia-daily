@@ -59,6 +59,7 @@
     { "name": "John Lennox", "pattern": "\\bLennox\\b" },
     { "name": "C. S. Lewis", "pattern": "C\\.\\s?S\\.\\s?Lewis" },
     { "name": "Alister McGrath", "pattern": "Alister McGrath" },
+    { "name": "Thomas R. Schreiner", "pattern": "\\bSchreiner\\b" },
     { "name": "Murray J. Harris", "pattern": "Murray (J\\. )?Harris" },
     { "name": "Eckhard Schnabel", "pattern": "\\bSchnabel\\b" },
     { "name": "John Wenham", "pattern": "\\bWenham\\b" },
@@ -82,6 +83,7 @@
     { "name": "Fred Sanders", "pattern": "Fred Sanders" }
   ],
   "dissenters": [
+    { "name": "Harold Attridge", "pattern": "\\bAttridge\\b" },
     { "name": "Bart Ehrman", "pattern": "\\bEhrman\\b" },
     { "name": "James F. McGrath", "pattern": "(?<!Alister )\\bMcGrath\\b" },
     { "name": "James D. G. Dunn", "pattern": "\\bDunn\\b" },

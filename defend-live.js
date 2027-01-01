@@ -35,7 +35,7 @@
     'christ-before-bethlehem': DEITY, 'crucified-messiah': DEITY, 'jesus-messiah-claim': DEITY, 'god-crucified': DEITY, virginbirth: DEITY,
     jesuschar: DEITY, humanity: DEITY, nt_trinity: DEITY, ot_trinity: DEITY, shema: DEITY,
     modalism: DEITY, relations: DEITY, philosophical_trinity: DEITY,
-    'proto-trinitarian': DEITY, early_church_trinity: DEITY, eternal_generation: DEITY,
+    'proto-trinitarian': DEITY, 'trinity-in-hebrews': DEITY, early_church_trinity: DEITY, eternal_generation: DEITY,
     holy_spirit: DEITY, analogies: DEITY, trinity_islam: DEITY, trinity_jw: DEITY,
     trinity_mormons: DEITY,
     // The Christian Revolution

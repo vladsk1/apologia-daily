@@ -33,6 +33,7 @@ function argMap() {
     analogies:   { n: 'Why Every Trinity Analogy Fails', c: 'The Trinity' },
     holy_spirit: { n: 'The Deity and Personhood of the Holy Spirit', c: 'The Trinity' },
     relations:   { n: 'What Distinguishes the Persons', c: 'The Trinity' },
+    'trinity-in-hebrews': { n: 'The Trinity in Hebrews', c: 'The Trinity' },
     typology:    { n: 'Typology: Christ in the Old Testament', c: 'Old Testament & Jesus' },
   };
   for (const k in fallback) if (!out[k]) out[k] = fallback[k];

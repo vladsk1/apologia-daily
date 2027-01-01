@@ -20,7 +20,7 @@ names him today. If one does, add him to `tools/scholar-balance.json` in the sam
 `library/jesus_as_god_nt.html`. Read around the passage only: `eternal_generation`, `modalism`, `trinity_jw`, `typology`.
 Searched by keyword only: every other page named below, and `humanity`, `titles`, `relations`, `worship-of-jesus`, `phil2`.
 
-**Status: MINED 2027-01-01. Ten rows logged (SCHR-1…10). Nothing on the site has been changed. Awaiting the owner.**
+**Status: MINED 2027-01-01. Ten rows logged (SCHR-1…10). SCHR-1 to SCHR-4 SHIPPED the same day, and the owner approved a new essay, `library/trinity-in-hebrews.html`, with its card, study page, pocket card and brief. SCHR-5 to SCHR-10 are open. The table below is a record of the mine, not a to-do list: see `docs/content-backlog.md`.**
 
 ---
 
@@ -137,7 +137,7 @@ the deep tier, with its answer; the cards rest their weight on Psalm 139:7 and J
 - [x] /sources — no passage on Hebrews 9:14; Ambrose 1.8.99 is a candidate
 - Mandatory-fix findings: two ② (leads 9 and 10), both small, P1 by rule
 
-## Rows this mine logged — awaiting go-ahead
+## Rows this mine logged (1–4 done 2027-01-01; 5–10 awaiting go-ahead)
 
 | ID | Pri | Verdict | Row | Reader impact |
 |---|---|---|---|---|

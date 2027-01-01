@@ -1,6 +1,6 @@
 {
   "generated": "tools/build-pocket-data.mjs — do not edit by hand; edit pocket-cards.html",
-  "count": 79,
+  "count": 80,
   "cards": [
     {
       "id": "kalam",
@@ -1282,6 +1282,26 @@
         "reply": "But absence of a label is not absence of a thing. \"Monotheism,\" \"omnipotence,\" and \"incarnation\" are not in the Bible either; summary terms name what a body of texts teaches, and the data is present—one God; Father, Son, and Spirit each treated as God; the three genuinely distinct. \"The Father is greater than I\" is spoken by the Son who has taken \"the form of a servant,\" being \"in the form of God\" (Philippians 2:6-7): greater in position within the incarnate mission, not greater in deity. To read functional subordination as ontological inequality is to commit the very error—Arianism—that the church rejected. The persons differ by the eternal relations of origin and by the order in which they act in salvation, not in rank. So the verdict stands: one being, three genuinely distinct persons, named together in the single \"name\" of Matthew 28:19—the formulation that keeps all the New Testament's data at once."
       },
       "essay": "library/nt_trinity.html"
+    },
+    {
+      "id": "trinity-in-hebrews",
+      "category": "trinity",
+      "categoryLabel": "The Trinity",
+      "title": "The Trinity in One Letter: Hebrews",
+      "tagline": "The word “Trinity” came later. The pieces of the doctrine are already side by side in this one letter.",
+      "points": [
+        "One God — “the living God” (Hebrews 3:12)",
+        "The Father calls the Son God (1:8), and says the Creator’s own psalm to him (1:10–12)",
+        "The Holy Spirit speaks the LORD’s own words (3:7–11; 10:15–17)",
+        "At the cross the Son offers himself to God through the eternal Spirit (9:14)"
+      ],
+      "question": "Shall we read Hebrews 1 together, and ask of each quotation: whose words are these, and who is hearing them?",
+      "deeper": {
+        "objection": "In Hebrews \"God\" nearly always means the Father. The Son is the one through whom God acts. He inherits his name, he is anointed by his God, and he sits beside the throne. Even \"O God\" (1:8) was first sung to a human king. The Spirit texts are few, and might describe God's own presence and power. So Hebrews gives us one God, his exalted agent, and his power at work.",
+        "concession": "\"God\" in Hebrews does usually mean the Father, and Psalm 45 was a royal wedding song. The careful words of the creed, one being and three persons, came later.",
+        "reply": "But the picture of an exalted agent breaks on Psalm 102. No king of Israel was ever told that he laid the foundation of the earth, or that he would remain when the heavens wear out. Those words belonged to the LORD alone, and the Father says them to the Son (Hebrews 1:10-12). The one through whom all things were made (John 1:3) cannot himself be among the things that were made. And the Spirit says \"my works\" where the LORD says it (3:7-9), can be outraged as only a person can be (10:29), and is the one through whom the Son offers himself to God (9:14). Father, Son and Holy Spirit, one God."
+      },
+      "essay": "library/trinity-in-hebrews.html"
     },
     {
       "id": "ot_trinity",

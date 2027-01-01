@@ -43,7 +43,7 @@ const MUST_CAP = {
   // verdict caps: no verdict, no pass
   'christ-before-bethlehem': 'verdict', 'crucified-messiah': 'verdict', 'god-crucified': 'verdict',
   'humanity': 'verdict', 'jesus-is-yahweh': 'verdict', 'jesus-messiah-claim': 'verdict',
-  'paul-divinity': 'verdict', 'proto-trinitarian': 'verdict', 'worship-of-jesus': 'verdict',
+  'paul-divinity': 'verdict', 'proto-trinitarian': 'verdict', 'trinity-in-hebrews': 'verdict', 'worship-of-jesus': 'verdict',
   // overclaim caps: "proves it true" cannot pass
   'beauty': 'overclaim', 'compassion': 'overclaim', 'equality': 'overclaim',
   'persecution': 'overclaim', 'privileged': 'overclaim', 'progress': 'overclaim',
