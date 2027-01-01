@@ -18,7 +18,7 @@ him as if he taught that the Son is an angel. His links from the Name to baptism
 `library/christ-before-bethlehem.html`, `library/john11.html`. Keyword search only: every other page named below. `worship-of-jesus`
 was read in part by the second checker only. Macedonian and Spanish pages were searched only for GIES-1 and GIES-2.
 
-**Status: MINED 2027-01-01. Ten rows logged (GIES-1…10). GIES-1, -2 and -10 DONE 2027-01-02; GIES-3 to -9, and the leftovers row GIES-11, await the owner's go-ahead.**
+**Status: MINED 2027-01-01. Ten rows logged (GIES-1…10). GIES-1, -2, -3, -4 and -10 DONE 2027-01-02; GIES-5 to -9, and the leftovers rows GIES-11 and -12, await the owner's go-ahead.**
 
 ---
 
@@ -122,6 +122,6 @@ whom you have given me". His own note 28 says most scholars take "name" here as 
 - [x] /sources — Hilary and Augustine are there, but not the passages on who was seen; Hilary 4.42 and Augustine 2.35 are candidates
 - Mandatory-fix findings: three ② (leads 8, 9 and 25), GIES-1, -2 and -10, all P1 by rule
 
-## Rows this mine logged — awaiting go-ahead (GIES-1, -2 and -10 done 2027-01-02)
+## Rows this mine logged — awaiting go-ahead (GIES-1, -2, -3, -4 and -10 done 2027-01-02)
 GIES-1 (P1, public card, EN+MK+ES) · GIES-2 (P1 by rule, a footnote) · GIES-10 (P1, steers the live AI) · GIES-3 (P2, public essay and card) · GIES-4, GIES-5 (P3) ·
 GIES-6 to GIES-9 (P4). Full text in `docs/content-backlog.md`.
