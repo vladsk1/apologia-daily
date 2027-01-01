@@ -195,3 +195,7 @@ trap is proving them from the wrong source or hardening the hedge into a fact.)
   *announces* a sonship conferred at 1:11. Use it only as a parallel: the same words declare there, which fits reading
   1:11 as a declaration too. Never "not making him Son a second time" (strawman) or "Mark does not treat the baptism as
   the moment" (overclaim). (SL2-33(a) batch 7 gate, 2026-12-31.)
+- **Never write "the Son is the visible YHWH", or that only the Son appeared in the Old Testament.** It can imply the Father is not the LORD,
+  blur the persons, echo the old argument that a "visible" Son is less than an invisible Father, or support the Latter-day Saint view that Jesus is
+  Jehovah as a separate being. Hilary (*On the Trinity* 4–5) says the Son was seen; Augustine (*On the Trinity* 2–3) says we may not rashly affirm which person was.
+  Say the Son reading is common, not the only one, and that the Son is as unseen in his divine nature as the Father. (Gieschen mine, 2027-01-01.)
