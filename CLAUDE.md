@@ -301,6 +301,8 @@
 >
 > **Then the small Science leftovers done (2027-01-01, SPEW-1 (4)–(9)).** Five read-only lenses, same-model dual consensus, 0 HERESY / 0 DRIFT. What is left: `docs/content-backlog.md` SPEW-1 (10). 🔴 **The live AI returned errors on every test that day (AI-DOWN-1, owner to check the Anthropic account); `/api/health` cannot see this, because it only checks that a key exists.** ⚠ **A SCHOLAR QUOTATION IN A QUOTE BOX IS NOT VERIFIED BECAUSE IT HAS BEEN LIVE FOR A YEAR:** three on `scholars.html` and `glossary.html` could not be traced and were cut. ⚠ **A FOOTNOTE WRITTEN FROM MEMORY HAD THE RIGHT PAPER AND THE WRONG PAGES:** look it up before the gate.
 >
+> **⭐ 2027-01-01 — THE ANSWERS SECTION HAS STARTED (APEW-1):** the five Jehovah's Witness and Mormon answers, two rounds and a last check, same-model dual consensus, 0 HERESY. 84 of 114 answers still have no `pastor` date. ⚠ **The Jehovah's Witnesses, Mormonism and Atheism sections of `worldviews.html` are EMPTY PLACEHOLDERS, not unreviewed cards** (an earlier note here read as if cards existed); the owner said not to start them yet. ⚠ **LISTING THE RISEN SON'S BODY AS A MORMON ERROR SAYS THE WRONG THING:** the contrast is the Father's body only. ⚠ "Christian has always meant…" is false (Arians used the name too).
+>
 > ⚠ **A CUT CAN STRAND WHAT POINTED AT IT** — a row heading listing four scholars over a sentence that no longer
 > described them, a "they" without its noun, "every side" without its sides. After cutting a sentence, Grep for what
 > referred to it.
