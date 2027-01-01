@@ -1445,6 +1445,55 @@
           "prayer addressed to Jesus by the earliest Aramaic-speaking churches"
         ]
       }
+    },
+    {
+      "id": "rival-name-model-palestinian-community",
+      "retired": "2027-01-01",
+      "netting": "phrase",
+      "what": "Saying Gregor and Blais's rival model (\"anonymous community transmission\") has the Gospel names accrue through a Palestinian Christian community, or concedes that the names entered the tradition in Palestine.",
+      "why": "Not confirmed: the full 2023 article could not be opened, and the papers that quote it (arXiv 2403.14883 and 2508.21150) describe only a uniform draw from a pool of Palestinian names; a 2024 remark of theirs mentions communities outside Palestine. It credited critics with a concession we cannot show they made. Removed from the essay, study page, answer and the English, Macedonian and Spanish cards on 2027-01-01.",
+      "instead": "The rival model has the names supplied by anonymous communities over time, with no named eyewitnesses. Answer it with the essay's own reply: the fit is real and is not plausibly the product of invention, and the conclusion is about provenance, not about proving named eyewitnesses. Never say the model presses only the eyewitness claim: it also challenges the name fit.",
+      "patterns": [
+        "accru(ed|ing|e) through a (<em>)?Palestinian(</em>)? Christian community",
+        "(rival|that) model (concedes|grants) that the names entered",
+        "преку една (<em>)?палестинска(</em>)? христијанска заедница",
+        "comunidad cristiana (<em>)?palestina(</em>)?"
+      ],
+      "allow": [],
+      "corpus": {
+        "must_fire": [
+          "a story of names accruing through a Palestinian Christian community",
+          "that model concedes that the names entered the tradition in Palestine"
+        ],
+        "must_not_fire": [
+          "a story in which the names were supplied by anonymous communities over time",
+          "Palestinian names were known outside Palestine"
+        ]
+      }
+    },
+    {
+      "id": "tel-dan-within-a-century-of-david",
+      "retired": "2027-01-01",
+      "netting": "phrase",
+      "what": "Dating the Tel Dan \"House of David\" inscription to within roughly a century of David's lifetime.",
+      "why": "David's death is conventionally put about 970 BC and the stele about 840 BC or later in the ninth century, so the gap is about 130 to 170 years.",
+      "instead": "Probably within about a century and a half of his death.",
+      "patterns": [
+        "within (roughly|about) a century of (his lifetime, a foreign|David(’|'|&rsquo;)s (own )?life)",
+        "еден век по (самиот )?живот(от)? на Давид",
+        "un siglo de la vida (del propio|de) David"
+      ],
+      "allow": [],
+      "corpus": {
+        "must_fire": [
+          "within roughly a century of his lifetime, a foreign king",
+          "Within roughly a century of David’s own life"
+        ],
+        "must_not_fire": [
+          "probably within about a century and a half of his death",
+            "Non-Christian writers mention him within about a century of his life"
+        ]
+      }
     }
   ]
 }
