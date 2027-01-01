@@ -1,6 +1,6 @@
 {
   "generated": "tools/build-pocket-data.mjs — do not edit by hand; edit pocket-cards.html",
-  "count": 80,
+  "count": 81,
   "cards": [
     {
       "id": "kalam",
@@ -1222,6 +1222,26 @@
         "reply": "But the deeper point survives the concession. Grant that laws are only descriptions; the question simply migrates—why is the mosaic summarizable at all, so uniform across space and time and so amenable to a handful of simple equations, rather than an irreducible chaos that no compression could capture? Calling the pattern “brute” names the mystery; it does not dissolve it. And not all termini are equal, for two reasons. First, the classical doctrine is that God exists necessarily and is metaphysically simple — not one more contingent item that might have been otherwise — so, if that contested doctrine holds, God is a genuinely different category of terminus than a brute contingent law. Second, a Mind that intends order supplies a reason why the order obtains, whereas the brute laws supply none, so the choice is “a terminus that explains vs. a terminus that merely halts.” The verdict is bounded—the order of nature is evidence, not proof, of a rational Author; it reaches a rational ground of order, not yet the personal or Triune God of Christianity. “The laws are just there” is a possible answer but not the better one: it stops explaining exactly where the question begins."
       },
       "essay": "library/laws.html"
+    },
+    {
+      "id": "miracles",
+      "category": "science",
+      "categoryLabel": "Science & Faith",
+      "title": "Can Miracles Happen?",
+      "tagline": "The classic arguments that miracles are impossible (Spinoza), or that no testimony could make one believable as the foundation of a religion (Hume), both fail.",
+      "points": [
+        "A law of nature describes how things regularly behave when nothing interferes — an agent who introduces a new cause does not break it",
+        "Spinoza’s “impossible” begs the question and rests on a pantheism no theist accepts",
+        "Hume’s argument that no testimony could make a miracle believable as the foundation of a religion weighs the evidence the wrong way; the secular philosopher of science John Earman concluded that multiple independent witnesses can, in principle, make even a highly improbable event credible",
+        "So the door is open — which is not yet proof that any miracle occurred: miracle claims must be examined case by case on the evidence rather than dismissed at the outset"
+      ],
+      "question": "If God exists, is whether a miracle occurred a question for the evidence, or for a rule laid down in advance?",
+      "deeper": {
+        "objection": "Hume’s essay retains able defenders: J. L. Mackie restated Hume’s reasoning and judged that the balance of probability will almost always lie against accepting a miracle report — the strongest contemporary case for Hume’s side, and one any responsible treatment must reckon with.",
+        "concession": "Removing the roadblock is not the same as completing the journey: nothing here shows that any particular miracle occurred. It would be triumphalist, and false, to say the debate is closed.",
+        "reply": "How low a miracle’s prior should be set turns on whether there is a God with reason to act, so it cannot be fixed near zero without first settling the question of God — and enough independent testimony can, as Earman argued, overcome even a low prior. If God exists, miracles are possible; if miracles are possible, then whether one occurred is a question for the evidence, not for a rule laid down in advance."
+      },
+      "essay": "library/miracles.html"
     },
     {
       "id": "trinity_biblical",

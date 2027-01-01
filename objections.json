@@ -1,10 +1,10 @@
 {
   "generated": "tools/build-objections.mjs",
   "note": "Harvested VERBATIM (reply side) from certified ev-m-*.html mastery pages. Do not hand-edit; re-run the build.",
-  "count": 327,
+  "count": 331,
   "categories": {
     "Biblical Reliability": 37,
-    "General": 67,
+    "General": 71,
     "God's Existence": 47,
     "Jesus": 66,
     "Old Testament & Jesus": 2,
@@ -669,6 +669,42 @@
       "front": "Why is the reply to John a claim rather than an evasion?",
       "back": "He answers with the signs Isaiah foretold and invokes them as his credential; a pre-Christian Jewish text already named an anointed one beside those deeds. The reply points to the signs of the anointed one’s time and leaves John to draw the conclusion — and showing the honoured Baptist in doubt is a rough edge a hero-polisher would be unlikely to add.",
       "source": "ev-m-jesus-messiah-claim.html"
+    },
+    {
+      "id": "miracles-j-l-mackie-restating-hume-judged-that-the-balanc",
+      "arg": "miracles",
+      "argName": "miracles",
+      "category": "General",
+      "front": "J. L. Mackie, restating Hume, judged that the balance of probability will almost always lie against accepting a miracle report. Your reply?",
+      "back": "How low a miracle’s prior should be set turns on whether there is a God with reason to act, so it cannot be fixed near zero without first settling the question of God — and enough independent testimony can, as Earman argued, overcome even a low prior.",
+      "source": "ev-m-miracles.html"
+    },
+    {
+      "id": "miracles-what-is-the-closed-box-and-why-is-assuming-it-ci",
+      "arg": "miracles",
+      "argName": "miracles",
+      "category": "General",
+      "front": "What is the “closed box,” and why is assuming it circular?",
+      "back": "The assumption that the physical universe is a causally closed system, in which nothing acts except other things inside the box. Whether the box is closed is not a finding of science but a metaphysical commitment — exactly the question in dispute between the theist and the naturalist. To assume closure and conclude that miracles are impossible is to argue in a circle.",
+      "source": "ev-m-miracles.html"
+    },
+    {
+      "id": "miracles-what-was-spinoza-s-argument-and-why-does-it-fail",
+      "arg": "miracles",
+      "argName": "miracles",
+      "category": "General",
+      "front": "What was Spinoza’s argument, and why does it fail?",
+      "back": "The laws of nature are God’s eternal, necessary decrees, so a miracle is “a mere absurdity.” It fails twice: it begs the question by definition, building inviolability into the meaning of “law”; and its conclusion was already contained in his pantheism (Deus sive Natura), which no theist accepts.",
+      "source": "ev-m-miracles.html"
+    },
+    {
+      "id": "miracles-why-is-a-miracle-not-the-violation-of-a-law",
+      "arg": "miracles",
+      "argName": "miracles",
+      "category": "General",
+      "front": "Why is a miracle not the “violation” of a law?",
+      "back": "A law of nature describes how things regularly behave when nothing interferes. An outfielder catching a falling ball does not repeal gravitation; he introduces a new cause. A miracle, so understood, is not the violation of a law but the introduction of a cause the law never claimed to exclude.",
+      "source": "ev-m-miracles.html"
     },
     {
       "id": "nt-use-of-ot-parallelomania-the-objection-and-the-reply",
