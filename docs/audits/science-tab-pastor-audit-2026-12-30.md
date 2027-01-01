@@ -54,3 +54,7 @@ Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual co
 | Miracles | HAND IT OVER → HAND IT OVER | none exists |
 
 Five read-only lenses (citations on Sonnet, the rest on Opus, same-model dual consensus), two rounds and a last check; 0 HERESY / 0 DRIFT. Round 1 blocked one consensus overclaim ("acknowledged across the board", with a critic who disputes it quoted on the same page); round 2 blocked two sentences this batch had ported without checking their new paragraph. The Macedonian Mathematics copy was synced and compared span by span; three optional wording fixes were then applied and not re-read. Native review and human pastoral sign-off are still owed. Leftovers: `docs/content-backlog.md` SPEW-1 (9). **This completes the Science set: 9 cards, 9 essays, 8 study pages.**
+
+## What was fixed 2027-01-01 (the small leftovers, SPEW-1 (4) to (9))
+
+About 60 small edits on seven cards, three essays, five study pages, four answers, the glossary, the scholars page and the recaps, with the Macedonian and Spanish copies. Five read-only lenses (same-model dual consensus), two rounds and a last check; 0 HERESY / 0 DRIFT. The citations lens caught a wrong page range in the new Laws footnote, and could not trace three older quotations (Robin Collins, John Polkinghorne, Stephen Meyer), which were cut. Cards after: Cambrian, Mathematics, Miracles HAND IT OVER; Origin, Big Bang, Cosmic, Privileged WITH A WORD OF GUIDANCE. Still open: `docs/content-backlog.md` SPEW-1 (10).

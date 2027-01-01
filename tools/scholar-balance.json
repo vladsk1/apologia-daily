@@ -80,10 +80,16 @@
     { "name": "Julius Mantey", "pattern": "\\bMantey\\b" },
     { "name": "David Shepherd", "pattern": "David Shepherd" },
     { "name": "Lewis Ayres", "pattern": "Ayres", "note": "Patristic historian (Nicaea and Its Legacy, 2004); cited on the slow reception of homoousios after 325." },
-    { "name": "Fred Sanders", "pattern": "Fred Sanders" }
+    { "name": "Fred Sanders", "pattern": "Fred Sanders" },
+    { "name": "John Foster", "pattern": "John Foster", "note": "The Divine Lawmaker (2004); defends the argument from laws of nature on library/laws.html. Keep the first name: Foster alone is too common." },
+    { "name": "Stephen Meyer", "pattern": "Stephen (?:C\\. )?Meyer", "note": "Makes the information argument (Signature in the Cell; Darwin's Doubt). Full name only: Meyer alone also hits other scholars." },
+    { "name": "Guillermo Gonzalez", "pattern": "\\bGonzalez\\b", "note": "Co-author of The Privileged Planet (2004)." },
+    { "name": "Jay Richards", "pattern": "Jay (?:W\\. )?Richards", "note": "Co-author of The Privileged Planet (2004)." },
+    { "name": "Douglas Axe", "pattern": "Douglas (?:D\\. )?Axe", "note": "Protein-fold estimates used by Meyer." }
   ],
   "dissenters": [
     { "name": "Harold Attridge", "pattern": "\\bAttridge\\b" },
+    { "name": "Charles Marshall", "pattern": "Charles (?:R\\. )?Marshall", "note": "Berkeley paleontologist, author of the critical Science review of Darwin's Doubt." },
     { "name": "Bart Ehrman", "pattern": "\\bEhrman\\b" },
     { "name": "James F. McGrath", "pattern": "(?<!Alister )\\bMcGrath\\b" },
     { "name": "James D. G. Dunn", "pattern": "\\bDunn\\b" },
@@ -121,6 +127,9 @@
     { "name": "John Shelby Spong", "pattern": "\\bSpong\\b" }
   ],
   "mixed": [
+    { "name": "Ernan McMullin", "pattern": "\\bMcMullin\\b", "note": "Catholic priest and philosopher of science: supports the method/metaphysics distinction on the limits pages, and is a critic of Plantinga's approach there; counted for neither side." },
+    { "name": "Peter Medawar", "pattern": "\\bMedawar\\b", "note": "Nobel scientist, not a believer, quoted on questions science cannot answer; he draws no theistic conclusion." },
+    { "name": "James Tour", "pattern": "James (?:M\\. )?Tour", "note": "Chemist, critic of origin-of-life claims; not cited here as concluding to design." },
     { "name": "Byron R. McCane", "pattern": "\\bMcCane\\b", "note": "Grants that Jesus was really buried (the load-bearing fact of the burial pages) but argues the burial was a criminal's, without honour; on the burial pages he is the objection to the MANNER, not the fact, so he is counted for neither side. On the title question of library/burial.html (honour) he is the dissent, named and answered on the page; Craig A. Evans, counted a defender, grants the same legal premise (a dishonourable burial was prescribed for the executed). Elsewhere (answers/was-jesus-really-buried-in-a-tomb.html) he is cited conceding the burial." },
     { "name": "Dale Allison", "pattern": "\\bAllison\\b" },
     { "name": "Samuel Sandmel", "pattern": "\\bSandmel\\b", "note": "The Jewish scholar whose 'parallelomania' caution (1961) our typology pages ADOPT as a control on their own method. He was not writing against Christian typology, so he is not counted as dissent." },
