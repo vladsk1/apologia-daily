@@ -82,10 +82,10 @@ var ARGS = [
   { t: "The Manuscript Reliability Argument", b: "The New Testament is the most well-attested document in ancient history." },
   { t: "Archaeological Confirmation of the Bible", b: "Hundreds of archaeological discoveries confirm biblical people, places, and details." },
   { t: "The Canon Formation Argument", b: "The books of the Bible were recognised, not invented, by the church." },
-  { t: "The Argument from Fulfilled Prophecy in the Old Testament", b: "The Old Testament accurately predicted events centuries before they occurred." },
+  { t: "The Argument from Fulfilled Prophecy in the Old Testament", b: "Many Old Testament predictions were fulfilled in verifiable historical detail, sometimes across events no writer could arrange." },
   { t: "The Internal Consistency of Scripture", b: "66 books written across 1,500 years by 40 authors telling one coherent story." },
   { t: "The Reliability of the Gospel Eyewitnesses", b: "The Gospels contain evidence of genuine eyewitness testimony." },
-  { t: "The Dead Sea Scrolls and Old Testament Reliability", b: "Ancient manuscripts confirm the Old Testament text has been preserved with extraordinary accuracy." },
+  { t: "The Dead Sea Scrolls and Old Testament Reliability", b: "Within the stream that became the Hebrew text behind most modern Old Testament translations, copying was strikingly faithful across a thousand years, and the variety that existed concerns spelling, arrangement, and occasional expansion, not competing messages." },
   { t: "The Early Date of the New Testament", b: "The Gospels were written within the lifetime of eyewitnesses." },
   { t: "The Argument from the Jewishness of Jesus", b: "The Gospels accurately portray Jesus within his first-century Jewish context." },
   { t: "The Argument from Undesigned Coincidences", b: "Interlocking incidental details across independent accounts — the fingerprint of real memory,…" },
@@ -100,12 +100,12 @@ var ARGS = [
   { t: "The Shema and Trinitarian Monotheism", b: "Deuteronomy 6:4 doesn't disprove the Trinity — it defines what the Trinity affirms." },
   { t: "The Trinity in the New Testament", b: "Father, Son, and Spirit appear together repeatedly — in baptism, blessing, and mission." },
   { t: "The Old Testament Foundations", b: "The Angel of the Lord, Genesis 19:24, and Wisdom in Proverbs 8." },
-  { t: "The Trinity in the Early Church", b: "The doctrine was not invented at Nicaea — it was confessed from the very beginning." },
+  { t: "The Trinity in the Early Church", b: "The doctrine was not invented at Nicaea — the pre-Nicene church already worshipped Father, Son, and Spirit." },
   { t: "The Philosophical Defence of the Trinity", b: "Is the Trinity a contradiction? Why 'one nature, three persons' is coherent." },
   { t: "Responding to Muslims on the Trinity", b: "Tawhid, shirk, and why the Trinity is not polytheism." },
   { t: "Responding to Jehovah's Witnesses", b: "John 1:1, the New World Translation, and why Arianism was rejected by the early church." },
   { t: "Responding to Mormons on the Trinity", b: "The King Follett discourse, separate Gods, and why the Bible doesn't teach LDS theology." },
-  { t: "Responding to Modalism and Oneness Pentecostalism", b: "Jesus Only theology, the modes of God, and why the baptism narrative refutes modalism." },
+  { t: "Responding to Modalism and Oneness Pentecostalism", b: "Jesus Only theology, the texts it presses, and the biblical case for three coequal, distinct persons in one God." },
   { t: "The Eternal Generation of the Son", b: "What 'begotten, not made' means — the Nicene doctrine and its biblical foundations." }
 ];
 
