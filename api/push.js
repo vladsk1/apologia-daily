@@ -65,7 +65,7 @@ var ARGS = [
   { t: "The Argument from the Burial", b: "Before there can be an empty tomb, there has to be a known tomb." },
   { t: "The Argument from Post-Resurrection Behaviour", b: "The disciples behaved exactly as you would expect if the resurrection was real." },
   { t: "The Historical Existence of Jesus", b: "Five independent streams of ancient evidence — including hostile witnesses." },
-  { t: "Jesus as God in the New Testament", b: "From Paul's letters to Revelation, the New Testament applies YHWH-texts to Jesus" },
+  { t: "Jesus as God in the New Testament", b: "From Paul's letters to Revelation, the New Testament applies Old Testament texts about the LORD to Jesus" },
   { t: "The HANDS Framework", b: "Honors, Attributes, Names, Deeds, Seat — five lines of divine identity converging on Jesus." },
   { t: "Did Jesus Claim to Be God?", b: "On Mark's account, Jesus's hearers understood his claims as divine: 'Who can forgive sins but God alone?'" },
   { t: "Messianic Prophecy — Foretold and Fulfilled", b: "Specific prophecies written centuries before Jesus converge on one person." },
