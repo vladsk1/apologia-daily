@@ -1532,7 +1532,7 @@
       "instead": "Baptism and benediction are acts of worship, not a roll-call, and no Jew would fold a creature into the one name into which converts are washed.",
       "patterns": [
         "(baptism|benediction|baptized|blessing)[^.]{0,250}(never|would not|wouldn.t) (extend|give)\\w*( it)?( to)? a creature",
-        "Jew would never (extend|give)( it)?( to)? a creature",
+        "(baptism|benediction|baptized)[^\\n]{0,500}Jew would never (extend|give)( it)?( to)? a creature",
         "cultic acts[^.]{0,60}into which no Jew would fold a creature",
         "Евреин (никогаш )?не би (ги протегнал кон|му го дал на|вметнал) создание",
         "actos c(&uacute;|ú)lticos[^.]{0,80}ning(&uacute;|ú)n jud(&iacute;|í)o incluir(&iacute;|í)a a una criatura"
@@ -1543,7 +1543,7 @@
           "baptism and benediction are acts of worship a monotheistic Jew would never extend to a creature",
           "Baptism and benediction are not bare lists; they are acts of worship that a Jew would never extend to a creature",
           "The weight falls on the cultic character of baptism and benediction &mdash; worship a Jew would never give a creature",
-          "That is worship, and a Jew would never extend it to a creature",
+          "converts are baptized into the one name. That is worship, and a Jew would never extend it to a creature",
           "they are cultic acts &mdash; worship &mdash; into which no Jew would fold a creature",
           "крштевањето и благословот не се обични листи; тие се култни чинови &mdash; обожавање &mdash; во кои ниеден Евреин не би вметнал создание",
           "baptism and benediction are acts of worship, and converts are baptized <em>into</em> the one shared name and have grace and fellowship <em>pronounced</em> from all three &mdash; worship a monotheistic Jew would never extend to a creature",
@@ -1557,7 +1557,8 @@
           "A faithful Jew would never fold a creature into the one name into which converts are washed",
           "Jewish believers who knew that worshipping a creature was blasphemy",
           "Baptism and benediction are not bare lists; they are acts of worship, and no Jew would fold a creature into the one name into which converts are washed",
-          "ниеден Евреин не би вклучил создание во единственото име во кое се мијат обратениците"
+          "ниеден Евреин не би вклучил создание во единственото име во кое се мијат обратениците",
+          "That is worship, and a Jew would never extend it to a creature"
         ]
       }
     }
