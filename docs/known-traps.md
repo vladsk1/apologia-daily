@@ -199,3 +199,7 @@ trap is proving them from the wrong source or hardening the hedge into a fact.)
   blur the persons, echo the old argument that a "visible" Son is less than an invisible Father, or support the Latter-day Saint view that Jesus is
   Jehovah as a separate being. Hilary (*On the Trinity* 4–5) says the Son was seen; Augustine (*On the Trinity* 2–3) says we may not rashly affirm which person was.
   Say the Son reading is common, not the only one, and that the Son is as unseen in his divine nature as the Father. (Gieschen mine, 2027-01-01.)
+- **Never explain Jesus' prayers as "his human mind addressing his divine mind".** That is the move a Oneness defender needs (McManus 2019, via
+  Thomas V. Morris's two-minds model; answered in `library/modalism.html` from John 17:5). The Son prays to the Father, a distinct person, as man.
+  Two minds is a debated philosophical model, never the site's teaching, and split-brain or multiple-personality analogies for Christ suggest two
+  persons. "Fully, not merely, human" says who he is; it must never suggest a superior or incomplete humanity. (Morris mine, 2027-01-02.)
