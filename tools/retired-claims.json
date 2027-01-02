@@ -1094,7 +1094,7 @@
       "retired": "2026-09-29",
       "what": "The Jewish-agency ceiling stated as 'no agent/shaliach ever shared God's (the sender's) throne or bore his (exclusive) name'.",
       "why": "False as stated: Second Temple texts give exalted figures a throne and the divine name (Moses enthroned in Ezekiel the Tragedian, Exagoge 68-89; the Elect One on 'the throne of glory', 1 Enoch 51:3, 61:8, 62:2-5; the angel Yahoel bearing the Name, Apocalypse of Abraham 10, cf. Exod 23:21). library/hands.html conceded this in its own body while its FAQ, JSON-LD, ev-s3 card, mastery page and the hands brief still denied it (web fact-check + library cross-check, 2026-09-29).",
-      "instead": "Draw the line at worship and creation, ported from library/hands.html: 'No known shaliach ever received the cultic worship - offered to God, alongside God - that the New Testament gives Jesus; agency conferred authority, not that adoration.' and 'Grant, for argument's sake, that God's name and authority could be entrusted to a supreme agent; the worship still could not be, and neither could the work of creation.'",
+      "instead": "Draw the line at worship and creation, ported from library/hands.html: 'No known shaliach ever received the worship of prayer and invocation - offered to God, alongside God - that the New Testament gives Jesus; agency conferred authority, not that adoration.' and 'Grant, for argument's sake, that God's name and authority could be entrusted to a supreme agent; the worship still could not be, and, on the divine-identity reading, neither could the work of creation.'",
       "patterns": [
         "(agent|shaliach|intermediar\\w*|viceroy)[^.<\"]{0,160}\\b(shared?|shares|sharing) (the sender(&rsquo;|'|’)?s|God(&rsquo;|'|’)?s|his) throne",
         "(agent|shaliach|intermediar\\w*)[^.<\"]{0,160}\\b(bore|bears) (his|the sender(&rsquo;|'|’)?s|God(&rsquo;|'|’)?s) (exclusive )?name"
@@ -1492,6 +1492,34 @@
         "must_not_fire": [
           "probably within about a century and a half of his death",
             "Non-Christian writers mention him within about a century of his life"
+        ]
+      }
+    },
+    {
+      "id": "shema-confession-distributed-between",
+      "retired": "2027-01-02",
+      "netting": "phrase",
+      "what": "Saying that in 1 Corinthians 8:6 Paul distributes Israel’s confession, or the one Lord God himself, between the Father and Jesus.",
+      "why": "Partialist shape: it reads as the one God being divided into shares. What Paul distributes (on the reading of Bauckham and Wright) is the Shema’s two divine titles, God and Lord; the confession itself he reworks around the Father and Jesus. Retired in batch B (SL2-35(4)) and batch C (SL2-47(k)).",
+      "instead": "Paul reworks the Shema around the Father and Jesus, distributing its two divine titles: the “one God” is the Father and the “one Lord” is Jesus Christ.",
+      "patterns": [
+        "distribut\\w*[^.<\"]{0,40}(confession|the one (Lord )?God\\b|bedrock)[^.<\"]{0,80}between",
+        "distribut\\w* it between the Father and (Jesus|the Son)",
+        "распределув\\w*[^.<\"]{0,40}исповедание[^.<\"]{0,60}меѓу"
+      ],
+      "allow": [],
+      "corpus": {
+        "must_fire": [
+          "distributing Israel&rsquo;s confession between the Father and Jesus",
+          "distributing Israel's bedrock confession of the one Lord God between Father and Jesus",
+          "and distributed it between the Father and Jesus",
+          "распределувајќи го израелското исповедание меѓу Отецот и Исус"
+        ],
+        "must_not_fire": [
+          "distributing its two divine titles between the Father and Jesus",
+          "distributing the words of the Shema between Father and Son",
+          "He has taken the Shema's own two titles and distributed them between Father and Son",
+          "Paul has taken the central Jewish confession of the one Lord God and reworked it around the Father and Jesus"
         ]
       }
     }
