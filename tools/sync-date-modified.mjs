@@ -22,7 +22,7 @@
  *        node tools/sync-date-modified.mjs --check  (CI: exit 1 if any are stale)
  */
 import { readFileSync, writeFileSync } from 'node:fs';
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 
 const CHECK = process.argv.includes('--check');
 const STAMP_RE = /content-review:\s*(\{[^}]*\})/;
@@ -51,7 +51,10 @@ export function syncHtml(html, review) {
 }
 
 function main() {
-  const files = execSync("git ls-files '*.html'", { encoding: 'utf8' }).split('\n').filter(Boolean);
+  // execFileSync passes the pattern straight to git, with no shell in between. The old
+  // execSync("git ls-files '*.html'") matched nothing under Windows cmd.exe, so the check
+  // passed there having read no pages (CI went red on 098a6899, 2027-01-02).
+  const files = execFileSync('git', ['ls-files', '*.html'], { encoding: 'utf8' }).split('\n').filter(Boolean);
   const report = [];
   let checked = 0;
   for (const file of files) {
@@ -70,6 +73,10 @@ function main() {
     if (!CHECK) writeFileSync(file, out);
   }
 
+  if (!checked) {
+    console.error('✗ dateModified: no stamped pages were found, so nothing was checked.');
+    process.exit(1);
+  }
   if (!report.length) {
     console.log(`✓ dateModified: all ${checked} stamped pages are on or after their latest review date.`);
     return;
