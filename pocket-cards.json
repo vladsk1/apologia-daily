@@ -1,6 +1,6 @@
 {
   "generated": "tools/build-pocket-data.mjs — do not edit by hand; edit pocket-cards.html",
-  "count": 81,
+  "count": 82,
   "cards": [
     {
       "id": "kalam",
@@ -1322,6 +1322,26 @@
         "reply": "But the picture of an exalted agent breaks on Psalm 102. No king of Israel was ever told that he laid the foundation of the earth, or that he would remain when the heavens wear out. Those words belonged to the LORD alone, and the Father says them to the Son (Hebrews 1:10-12). The one through whom all things were made (John 1:3) cannot himself be among the things that were made. And the Spirit says \"my works\" where the LORD says it (3:7-9), can be outraged as only a person can be (10:29), and is the one through whom the Son offers himself to God (9:14). Father, Son and Holy Spirit, one God."
       },
       "essay": "library/trinity-in-hebrews.html"
+    },
+    {
+      "id": "proto-trinitarian",
+      "category": "trinity",
+      "categoryLabel": "The Trinity",
+      "title": "Was the Trinity Invented at Nicaea?",
+      "tagline": "The word came later. The worship came first.",
+      "points": [
+        "Paul wrote in the 50s, and was dead for roughly 250 years before Nicaea met in 325",
+        "Paul worships one God — “there is no God but one” (1 Corinthians 8:4)",
+        "Paul applies to Jesus Isaiah’s oath that to the LORD alone every knee shall bow (Philippians 2:10–11; Isaiah 45:23)",
+        "Paul blesses a church from all three: “the grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit” (2 Corinthians 13:14)"
+      ],
+      "question": "If the Trinity was invented in 325, why was Paul already blessing a church with the grace of Christ, the love of God and the fellowship of the Spirit?",
+      "deeper": {
+        "objection": "Early Christians honoured Jesus highly, but worship is not the same thing as what the church councils later defined. The specific claim, one identical divine essence in three co-equal persons, is a fourth-century settlement the New Testament neither states nor requires.",
+        "concession": "The technical language of “one essence in three persons” is later than Paul, and no single verse states the doctrine whole.",
+        "reply": "But what those later terms protect is the very thing Paul's worship already presupposed: the Son is fully God and not a creature, worshipped alongside the Father, and the one God is Father, Son and Holy Spirit. And the highest devotion sits in the earliest layer, among Jewish monotheists. Nicaea's question was whether the Son is a created being, as Arius taught, or truly and fully God, of one substance with the Father. The councils did not add deity to a merely human Jesus. They supplied a grammar for the threeness and the oneness the church had been confessing all along. So the Trinity was not invented at Nicaea. This is what we hold to be true: the one God exists eternally as Father, Son and Holy Spirit, three persons, one God."
+      },
+      "essay": "library/proto-trinitarian.html"
     },
     {
       "id": "ot_trinity",

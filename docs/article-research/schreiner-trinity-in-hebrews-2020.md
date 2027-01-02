@@ -20,7 +20,7 @@ names him today. If one does, add him to `tools/scholar-balance.json` in the sam
 `library/jesus_as_god_nt.html`. Read around the passage only: `eternal_generation`, `modalism`, `trinity_jw`, `typology`.
 Searched by keyword only: every other page named below, and `humanity`, `titles`, `relations`, `worship-of-jesus`, `phil2`.
 
-**Status: MINED 2027-01-01. Ten rows logged (SCHR-1…10). SCHR-1 to SCHR-4 SHIPPED the same day, and the owner approved a new essay, `library/trinity-in-hebrews.html`, with its card, study page, pocket card and brief. SCHR-5 to SCHR-10 are open. The table below is a record of the mine, not a to-do list: see `docs/content-backlog.md`.**
+**Status: MINED 2027-01-01. Ten rows logged (SCHR-1…10). SCHR-1 to SCHR-4 SHIPPED the same day, and the owner approved a new essay, `library/trinity-in-hebrews.html`, with its card, study page, pocket card and brief. SCHR-6, -7, -12 and -13 SHIPPED 2027-01-02. SCHR-5, -8 to -11, -14 and -15 are open. The table below is a record of the mine, not a to-do list: see `docs/content-backlog.md`.**
 
 ---
 
